@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Inter } from "next/font/google";
 import { ThemeProvider } from "@/context/ThemeContext";
+import { ScrollToTop } from "@/components/ScrollToTop";
 import "./globals.css";
 
 const inter = Inter({
@@ -295,6 +296,7 @@ export default function RootLayout({
       <body className="bg-[#08090D] text-zinc-100 antialiased selection:bg-indigo-600/30 selection:text-white transition-colors duration-200">
         <ThemeProvider>
           {children}
+          <ScrollToTop />
         </ThemeProvider>
       </body>
     </html>
