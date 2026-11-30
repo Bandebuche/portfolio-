@@ -3,191 +3,152 @@
 import React from "react";
 import Link from "next/link";
 import { Profile } from "@/types/portfolio";
-import { MapPin, Phone, Mail, MessageSquare, ArrowUpRight, ShieldCheck } from "lucide-react";
+import { ArrowUpRight, ArrowUp, MapPin, Phone, Mail, MessageSquare } from "lucide-react";
 
 interface FooterProps {
   profile: Profile;
 }
 
 export function Footer({ profile }: FooterProps) {
+  const scrollToTop = () => {
+    window.scrollTo({
+      top: 0,
+      behavior: "smooth",
+    });
+  };
+
   return (
-    <footer className="mt-20 border-t border-white/[0.08] bg-[#050608] pb-20 pt-16 text-xs text-zinc-400">
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <footer className="w-full bg-[#FDF8F3] pt-10 pb-8 px-4 sm:px-6 lg:px-8">
+      {/* Outer Dark Container (matching PDF Page 4 layout) */}
+      <div className="mx-auto max-w-7xl rounded-[2.5rem] bg-[#111111] text-white p-8 sm:p-14 lg:p-16 relative overflow-hidden shadow-2xl">
         
-        {/* 4-Column Footer Navigation Grid */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
+        {/* Top & Middle Grid: Headline on left, Contact Cards on right */}
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 mb-16 relative z-10">
           
-          {/* Column 1: NAP Details & Bio */}
-          <div>
-            <div className="flex items-center gap-2 mb-3">
-              <div className="flex h-7 w-7 items-center justify-center rounded-md border border-white/10 bg-white/[0.04] text-xs font-mono font-bold text-white">
-                SB
-              </div>
-              <span className="font-semibold text-white text-sm">Sachin Bandebuche</span>
-            </div>
-            <p className="text-xs text-zinc-400 leading-relaxed mb-4">
-              Freelance full-stack website developer based in Nagpur, Maharashtra. Building fast, mobile-first business websites, Next.js web applications, WordPress, and Shopify stores.
-            </p>
-            <div className="space-y-1.5 text-[11px] font-mono text-zinc-400">
-              <p className="flex items-center gap-1.5">
-                <MapPin className="w-3.5 h-3.5 text-emerald-400 shrink-0" />
-                <span>Nagpur, Maharashtra, India (440001)</span>
-              </p>
-              <p className="flex items-center gap-1.5">
-                <Phone className="w-3.5 h-3.5 text-cyan-400 shrink-0" />
-                <a href="tel:+919168727315" className="hover:text-white underline">+91 9168727315</a>
-              </p>
-              <p className="flex items-center gap-1.5">
-                <Mail className="w-3.5 h-3.5 text-indigo-400 shrink-0" />
-                <a href="mailto:sachinbandebuche@gmail.com" className="hover:text-white underline">sachinbandebuche@gmail.com</a>
+          {/* Left Column: "Let's work together" */}
+          <div className="lg:col-span-6 flex flex-col justify-between">
+            <div>
+              <h2 className="text-4xl sm:text-6xl lg:text-7xl font-extrabold tracking-tight text-white font-display leading-[1.05] mb-6">
+                L<span className="relative inline-block"><span className="absolute bottom-1 left-1/2 -translate-x-1/2 w-8 h-8 sm:w-12 sm:h-12 rounded-full bg-[#FFA834] -z-0" /><span className="relative z-10">e</span></span>t&apos;s work
+                <br />
+                together
+              </h2>
+              <p className="text-sm sm:text-base text-zinc-400 max-w-md font-normal leading-relaxed">
+                Based in Nagpur, Maharashtra, India. Available for freelance business websites, Next.js web applications, and Shopify stores worldwide.
               </p>
             </div>
-          </div>
 
-          {/* Column 2: Nagpur Services */}
-          <div>
-            <h3 className="font-mono text-xs uppercase tracking-wider text-white font-semibold mb-3">
-              Web Services in Nagpur
-            </h3>
-            <ul className="space-y-2 text-xs font-mono text-zinc-400">
-              <li>
-                <Link href="/website-developer-nagpur" className="hover:text-indigo-300 transition-colors">
-                  • Website Developer Nagpur
-                </Link>
-              </li>
-              <li>
-                <Link href="/wordpress-developer-nagpur" className="hover:text-emerald-300 transition-colors">
-                  • WordPress Developer Nagpur
-                </Link>
-              </li>
-              <li>
-                <Link href="/shopify-developer-nagpur" className="hover:text-cyan-300 transition-colors">
-                  • Shopify Developer Nagpur
-                </Link>
-              </li>
-              <li>
-                <Link href="/ecommerce-website-development-nagpur" className="hover:text-violet-300 transition-colors">
-                  • E-Commerce Development
-                </Link>
-              </li>
-              <li>
-                <Link href="/website-design-cost-nagpur" className="hover:text-white transition-colors">
-                  • Website Design Cost in Nagpur
-                </Link>
-              </li>
-            </ul>
-          </div>
-
-          {/* Column 3: Featured Nagpur & Client Projects */}
-          <div>
-            <h3 className="font-mono text-xs uppercase tracking-wider text-white font-semibold mb-3">
-              Featured Case Studies
-            </h3>
-            <ul className="space-y-2 text-xs font-mono text-zinc-400">
-              <li>
-                <Link href="/projects/fruffles" className="hover:text-white transition-colors">
-                  • Fruffles Desserts (Nagpur QSR)
-                </Link>
-              </li>
-              <li>
-                <Link href="/projects/justfarm" className="hover:text-white transition-colors">
-                  • Just Farm Dairy (D2C Store)
-                </Link>
-              </li>
-              <li>
-                <Link href="/projects/supports-desk" className="hover:text-white transition-colors">
-                  • Support Desk (Live Analytics)
-                </Link>
-              </li>
-              <li>
-                <Link href="/projects/digital-azadi-support" className="hover:text-white transition-colors">
-                  • Digital Azadi Support (Public Portal)
-                </Link>
-              </li>
-              <li>
-                <Link href="/projects/digital-azadi-admin" className="hover:text-white transition-colors">
-                  • DA Support Ops (SLA Deck)
-                </Link>
-              </li>
-              <li>
-                <Link href="/projects/piush-bhandari" className="hover:text-white transition-colors">
-                  • Piush Bhandari (Executive Bio)
-                </Link>
-              </li>
-              <li>
-                <Link href="/#projects" className="hover:text-indigo-400 transition-colors">
-                  • View All 35+ Production Sites →
-                </Link>
-              </li>
-            </ul>
-          </div>
-
-          {/* Column 4: Quick Links & Trust */}
-          <div>
-            <h3 className="font-mono text-xs uppercase tracking-wider text-white font-semibold mb-3">
-              Quick Links & Connect
-            </h3>
-            <ul className="space-y-2 text-xs font-mono text-zinc-400">
-              <li>
-                <Link href="/about" className="hover:text-white transition-colors">
-                  • About Sachin Bandebuche
-                </Link>
-              </li>
-              <li>
-                <Link href="/contact" className="hover:text-white transition-colors">
-                  • Contact & Consultation
-                </Link>
-              </li>
-              <li>
-                <a href={profile.resumeUrl} target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors inline-flex items-center gap-1">
-                  • View Resume <ArrowUpRight className="w-3 h-3 text-zinc-500" />
-                </a>
-              </li>
-              <li>
-                <a href={profile.socials.github} target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors inline-flex items-center gap-1">
-                  • GitHub Profile (30+ Repos) <ArrowUpRight className="w-3 h-3 text-zinc-500" />
-                </a>
-              </li>
-              <li>
-                <a href={profile.socials.linkedin} target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors inline-flex items-center gap-1">
-                  • LinkedIn Network <ArrowUpRight className="w-3 h-3 text-zinc-500" />
-                </a>
-              </li>
-            </ul>
-
-            <div className="mt-4 pt-4 border-t border-white/[0.08]">
+            {/* Social Links */}
+            <div className="flex flex-wrap items-center gap-4 mt-8 pt-6 border-t border-white/10 text-xs sm:text-sm font-medium text-zinc-300">
+              <a
+                href={profile.socials.github}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hover:text-[#FFA834] transition-colors"
+              >
+                GitHub (30+ Repos)
+              </a>
+              <span>•</span>
+              <a
+                href={profile.socials.linkedin}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hover:text-[#FFA834] transition-colors"
+              >
+                LinkedIn
+              </a>
+              <span>•</span>
               <a
                 href={profile.socials.whatsapp}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-1.5 text-xs font-mono font-medium text-emerald-400 hover:text-emerald-300"
+                className="hover:text-[#FFA834] transition-colors"
               >
-                <MessageSquare className="w-3.5 h-3.5" />
-                <span>Chat on WhatsApp (+91 9168727315)</span>
+                WhatsApp
+              </a>
+              <span>•</span>
+              <a
+                href={profile.resumeUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hover:text-[#FFA834] transition-colors"
+              >
+                Resume
               </a>
             </div>
           </div>
 
+          {/* Right Column: Two prominent black contact cards */}
+          <div className="lg:col-span-6 flex flex-col justify-center gap-5">
+            {/* Card 1: Email */}
+            <a
+              href="mailto:sachinbandebuche@gmail.com"
+              className="group p-7 rounded-3xl bg-white/[0.04] hover:bg-[#FFA834] hover:text-black border border-white/10 transition-all duration-300 flex items-center justify-between"
+            >
+              <div>
+                <span className="text-xs font-mono font-medium text-zinc-400 group-hover:text-zinc-800 uppercase tracking-wider block mb-1.5">
+                  Looking for a website developer?
+                </span>
+                <span className="text-base sm:text-lg font-bold font-display text-white group-hover:text-black break-all">
+                  sachinbandebuche@gmail.com
+                </span>
+              </div>
+              <div className="w-10 h-10 rounded-full border border-white/15 group-hover:border-black flex items-center justify-center shrink-0 ml-4">
+                <ArrowUpRight className="w-5 h-5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+              </div>
+            </a>
+
+            {/* Card 2: Phone / WhatsApp */}
+            <a
+              href={profile.socials.whatsapp}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group p-7 rounded-3xl bg-white/[0.04] hover:bg-[#FFA834] hover:text-black border border-white/10 transition-all duration-300 flex items-center justify-between"
+            >
+              <div>
+                <span className="text-xs font-mono font-medium text-zinc-400 group-hover:text-zinc-800 uppercase tracking-wider block mb-1.5">
+                  Want a direct call or WhatsApp chat?
+                </span>
+                <span className="text-base sm:text-lg font-bold font-display text-white group-hover:text-black">
+                  +91 9168727315
+                </span>
+              </div>
+              <div className="w-10 h-10 rounded-full border border-white/15 group-hover:border-black flex items-center justify-center shrink-0 ml-4">
+                <ArrowUpRight className="w-5 h-5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+              </div>
+            </a>
+          </div>
+
         </div>
 
-        {/* Bottom Bar */}
-        <div className="pt-8 border-t border-white/[0.08] flex flex-col sm:flex-row items-center justify-between gap-4 text-[11px] font-mono text-zinc-500">
+        {/* Giant Stylized Watermark (as in PDF Page 4: "MARK HENRY") */}
+        <div className="relative py-6 select-none pointer-events-none border-t border-b border-white/10 text-center overflow-hidden">
+          <span className="text-4xl sm:text-7xl md:text-8xl lg:text-[10rem] font-black uppercase tracking-tighter text-white/[0.07] whitespace-nowrap block font-display leading-none">
+            SACHIN BANDEBUCHE
+          </span>
+        </div>
+
+        {/* Bottom Bar: Copyright on left, Back to Top on right */}
+        <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-sans text-zinc-400 relative z-10">
           <div>
-            © {new Date().getFullYear()} Sachin Bandebuche. All rights reserved. • Website Developer in Nagpur, Maharashtra, India.
+            © {new Date().getFullYear()} Sachin Bandebuche. All Rights Reserved. • Website Developer in Nagpur, Maharashtra.
           </div>
-          <div className="flex items-center gap-4">
-            <span className="inline-flex items-center gap-1.5 text-emerald-400">
-              <span className="h-1.5 w-1.5 rounded-full bg-emerald-400 animate-pulse" />
-              <span>Core Web Vitals Passed</span>
-            </span>
-            <span>•</span>
-            <Link href="/llms.txt" className="hover:text-zinc-300 transition-colors">
+
+          <div className="flex items-center gap-6">
+            <Link href="/llms.txt" className="hover:text-white transition-colors">
               llms.txt
             </Link>
-            <span>•</span>
-            <Link href="/sitemap.xml" className="hover:text-zinc-300 transition-colors">
+            <Link href="/sitemap.xml" className="hover:text-white transition-colors">
               sitemap.xml
             </Link>
+            <button
+              type="button"
+              onClick={scrollToTop}
+              className="inline-flex items-center gap-1.5 text-zinc-300 hover:text-[#FFA834] transition-colors cursor-pointer font-bold"
+            >
+              <span>Back to Top</span>
+              <ArrowUp className="w-4 h-4" />
+            </button>
           </div>
         </div>
 

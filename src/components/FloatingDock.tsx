@@ -70,7 +70,7 @@ export function FloatingDock({ socials }: FloatingDockProps) {
         initial={{ y: 50, opacity: 0 }}
         animate={{ y: 0, opacity: 1 }}
         transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
-        className="relative flex items-center gap-1.5 sm:gap-2 rounded-full border border-white/10 bg-[#0c0e12]/80 px-3 py-1.5 backdrop-blur-2xl shadow-[0_15px_40px_rgba(0,0,0,0.8),0_0_0_1px_rgba(255,255,255,0.06)] ring-1 ring-white/5"
+        className="relative flex items-center gap-1.5 sm:gap-2 rounded-full border border-black/10 bg-[#111111]/90 px-3.5 py-2 backdrop-blur-xl shadow-2xl"
       >
         {items.map((item) => (
           <div

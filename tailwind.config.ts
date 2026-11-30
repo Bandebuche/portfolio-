@@ -11,6 +11,21 @@ const config: Config = {
     extend: {
       colors: {
         background: "#08090D",
+        cream: {
+          DEFAULT: "#FDF8F3",
+          50: "#FFFFFF",
+          100: "#FDF8F3",
+          200: "#F8F1E7",
+          300: "#F1E5D5",
+          400: "#E3D2BE",
+        },
+        brand: {
+          orange: "#FFA834",
+          orangeDark: "#FF8A00",
+          black: "#111111",
+          cardDark: "#151515",
+          muted: "#666666",
+        },
         surface: {
           DEFAULT: "#0E1017",
           subtle: "#141722",
@@ -34,7 +49,9 @@ const config: Config = {
         },
       },
       fontFamily: {
-        sans: ["var(--font-inter)", "Inter", "-apple-system", "BlinkMacSystemFont", "Segoe UI", "Roboto", "sans-serif"],
+        sans: ["var(--font-sans)", "Outfit", "-apple-system", "BlinkMacSystemFont", "Segoe UI", "Roboto", "sans-serif"],
+        display: ["var(--font-display)", "Plus Jakarta Sans", "sans-serif"],
+        signature: ["var(--font-signature)", "Caveat", "cursive"],
         mono: ["JetBrains Mono", "ui-monospace", "SFMono-Regular", "Menlo", "Monaco", "Consolas", "monospace"],
       },
       letterSpacing: {

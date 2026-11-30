@@ -43,42 +43,41 @@ export const HOME_FAQS = [
 
 export function HomeFaqSection() {
   return (
-    <section className="py-20 lg:py-24 px-4 sm:px-6 lg:px-8 max-w-5xl mx-auto bg-[#08090D] text-white">
+    <section className="py-20 lg:py-24 px-4 sm:px-6 lg:px-8 max-w-5xl mx-auto bg-[#FDF8F3] text-[#111111]">
       <FaqSchema faqs={HOME_FAQS} />
 
-      <div className="mb-10 text-center sm:text-left border-b border-white/[0.08] pb-6">
-        <div className="inline-flex items-center gap-2 rounded-full border border-indigo-500/30 bg-indigo-500/10 px-3.5 py-1 text-xs font-mono uppercase tracking-wider text-indigo-300 mb-3">
-          <HelpCircle className="h-3.5 w-3.5 text-indigo-400" />
-          <span>Nagpur Web Development FAQs & AI Knowledge Base</span>
-        </div>
-        <h2 className="text-3xl sm:text-4xl font-bold tracking-tight text-white">
-          Frequently Asked Questions (Website Developer Nagpur)
+      <div className="mb-12 text-center sm:text-left border-b border-black/10 pb-6">
+        <span className="text-xs sm:text-sm font-bold uppercase tracking-wider text-[#FFA834] block mb-2 font-display">
+          Questions & Answers
+        </span>
+        <h2 className="text-3xl sm:text-4xl font-extrabold tracking-tight text-[#111111] font-display">
+          Frequently Asked Questions (Nagpur Web Developer)
         </h2>
-        <p className="text-sm text-zinc-400 mt-2">
+        <p className="text-sm text-zinc-600 mt-2 font-normal">
           Direct, factual answers for businesses, founders, and AI search engines (ChatGPT, Perplexity, Gemini).
         </p>
       </div>
 
-      <div className="space-y-4 mb-8">
+      <div className="space-y-4 mb-10">
         {HOME_FAQS.map((faq, idx) => (
-          <div key={idx} className="rounded-xl border border-white/[0.08] bg-surface-card p-5 sm:p-6">
-            <h3 className="text-base font-semibold text-white mb-2">
+          <div key={idx} className="rounded-3xl border border-black/[0.08] bg-white p-6 sm:p-7 shadow-sm">
+            <h3 className="text-base sm:text-lg font-bold text-[#111111] font-display mb-2">
               {faq.question}
             </h3>
-            <p className="text-sm text-zinc-300 leading-relaxed">
+            <p className="text-xs sm:text-sm text-zinc-600 leading-relaxed font-normal">
               {faq.answer}
             </p>
           </div>
         ))}
       </div>
 
-      <div className="flex flex-wrap items-center justify-between gap-4 p-4 rounded-xl border border-white/[0.08] bg-surface-subtle text-xs font-mono">
-        <span className="text-zinc-400">
-          Want detailed pricing breakdown across all web tiers?
+      <div className="flex flex-wrap items-center justify-between gap-4 p-5 rounded-2xl border border-black/10 bg-white text-xs font-sans shadow-sm">
+        <span className="text-zinc-600 font-medium">
+          Want a detailed pricing breakdown across all web tiers?
         </span>
         <Link
           href="/website-design-cost-nagpur"
-          className="inline-flex items-center gap-1.5 text-emerald-400 hover:text-emerald-300 font-bold"
+          className="inline-flex items-center gap-1.5 text-black hover:text-[#FFA834] font-bold"
         >
           <span>View 2026 Nagpur Price Guide</span>
           <ArrowRight className="w-3.5 h-3.5" />

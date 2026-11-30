@@ -1,12 +1,27 @@
 import type { Metadata, Viewport } from "next";
-import { Inter } from "next/font/google";
+import { Plus_Jakarta_Sans, Outfit, Caveat } from "next/font/google";
 import { ThemeProvider } from "@/context/ThemeContext";
 import { ScrollToTop } from "@/components/ScrollToTop";
 import "./globals.css";
 
-const inter = Inter({
+const plusJakarta = Plus_Jakarta_Sans({
   subsets: ["latin"],
-  variable: "--font-inter",
+  variable: "--font-display",
+  weight: ["400", "500", "600", "700", "800"],
+  display: "swap",
+});
+
+const outfit = Outfit({
+  subsets: ["latin"],
+  variable: "--font-sans",
+  weight: ["300", "400", "500", "600", "700"],
+  display: "swap",
+});
+
+const caveat = Caveat({
+  subsets: ["latin"],
+  variable: "--font-signature",
+  weight: ["600", "700"],
   display: "swap",
 });
 
@@ -286,14 +301,14 @@ export default function RootLayout({
   };
 
   return (
-    <html lang="en-IN" className={`${inter.variable} dark scroll-smooth`} suppressHydrationWarning>
+    <html lang="en-IN" className={`${plusJakarta.variable} ${outfit.variable} ${caveat.variable} scroll-smooth`} suppressHydrationWarning>
       <head>
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(entityKnowledgeGraph) }}
         />
       </head>
-      <body className="bg-[#08090D] text-zinc-100 antialiased selection:bg-indigo-600/30 selection:text-white transition-colors duration-200">
+      <body className="bg-[#FDF8F3] text-[#111111] font-sans antialiased selection:bg-[#FFA834]/30 selection:text-black transition-colors duration-200">
         <ThemeProvider>
           {children}
           <ScrollToTop />
