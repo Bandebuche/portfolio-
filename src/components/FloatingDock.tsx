@@ -87,7 +87,7 @@ export function FloatingDock({ socials }: FloatingDockProps) {
                   animate={{ opacity: 1, y: -8, scale: 1 }}
                   exit={{ opacity: 0, y: 4, scale: 0.95 }}
                   transition={{ duration: 0.15 }}
-                  className="pointer-events-none absolute -top-8 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-md border border-white/15 bg-black/90 px-2.5 py-0.5 text-[10px] font-mono uppercase tracking-widest text-white shadow-xl backdrop-blur-md"
+                  className="pointer-events-none absolute -top-8 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-md border border-white/15 bg-black/90 px-2.5 py-0.5 text-[10px] font-sans uppercase tracking-wider text-white shadow-xl backdrop-blur-md"
                 >
                   {item.label}
                   <div className="absolute -bottom-1 left-1/2 -translate-x-1/2 h-1.5 w-1.5 rotate-45 border-b border-r border-white/15 bg-black/90" />

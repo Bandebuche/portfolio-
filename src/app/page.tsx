@@ -28,7 +28,7 @@ export default function HomePage() {
   }, []);
 
   return (
-    <div className="relative min-h-screen bg-[#FDF8F3] text-[#111111] font-sans selection:bg-[#FFA834]/30 selection:text-black overflow-x-hidden">
+    <div className="relative min-h-screen bg-white text-[#111111] font-sans selection:bg-[#FFA834]/30 selection:text-black overflow-x-hidden">
       
       {/* 1. Header Navigation Bar */}
       <Navbar profile={DEFAULT_PROFILE} />

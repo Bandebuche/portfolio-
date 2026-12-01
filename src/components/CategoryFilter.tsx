@@ -21,7 +21,7 @@ export function CategoryFilter({
   totalCount,
 }: CategoryFilterProps) {
   return (
-    <div className="flex flex-col gap-4 md:flex-row md:items-center md:justify-between mb-8 pb-4">
+    <div className="flex flex-col gap-4 md:flex-row md:items-center md:justify-between mb-8 pb-4 font-sans">
       {/* Category Segmented Tabs */}
       <div className="flex flex-wrap items-center gap-2 overflow-x-auto no-scrollbar py-1">
         {categories.map((cat) => {
@@ -31,10 +31,10 @@ export function CategoryFilter({
               key={cat}
               type="button"
               onClick={() => onSelectCategory(cat)}
-              className={`rounded-full px-4 py-2 text-xs font-bold font-sans tracking-wide transition-all duration-200 cursor-pointer ${
+              className={`rounded-lg px-4 py-2 text-xs font-bold transition-all duration-200 cursor-pointer ${
                 isActive
-                  ? "bg-[#111111] text-white shadow-md"
-                  : "bg-white text-zinc-700 border border-black/10 hover:border-[#FFA834] hover:bg-[#FAF4EE]"
+                  ? "bg-[#111111] text-white shadow-sm"
+                  : "bg-white text-zinc-700 border border-black/10 hover:border-[#FFA834] hover:text-black"
               }`}
             >
               <span>{cat}</span>
@@ -53,10 +53,10 @@ export function CategoryFilter({
           value={searchQuery}
           onChange={(e) => onSearchChange(e.target.value)}
           placeholder={`Search ${totalCount} deployments...`}
-          className="w-full rounded-full border border-black/10 bg-white py-2.5 pl-10 pr-12 text-xs font-medium text-zinc-900 placeholder-zinc-400 focus:border-[#FFA834] focus:outline-none focus:ring-2 focus:ring-[#FFA834]/30 transition-all shadow-sm"
+          className="w-full rounded-lg border border-black/10 bg-white py-2.5 pl-10 pr-12 text-xs font-medium text-zinc-900 placeholder-zinc-400 focus:border-[#FFA834] focus:outline-none focus:ring-2 focus:ring-[#FFA834]/30 transition-all shadow-sm"
         />
         <div className="pointer-events-none absolute inset-y-0 right-0 flex items-center pr-3">
-          <kbd className="hidden sm:inline-block rounded-md border border-black/10 bg-[#FDF8F3] px-1.5 py-0.5 text-[10px] font-mono text-zinc-500">
+          <kbd className="hidden sm:inline-block rounded border border-black/10 bg-[#F5F5F5] px-1.5 py-0.5 text-[10px] font-sans text-zinc-500">
             ⌘K
           </kbd>
         </div>

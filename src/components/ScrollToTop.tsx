@@ -39,7 +39,7 @@ export function ScrollToTop() {
           exit={{ opacity: 0, scale: 0.75, y: 20 }}
           transition={{ duration: 0.25, ease: "easeOut" }}
           aria-label="Scroll directly to top of page"
-          className="fixed bottom-6 right-5 sm:bottom-8 sm:right-8 z-50 group flex items-center gap-2 rounded-full border border-black/10 bg-[#111111] px-4 py-3 text-xs font-sans font-semibold text-white shadow-xl hover:bg-[#FFA834] hover:text-black transition-all duration-300 active:scale-95 cursor-pointer"
+          className="fixed bottom-6 right-5 sm:bottom-8 sm:right-8 z-50 group flex items-center gap-2 rounded-full border border-black/10 bg-[#111111] px-4 py-3 text-xs font-display font-bold text-white shadow-xl hover:bg-[#FFA834] hover:text-black transition-all duration-300 active:scale-95 cursor-pointer"
           title="Go to top / सीधे ऊपर ले जाएँ"
         >
           <div className="flex items-center justify-center w-5 h-5 rounded-full bg-white/10 group-hover:bg-black/10 transition-colors">

@@ -6,7 +6,7 @@ export const DEFAULT_PROFILE: Profile = {
   role: "Website Developer in Nagpur & Full-Stack Engineer",
   tagline: "Website Developer in Nagpur | Next.js, WordPress & Shopify",
   bio: "Sachin Bandebuche is a freelance website developer in Nagpur, Maharashtra building fast Next.js applications, responsive WordPress portals, and Shopify e-commerce platforms.",
-  avatar: "/sachin-hero.jpg",
+  avatar: "/sachin-profile.jpg",
   resumeUrl: "https://sbresume.lovable.app/",
   email: "sachinbandebuche@gmail.com",
   whatsapp: "https://wa.me/919168727315",

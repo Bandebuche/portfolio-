@@ -1,32 +1,32 @@
 import type { Metadata, Viewport } from "next";
-import { Plus_Jakarta_Sans, Outfit, Caveat } from "next/font/google";
+import { Syne, DM_Sans, Satisfy } from "next/font/google";
 import { ThemeProvider } from "@/context/ThemeContext";
 import { ScrollToTop } from "@/components/ScrollToTop";
 import "./globals.css";
 
-const plusJakarta = Plus_Jakarta_Sans({
+const syne = Syne({
   subsets: ["latin"],
   variable: "--font-display",
-  weight: ["400", "500", "600", "700", "800"],
+  weight: ["500", "600", "700", "800"],
   display: "swap",
 });
 
-const outfit = Outfit({
+const dmSans = DM_Sans({
   subsets: ["latin"],
   variable: "--font-sans",
-  weight: ["300", "400", "500", "600", "700"],
+  weight: ["400", "500", "600", "700"],
   display: "swap",
 });
 
-const caveat = Caveat({
+const satisfy = Satisfy({
   subsets: ["latin"],
   variable: "--font-signature",
-  weight: ["600", "700"],
+  weight: ["400"],
   display: "swap",
 });
 
 export const viewport: Viewport = {
-  themeColor: "#08090D",
+  themeColor: "#FDF3EA",
   width: "device-width",
   initialScale: 1,
   maximumScale: 5,
@@ -301,14 +301,14 @@ export default function RootLayout({
   };
 
   return (
-    <html lang="en-IN" className={`${plusJakarta.variable} ${outfit.variable} ${caveat.variable} scroll-smooth`} suppressHydrationWarning>
+    <html lang="en-IN" className={`${syne.variable} ${dmSans.variable} ${satisfy.variable} scroll-smooth`} suppressHydrationWarning>
       <head>
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(entityKnowledgeGraph) }}
         />
       </head>
-      <body className="bg-[#FDF8F3] text-[#111111] font-sans antialiased selection:bg-[#FFA834]/30 selection:text-black transition-colors duration-200">
+      <body className="bg-white text-[#111111] font-sans antialiased selection:bg-[#FFA834]/30 selection:text-black transition-colors duration-200">
         <ThemeProvider>
           {children}
           <ScrollToTop />
