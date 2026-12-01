@@ -1,27 +1,27 @@
 import type { Metadata, Viewport } from "next";
-import { Syne, DM_Sans, Satisfy } from "next/font/google";
+import localFont from "next/font/local";
 import { ThemeProvider } from "@/context/ThemeContext";
 import { ScrollToTop } from "@/components/ScrollToTop";
 import "./globals.css";
 
-const syne = Syne({
-  subsets: ["latin"],
+const syne = localFont({
+  src: "./fonts/syne-latin.woff2",
   variable: "--font-display",
-  weight: ["500", "600", "700", "800"],
+  weight: "400 800",
   display: "swap",
 });
 
-const dmSans = DM_Sans({
-  subsets: ["latin"],
+const dmSans = localFont({
+  src: "./fonts/dm-sans-latin.woff2",
   variable: "--font-sans",
-  weight: ["400", "500", "600", "700"],
+  weight: "100 900",
   display: "swap",
 });
 
-const satisfy = Satisfy({
-  subsets: ["latin"],
+const satisfy = localFont({
+  src: "./fonts/satisfy-latin.woff2",
   variable: "--font-signature",
-  weight: ["400"],
+  weight: "400",
   display: "swap",
 });
 
