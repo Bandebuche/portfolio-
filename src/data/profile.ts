@@ -3,9 +3,9 @@ import { Profile } from "@/types/portfolio";
 export const DEFAULT_PROFILE: Profile = {
   name: "Sachin Bandebuche",
   handle: "@sachin_bandebuche",
-  role: "Website Developer in Nagpur & Full-Stack Engineer",
-  tagline: "Website Developer in Nagpur | Next.js, WordPress & Shopify",
-  bio: "Sachin Bandebuche is a freelance website developer in Nagpur, Maharashtra building fast Next.js applications, responsive WordPress portals, and Shopify e-commerce platforms.",
+  role: "Shopify AI Developer & AI Agentic Developer",
+  tagline: "Website Developer in Nagpur | Shopify AI, AI Agentic & WordPress",
+  bio: "Sachin Bandebuche is a Shopify AI Developer & AI Agentic Developer based in Nagpur, Maharashtra building high-converting Shopify stores, AI agentic applications, and WordPress portals.",
   avatar: "/sachin-profile.jpg",
   resumeUrl: "https://sbresume.lovable.app/",
   email: "sachinbandebuche@gmail.com",
@@ -13,14 +13,14 @@ export const DEFAULT_PROFILE: Profile = {
   phone: "+91 9168727315",
   location: "Nagpur, India • Global Remote",
   availableForWork: true,
-  availabilityText: "Available for new projects",
+  availabilityText: "Presently working, open for projects",
   techStack: [
-    "Next.js",
-    "React",
-    "AI Agents & APIs",
+    "WordPress",
+    "Shopify",
+    "AI",
+    "AI Agentic Developer",
     "Interactive Dashboards",
-    "SaaS",
-    "Shopify/WordPress"
+    "SaaS"
   ],
   metrics: {
     shipped: "35+",

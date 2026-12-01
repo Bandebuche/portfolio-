@@ -36,11 +36,11 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL("https://websitelink.cc.cd"),
   title: {
-    default: "Sachin Bandebuche — Website Developer in Nagpur | Next.js & WordPress",
+    default: "Sachin Bandebuche — Website Developer in Nagpur | Shopify AI & AI Agentic Developer",
     template: "%s | Sachin Bandebuche — Website Developer in Nagpur",
   },
   description:
-    "Official portfolio of Sachin Bandebuche, leading freelance website developer in Nagpur. High-speed Next.js web apps, WordPress & Shopify e-commerce development.",
+    "Official portfolio of Sachin Bandebuche, Shopify AI Developer & AI Agentic Developer in Nagpur. High-converting Shopify stores, WordPress portals & AI web apps.",
   authors: [{ name: "Sachin Bandebuche", url: "https://websitelink.cc.cd" }],
   creator: "Sachin Bandebuche",
   publisher: "Sachin Bandebuche",
@@ -52,10 +52,10 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "https://websitelink.cc.cd",
   },
-  openGraph: {
-    title: "Sachin Bandebuche — Website Developer in Nagpur",
+    openGraph: {
+    title: "Sachin Bandebuche — Shopify AI & AI Agentic Developer in Nagpur",
     description:
-      "Official website of Sachin Bandebuche, freelance website developer in Nagpur. Specializing in Next.js web applications, custom WordPress, and Shopify e-commerce.",
+      "Official website of Sachin Bandebuche, Shopify AI Developer & AI Agentic Developer in Nagpur. Specializing in AI Agentic web apps, custom WordPress, and Shopify e-commerce.",
     url: "https://websitelink.cc.cd",
     siteName: "Sachin Bandebuche — Website Developer Nagpur",
     locale: "en_IN",
@@ -71,9 +71,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Sachin Bandebuche — Website Developer in Nagpur",
+    title: "Sachin Bandebuche — Shopify AI & AI Agentic Developer in Nagpur",
     description:
-      "Freelance website developer in Nagpur crafting high-speed Next.js web apps, custom WordPress & Shopify stores.",
+      "Shopify AI Developer & AI Agentic Developer in Nagpur crafting autonomous AI web apps, WordPress & Shopify stores.",
     images: ["/og-image.png"],
     creator: "@sachin_bandebuche",
   },
@@ -118,9 +118,9 @@ export default function RootLayout({
         givenName: "Sachin",
         familyName: "Bandebuche",
         additionalName: "Bandebuche",
-        jobTitle: "Website Developer & Full-Stack Engineer",
+        jobTitle: "Shopify AI Developer & AI Agentic Developer",
         description:
-          "Sachin Bandebuche is a professional freelance website developer and software engineer based in Nagpur, Maharashtra, India. Specialized in custom Next.js web applications, WordPress websites, and Shopify e-commerce platforms.",
+          "Sachin Bandebuche is a Shopify AI Developer & AI Agentic Developer based in Nagpur, Maharashtra, India. Specialized in AI Agentic web applications, WordPress websites, and Shopify e-commerce platforms.",
         url: "https://websitelink.cc.cd",
         image: "https://websitelink.cc.cd/logo.png",
         telephone: "+91 9168727315",
@@ -143,8 +143,9 @@ export default function RootLayout({
         knowsAbout: [
           "Sachin Bandebuche",
           "Website Developer in Nagpur",
+          "Shopify AI Developer",
+          "AI Agentic Developer",
           "Web Development",
-          "Next.js",
           "React",
           "WordPress",
           "Shopify",
@@ -176,7 +177,7 @@ export default function RootLayout({
         logo: "https://websitelink.cc.cd/logo.png",
         image: "https://websitelink.cc.cd/og-image.png",
         description:
-          "Sachin Bandebuche provides premium freelance website development services in Nagpur, Maharashtra, India. Custom business websites, Next.js applications, responsive WordPress portals, and Shopify online stores.",
+          "Sachin Bandebuche provides Shopify AI & AI Agentic website development services in Nagpur, Maharashtra, India. Custom AI web applications, responsive WordPress portals, and Shopify online stores.",
         telephone: "+91 9168727315",
         email: "sachinbandebuche@gmail.com",
         priceRange: "₹₹ (INR)",
@@ -245,8 +246,8 @@ export default function RootLayout({
               "@type": "Offer",
               itemOffered: {
                 "@type": "Service",
-                name: "Custom Website Development in Nagpur",
-                description: "High-performance business websites using Next.js 14 and React.",
+                name: "AI Agentic Web Development in Nagpur",
+                description: "High-performance business websites and autonomous AI Agentic applications.",
               },
             },
             {

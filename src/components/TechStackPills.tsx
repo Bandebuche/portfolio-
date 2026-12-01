@@ -8,12 +8,13 @@ interface TechStackPillsProps {
 }
 
 const DEFAULT_STACK = [
-  "Next.js",
-  "React",
-  "AI Agents & APIs",
+  "Shopify AI Developer",
+  "AI Agentic Developer",
+  "WordPress",
+  "Shopify",
+  "AI",
   "Interactive Dashboards",
-  "SaaS",
-  "Shopify/WordPress"
+  "SaaS"
 ];
 
 export function TechStackPills({ techs = DEFAULT_STACK }: TechStackPillsProps) {

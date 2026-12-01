@@ -4,9 +4,10 @@ import React from "react";
 import { motion } from "framer-motion";
 
 const TECH_ITEMS = [
-  "Next.js 14 App Router",
-  "React 18 & Server Components",
+  "AI Agentic Developer",
+  "Shopify AI Developer",
   "Autonomous AI Agents",
+  "WordPress & WooCommerce",
   "OpenAI & Claude LLM APIs",
   "FastAPI & Python",
   "TypeScript",

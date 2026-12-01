@@ -55,7 +55,7 @@ export function HeroSection({ profile }: HeroSectionProps) {
               className="mb-4 font-sans"
             >
               <h2 className="text-base sm:text-xl font-bold text-[#111111]/90 font-sans tracking-normal">
-                Shopify &amp; AI Website Developer <span className="text-zinc-400 font-normal mx-1.5">|</span> Based in Nagpur, India
+                Shopify AI Developer <span className="text-zinc-400 font-normal mx-1.5">|</span> Based in Nagpur, India
               </h2>
             </motion.div>
 
@@ -66,7 +66,7 @@ export function HeroSection({ profile }: HeroSectionProps) {
               transition={{ duration: 0.5, delay: 0.22 }}
               className="text-sm sm:text-base text-zinc-600 max-w-xl leading-relaxed mb-7 sm:mb-8 font-sans font-normal"
             >
-              Shopify &amp; AI website developer with 4+ years of experience building high-converting <strong className="text-[#111111] font-semibold">Shopify stores</strong>, <strong className="text-[#111111] font-semibold">AI-powered Next.js web apps</strong>, and custom <strong className="text-[#111111] font-semibold">WordPress portals</strong> for businesses worldwide.
+              Shopify AI Developer &amp; <strong className="text-[#111111] font-semibold">AI Agentic Developer</strong> with 4+ years of experience building high-converting <strong className="text-[#111111] font-semibold">Shopify stores</strong>, autonomous <strong className="text-[#111111] font-semibold">AI Agentic web apps</strong>, and custom <strong className="text-[#111111] font-semibold">WordPress portals</strong> for businesses worldwide.
             </motion.p>
 
             {/* Action Buttons */}

@@ -10,7 +10,7 @@ export const DEFAULT_PROJECTS: Project[] = [
     category: "E-Commerce / SaaS",
     status: "Live",
     featured: true,
-    tags: ["QSR Platform", "Digital Menu", "FoodTech SaaS", "Next.js", "Online Ordering"],
+    tags: ["QSR Platform", "Digital Menu", "FoodTech SaaS", "AI Agentic Developer", "Online Ordering"],
     customThumb: "https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=1200&h=630&q=85",
     clicks: 1950
   },
@@ -36,7 +36,7 @@ export const DEFAULT_PROJECTS: Project[] = [
     category: "Dashboards",
     status: "Live",
     featured: true,
-    tags: ["Live Analytics", "Query Tracker", "3D Ticket Preview", "Google Sheets Sync", "Next.js"],
+    tags: ["Live Analytics", "Query Tracker", "3D Ticket Preview", "Google Sheets Sync", "AI Agentic Developer"],
     customThumb: "/projects/supports-desk/01_Analytics_Dashboard.png",
     clicks: 1870
   },
@@ -49,7 +49,7 @@ export const DEFAULT_PROJECTS: Project[] = [
     category: "AI Web Apps",
     status: "Live",
     featured: true,
-    tags: ["Executive Portfolio", "Chemical Engineering", "Water Treatment", "CAPM®", "Next.js"],
+    tags: ["Executive Portfolio", "Chemical Engineering", "Water Treatment", "CAPM®", "AI Agentic Developer"],
     customThumb: "https://me.piushbhandari.cc.cd/logo.png",
     clicks: 1820
   },
@@ -101,7 +101,7 @@ export const DEFAULT_PROJECTS: Project[] = [
     category: "AI Web Apps",
     status: "Live",
     featured: true,
-    tags: ["Education Tech", "Webinar Funnel", "High Conversion", "Next.js"],
+    tags: ["Education Tech", "Webinar Funnel", "High Conversion", "AI Agentic Developer"],
     customThumb: "https://dhane-master-webinar.vercel.app/dhane-mastar-logo.jpg",
     clicks: 1480
   },
@@ -140,7 +140,7 @@ export const DEFAULT_PROJECTS: Project[] = [
     category: "AI Web Apps",
     status: "Live",
     featured: true,
-    tags: ["AI Agents", "FastAPI", "Python", "Next.js"],
+    tags: ["AI Agents", "FastAPI", "Python", "AI Agentic Developer"],
     customThumb: "https://ugc.production.linktr.ee/f1b79355-0097-4504-b87d-1215db04791d_linktree-cropped-64344C8C-F4A1-447E-B3CD-BD614AD2E51C.jpeg?io=true&size=thumbnail-stack_v1_0",
     clicks: 1850
   },
@@ -204,7 +204,7 @@ export const DEFAULT_PROJECTS: Project[] = [
     category: "E-Commerce / SaaS",
     status: "Live",
     featured: true,
-    tags: ["Next.js", "Serverless", "SaaS Engineering"],
+    tags: ["AI Agentic Developer", "Serverless", "SaaS Engineering"],
     clicks: 1270
   },
   {
@@ -291,7 +291,7 @@ export const DEFAULT_PROJECTS: Project[] = [
     category: "AI Web Apps",
     status: "Live",
     featured: true,
-    tags: ["Next.js", "Interactive Web App", "Vercel"],
+    tags: ["AI Agentic Developer", "Interactive Web App", "Vercel"],
     clicks: 1420
   },
   {
@@ -303,7 +303,7 @@ export const DEFAULT_PROJECTS: Project[] = [
     category: "AI Web Apps",
     status: "Live",
     featured: false,
-    tags: ["Next.js", "Web App", "Framer Motion"],
+    tags: ["AI Agentic Developer", "Web App", "Framer Motion"],
     customThumb: "https://ugc.production.linktr.ee/3c0efd50-406a-4ebe-8c3b-1593a2e4ca8d_neon-pampas.jpeg?io=true&size=thumbnail-stack_v1_0",
     clicks: 990
   },
@@ -316,7 +316,7 @@ export const DEFAULT_PROJECTS: Project[] = [
     category: "AI Web Apps",
     status: "Live",
     featured: false,
-    tags: ["Web App", "Automated Scheduling", "Next.js"],
+    tags: ["Web App", "Automated Scheduling", "AI Agentic Developer"],
     clicks: 1180
   },
   {
@@ -340,7 +340,7 @@ export const DEFAULT_PROJECTS: Project[] = [
     category: "AI Web Apps",
     status: "Live",
     featured: false,
-    tags: ["Web App", "Consulting", "Next.js"],
+    tags: ["Web App", "Consulting", "AI Agentic Developer"],
     clicks: 1580
   },
   {

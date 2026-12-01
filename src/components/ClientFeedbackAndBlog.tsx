@@ -15,10 +15,10 @@ export function ClientFeedbackAndBlog() {
       author: "Piyush Bhandari",
     },
     {
-      id: "justfarm",
+      id: "adinath-katkar",
       quote:
-        "The A2 dairy subscription platform built by Sachin gave our farm direct-to-consumer reach. Customers love the smooth daily scheduling and mobile checkout experience.",
-      author: "Gajanan Kale",
+        "Sachin delivered an intelligent web platform with seamless automation and clean design. Very responsive communication, strong technical execution, and reliable delivery.",
+      author: "Adinath Katkar",
     },
     {
       id: "digital-azadi",
@@ -29,10 +29,10 @@ export function ClientFeedbackAndBlog() {
   ];
 
   const techPartners = [
-    "Next.js 14",
-    "React",
-    "WordPress",
+    "AI Agentic",
     "Shopify",
+    "WordPress",
+    "React",
     "Tailwind",
     "Vercel",
   ];
@@ -48,9 +48,9 @@ export function ClientFeedbackAndBlog() {
       staggered: false,
     },
     {
-      id: "nextjs-vs-wp",
-      title: "Why Modern Next.js Beats Legacy Templates for Business Speed",
-      category: "Architecture",
+      id: "ai-agentic-arch",
+      title: "Why AI Agentic Architecture Beats Legacy Templates for Speed",
+      category: "AI Agentic",
       date: "Nov 2026",
       href: "/website-developer-nagpur",
       image: "/blog/nextjs-architecture.jpg",
@@ -95,7 +95,7 @@ export function ClientFeedbackAndBlog() {
       name: "Platinum",
       rate: "₹45,000+",
       duration: "3-4 Weeks",
-      subtitle: "Next.js web app or Shopify store",
+      subtitle: "Shopify AI store or AI Agentic web app",
       href: "https://wa.me/919168727315?text=Hi%20Sachin,%20I%20am%20interested%20in%20the%20Platinum%20Custom%20Tier",
     },
   ];

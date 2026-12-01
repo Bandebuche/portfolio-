@@ -29,9 +29,9 @@ export default function AboutPage() {
     "@context": "https://schema.org",
     "@type": "Person",
     name: "Sachin Bandebuche",
-    jobTitle: "Freelance Website Developer & Full-Stack Engineer",
+    jobTitle: "Shopify AI Developer & AI Agentic Developer",
     description:
-      "Sachin Bandebuche is a freelance website developer based in Nagpur, Maharashtra, India specializing in custom Next.js, WordPress, Shopify, and e-commerce platforms.",
+      "Sachin Bandebuche is a Shopify AI Developer & AI Agentic Developer based in Nagpur, Maharashtra, India specializing in WordPress, Shopify, AI, and e-commerce platforms.",
     url: "https://websitelink.cc.cd/about",
     image: "https://websitelink.cc.cd/logo.png",
     email: "sachinbandebuche@gmail.com",
@@ -130,7 +130,7 @@ export default function AboutPage() {
               <li className="flex items-start gap-2.5">
                 <CheckCircle2 className="w-5 h-5 text-emerald-400 shrink-0 mt-0.5" />
                 <span>
-                  <strong>Performance-First:</strong> No sluggish 8-second page loads. We use Next.js 14 App Router, image optimization, and edge CDN delivery to keep load times under 1 second.
+                  <strong>Performance-First:</strong> No sluggish 8-second page loads. We use modern AI Agentic architecture, image optimization, and edge CDN delivery to keep load times under 1 second.
                 </span>
               </li>
               <li className="flex items-start gap-2.5">
@@ -160,9 +160,10 @@ export default function AboutPage() {
             </h2>
             <div className="flex flex-wrap gap-2 text-xs font-mono">
               {[
-                "Next.js 14", "React 18", "TypeScript", "Tailwind CSS", "WordPress & WooCommerce",
-                "Shopify Liquid", "FastAPI & Python", "PostgreSQL / Supabase", "Vercel Edge",
-                "Cloudflare CDN", "Razorpay / UPI", "Shiprocket API", "Git / GitHub"
+                "WordPress", "Shopify", "AI", "AI Agentic Developer", "Shopify Liquid",
+                "WooCommerce", "React", "TypeScript", "Tailwind CSS", "FastAPI & Python",
+                "PostgreSQL / Supabase", "Vercel Edge", "Cloudflare CDN", "Razorpay / UPI",
+                "Shiprocket API", "Git / GitHub"
               ].map((t) => (
                 <span key={t} className="rounded-md border border-white/10 bg-black/40 px-3 py-1 text-zinc-300">
                   {t}

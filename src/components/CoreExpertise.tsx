@@ -1,11 +1,28 @@
 "use client";
 
-import React from "react";
+import React, { useState } from "react";
 import Link from "next/link";
 import { motion } from "framer-motion";
-import { ArrowUpRight, Smartphone, Layers, Globe, Code2, Palette, ShoppingBag } from "lucide-react";
+import { ArrowUpRight, Smartphone, Layers, Globe, Code2, Palette, ShoppingBag, Send, CheckCircle2 } from "lucide-react";
 
 export function CoreExpertise() {
+  const [formData, setFormData] = useState({ name: "", contact: "", message: "" });
+  const [submitted, setSubmitted] = useState(false);
+
+  const handleInquirySubmit = (e: React.FormEvent) => {
+    e.preventDefault();
+    if (!formData.name.trim() || !formData.contact.trim()) return;
+
+    const text = `Hi Sachin, I am ${formData.name.trim()} (${formData.contact.trim()}). Project Inquiry: ${
+      formData.message.trim() || "Looking for Shopify AI / AI Agentic web development."
+    }`;
+    const whatsappUrl = `https://wa.me/919168727315?text=${encodeURIComponent(text)}`;
+    window.open(whatsappUrl, "_blank", "noopener,noreferrer");
+    setSubmitted(true);
+    setFormData({ name: "", contact: "", message: "" });
+    setTimeout(() => setSubmitted(false), 5000);
+  };
+
   const specialties = [
     {
       id: "responsive-apps",
@@ -29,10 +46,10 @@ export function CoreExpertise() {
       href: "/website-developer-nagpur",
     },
     {
-      id: "nextjs",
+      id: "ai-agentic",
       icon: <Layers className="h-5 w-5 text-[#111111]" />,
-      title: "Next.js\n& React",
-      description: "Scalable full-stack React applications with edge rendering.",
+      title: "AI Agentic\nDeveloper",
+      description: "Autonomous AI workflows, multi-agent systems & modern web apps.",
       href: "/website-developer-nagpur",
     },
     {
@@ -55,7 +72,7 @@ export function CoreExpertise() {
     <section id="specialties" className="w-full bg-white text-[#111111] py-20 lg:py-28">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         
-        {/* Section Header (matching PDF Page 1 bottom) */}
+        {/* Section Header */}
         <div className="flex flex-col lg:flex-row lg:items-end justify-between mb-14 gap-6">
           <div>
             <span className="text-sm sm:text-base font-bold text-[#FFA834] block mb-2 font-display">
@@ -70,11 +87,11 @@ export function CoreExpertise() {
           </div>
 
           <p className="text-sm sm:text-base text-zinc-600 max-w-md leading-relaxed font-sans font-normal">
-            Crafting high-performance Next.js web applications, clean WordPress portals, and high-converting Shopify e-commerce platforms for Nagpur &amp; global brands.
+            Crafting high-converting Shopify AI stores, autonomous AI Agentic Developer web apps, and clean WordPress portals for Nagpur &amp; global brands.
           </p>
         </div>
 
-        {/* Asymmetric Bento Layout matching PDF Page 1 (3x2 Light Grey Tiles + 1 Tall Black "SAY HELLO!" Card) */}
+        {/* Asymmetric Bento Layout: 6 Specialty Tiles (Col 8) + Quick Inquiry Black Form Card (Col 4) */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
           
           {/* Left 8 Columns: 6 Specialty Tiles */}
@@ -112,7 +129,7 @@ export function CoreExpertise() {
             ))}
           </div>
 
-          {/* Right 4 Columns: Tall Black "SAY HELLO!" Contact Card */}
+          {/* Right 4 Columns: Dark Black Card with Quick Project Inquiry Form + Direct Contact */}
           <motion.div
             initial={{ opacity: 0, y: 12 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -120,28 +137,98 @@ export function CoreExpertise() {
             transition={{ duration: 0.4, delay: 0.25 }}
             className="lg:col-span-4"
           >
-            <a
-              href="mailto:sachinbandebuche@gmail.com"
-              className="group flex flex-col justify-between h-full min-h-[280px] p-8 rounded-2xl bg-[#111111] hover:bg-black text-white shadow-xl transition-all duration-300"
-            >
-              <div className="flex justify-end">
-                <div className="w-12 h-12 rounded-full flex items-center justify-center text-[#FFA834] group-hover:bg-[#FFA834] group-hover:text-[#111111] transition-colors">
-                  <ArrowUpRight className="w-7 h-7 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+            <div className="flex flex-col justify-between h-full p-6 sm:p-7 rounded-2xl bg-[#111111] text-white shadow-xl border border-white/10">
+              
+              {/* Top Header */}
+              <div className="flex items-start justify-between gap-2 mb-5">
+                <div>
+                  <span className="text-[11px] font-bold tracking-wider text-[#FFA834] uppercase font-sans block mb-1">
+                    SAY HELLO!
+                  </span>
+                  <h3 className="text-xl font-bold font-display text-white">
+                    Start a Project
+                  </h3>
                 </div>
+                <a
+                  href="mailto:sachinbandebuche@gmail.com"
+                  aria-label="Send direct email"
+                  className="w-10 h-10 rounded-full bg-white/10 hover:bg-[#FFA834] text-[#FFA834] hover:text-[#111111] flex items-center justify-center transition-colors shrink-0"
+                >
+                  <ArrowUpRight className="w-5 h-5" />
+                </a>
               </div>
 
-              <div className="mt-auto">
-                <span className="text-xs font-bold tracking-wider text-[#FFA834] uppercase font-sans block mb-2">
-                  SAY HELLO!
-                </span>
-                <span className="text-lg sm:text-xl font-bold text-white block font-display break-all group-hover:text-[#FFA834] transition-colors">
+              {/* Quick Inquiry Form */}
+              <form onSubmit={handleInquirySubmit} className="space-y-3 font-sans mb-6">
+                <div>
+                  <input
+                    type="text"
+                    required
+                    value={formData.name}
+                    onChange={(e) => setFormData({ ...formData, name: e.target.value })}
+                    placeholder="Your Name *"
+                    aria-label="Your Name"
+                    className="w-full rounded-xl bg-white/[0.06] border border-white/15 px-3.5 py-2.5 text-xs sm:text-sm text-white placeholder-zinc-400 focus:border-[#FFA834] focus:bg-white/[0.1] focus:outline-none transition-all"
+                  />
+                </div>
+                <div>
+                  <input
+                    type="text"
+                    required
+                    value={formData.contact}
+                    onChange={(e) => setFormData({ ...formData, contact: e.target.value })}
+                    placeholder="WhatsApp / Email *"
+                    aria-label="WhatsApp or Email"
+                    className="w-full rounded-xl bg-white/[0.06] border border-white/15 px-3.5 py-2.5 text-xs sm:text-sm text-white placeholder-zinc-400 focus:border-[#FFA834] focus:bg-white/[0.1] focus:outline-none transition-all"
+                  />
+                </div>
+                <div>
+                  <textarea
+                    rows={2}
+                    value={formData.message}
+                    onChange={(e) => setFormData({ ...formData, message: e.target.value })}
+                    placeholder="Project idea (Shopify, AI Agentic, WordPress)..."
+                    aria-label="Project Details"
+                    className="w-full rounded-xl bg-white/[0.06] border border-white/15 px-3.5 py-2.5 text-xs sm:text-sm text-white placeholder-zinc-400 focus:border-[#FFA834] focus:bg-white/[0.1] focus:outline-none transition-all resize-none"
+                  />
+                </div>
+
+                <button
+                  type="submit"
+                  className="w-full inline-flex items-center justify-center gap-2 rounded-xl bg-[#FFA834] hover:bg-white text-[#111111] px-4 py-3 text-xs sm:text-sm font-bold transition-all active:scale-[0.98] cursor-pointer"
+                >
+                  {submitted ? (
+                    <>
+                      <CheckCircle2 className="w-4 h-4 text-emerald-700" />
+                      <span>Opening WhatsApp...</span>
+                    </>
+                  ) : (
+                    <>
+                      <span>Send Inquiry</span>
+                      <Send className="w-3.5 h-3.5" />
+                    </>
+                  )}
+                </button>
+              </form>
+
+              {/* Direct Email & Phone Footer cleanly formatted (zero awkward wrapping) */}
+              <div className="pt-4 border-t border-white/10">
+                <a
+                  href="mailto:sachinbandebuche@gmail.com"
+                  className="text-xs sm:text-sm font-bold text-white hover:text-[#FFA834] transition-colors font-display block truncate"
+                  title="sachinbandebuche@gmail.com"
+                >
                   sachinbandebuche@gmail.com
-                </span>
-                <p className="text-xs text-zinc-400 mt-2 font-sans">
+                </a>
+                <a
+                  href="tel:+919168727315"
+                  className="text-xs text-zinc-400 hover:text-white mt-1 font-sans block"
+                >
                   +91 9168727315 • WhatsApp &amp; Direct Line
-                </p>
+                </a>
               </div>
-            </a>
+
+            </div>
           </motion.div>
 
         </div>

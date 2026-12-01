@@ -23,22 +23,19 @@ export function AboutAndDetails() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-center">
             
-            {/* Left Side: Dark Organic Arch + Unobstructed Studio Cutout + Clean Bottom Badge (NEVER overlapping face) */}
+            {/* Left Side: Dark Organic Arch + Unobstructed Studio Cutout + Clean Bottom Badge */}
             <div className="lg:col-span-5 relative flex flex-col items-center">
               <div className="relative w-full max-w-[300px] sm:max-w-[370px] aspect-square flex items-end justify-center">
-                
-                {/* Bold Matte Black Organic Blob Shape */}
                 <div
                   aria-hidden="true"
                   className="absolute inset-x-3 sm:inset-x-4 top-6 bottom-0 rounded-t-[9rem] rounded-b-[2.5rem] bg-[#111111] shadow-xl -rotate-3"
                 />
 
-                {/* Transparent Studio Cutout Sitting Flush & Unobstructed */}
                 <div className="absolute inset-x-3 sm:inset-x-4 top-0 bottom-0 z-10 overflow-hidden rounded-b-[2.5rem] -rotate-3 flex items-end justify-center pointer-events-none">
                   <div className="rotate-3 w-[104%] h-[92%] translate-y-1 flex items-end justify-center">
                     <Image
                       src="/sachin-hero-cutout.png"
-                      alt="Sachin Bandebuche — Website Developer Nagpur"
+                      alt="Sachin Bandebuche — Shopify AI & AI Agentic Developer Nagpur"
                       width={520}
                       height={520}
                       className="w-full h-full object-contain object-bottom"
@@ -47,7 +44,7 @@ export function AboutAndDetails() {
                 </div>
               </div>
 
-              {/* "4+ Years of experience" positioned cleanly BELOW the portrait frame so zero pixels of the face are ever covered */}
+              {/* Clean bottom badge never overlapping face */}
               <div className="relative z-20 -mt-7 sm:-mt-8 self-center sm:self-end sm:mr-2 inline-flex items-center gap-3.5 rounded-2xl bg-white border border-black/10 px-4 py-2.5 sm:px-5 sm:py-3 shadow-xl">
                 <div className="w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-[#FFA834] flex items-center justify-center shrink-0 shadow-sm">
                   <span className="text-xl sm:text-2xl font-extrabold text-[#111111] font-display">
@@ -62,7 +59,7 @@ export function AboutAndDetails() {
               </div>
             </div>
 
-            {/* Right Side: Syne Display Title + Story + Stats + Download Resume */}
+            {/* Right Side */}
             <div className="lg:col-span-7 flex flex-col items-start text-left">
               <span className="text-sm sm:text-base font-bold text-[#FFA834] block mb-2 font-display">
                 Hello I&apos;m
@@ -74,17 +71,16 @@ export function AboutAndDetails() {
                   <span className="relative z-10">S</span>
                 </span>achin Bandebuche,
                 <br />
-                Shopify &amp; AI Developer
+                Shopify &amp; AI Agentic Developer
                 <span className="text-xl sm:text-3xl font-bold block mt-2">
                   Based in Nagpur
                 </span>
               </h2>
 
               <p className="text-sm sm:text-base text-zinc-600 leading-relaxed font-sans font-normal mb-8 max-w-xl">
-                I am a Shopify &amp; AI website developer with 4+ years of production experience, presently working on high-converting e-commerce storefronts, intelligent AI web tools, and sub-second Next.js business platforms for startups and commercial brands.
+                I am a Shopify AI Developer &amp; AI Agentic Developer with 4+ years of production experience, presently working on high-converting Shopify e-commerce stores, intelligent AI agentic workflows, and WordPress business portals for clients worldwide.
               </p>
 
-              {/* Metric Stats Row */}
               <div className="grid grid-cols-3 gap-4 sm:gap-10 mb-8 w-full max-w-md font-sans">
                 <div>
                   <div className="text-2xl sm:text-3xl font-bold text-[#111111] font-display">
@@ -112,7 +108,6 @@ export function AboutAndDetails() {
                 </div>
               </div>
 
-              {/* Download Resume Pill Button */}
               <a
                 href="https://sbresume.lovable.app/"
                 target="_blank"
@@ -177,6 +172,7 @@ export function AboutAndDetails() {
             {/* Right Column: Dynamic Detail Content (Col 7) */}
             <div className="lg:col-span-7 pt-2 sm:pt-4 font-sans">
               
+              {/* Tab 1: About Me */}
               {activeTab === "about" && (
                 <motion.div
                   initial={{ opacity: 0, y: 10 }}
@@ -184,10 +180,10 @@ export function AboutAndDetails() {
                   transition={{ duration: 0.3 }}
                 >
                   <h3 className="text-2xl sm:text-3xl font-bold text-[#111111] font-display mb-4">
-                    Shopify &amp; AI Developer Based in Nagpur
+                    Shopify &amp; AI • AI Agentic Developer
                   </h3>
                   <p className="text-sm sm:text-base text-zinc-600 leading-relaxed mb-8 font-normal">
-                    Sachin Bandebuche is a Shopify AI Developer with 4 years of hands-on experience in Nagpur, India — presently working on full-stack Next.js AI web apps, custom Shopify stores, and high-converting business portals trusted by commercial brands.
+                    Sachin Bandebuche is a Shopify AI Developer &amp; AI Agentic Developer with 4 years of hands-on experience in Nagpur, India — presently working on custom Shopify e-commerce platforms, autonomous AI agentic applications, and WordPress portals.
                   </p>
 
                   <div className="space-y-3 sm:space-y-4 text-sm sm:text-base border-t border-black/10 pt-6">
@@ -197,14 +193,18 @@ export function AboutAndDetails() {
                     </div>
                     <div className="grid grid-cols-1 sm:grid-cols-3 gap-1 sm:gap-4 py-1">
                       <span className="text-zinc-500 font-medium text-xs sm:text-sm">Role</span>
-                      <span className="sm:col-span-2 font-bold text-[#111111]">Shopify &amp; AI Developer (4 Years)</span>
+                      <span className="sm:col-span-2 font-bold text-[#111111]">Shopify &amp; AI • AI Agentic Developer</span>
                     </div>
                     <div className="grid grid-cols-1 sm:grid-cols-3 gap-1 sm:gap-4 py-1">
-                      <span className="text-zinc-500 font-medium text-xs sm:text-sm">Work Status</span>
+                      <span className="text-zinc-500 font-medium text-xs sm:text-sm">Status</span>
                       <span className="sm:col-span-2 inline-flex items-center gap-2 font-bold text-emerald-600">
                         <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
-                        <span>Presently Working • Open for Projects</span>
+                        <span>Presently working, open for projects</span>
                       </span>
+                    </div>
+                    <div className="grid grid-cols-1 sm:grid-cols-3 gap-1 sm:gap-4 py-1">
+                      <span className="text-zinc-500 font-medium text-xs sm:text-sm">Experience</span>
+                      <span className="sm:col-span-2 font-bold text-[#111111]">4+ years</span>
                     </div>
                     <div className="grid grid-cols-1 sm:grid-cols-3 gap-1 sm:gap-4 py-1">
                       <span className="text-zinc-500 font-medium text-xs sm:text-sm">City</span>
@@ -223,12 +223,6 @@ export function AboutAndDetails() {
                       </a>
                     </div>
                     <div className="grid grid-cols-1 sm:grid-cols-3 gap-1 sm:gap-4 py-1">
-                      <span className="text-zinc-500 font-medium text-xs sm:text-sm">GitHub</span>
-                      <a href="https://github.com/Bandebuche" target="_blank" rel="noopener noreferrer" className="sm:col-span-2 font-bold text-[#111111] hover:text-[#FFA834]">
-                        github.com/Bandebuche
-                      </a>
-                    </div>
-                    <div className="grid grid-cols-1 sm:grid-cols-3 gap-1 sm:gap-4 py-1">
                       <span className="text-zinc-500 font-medium text-xs sm:text-sm">Languages</span>
                       <span className="sm:col-span-2 font-bold text-[#111111]">English, Hindi, Marathi</span>
                     </div>
@@ -236,6 +230,7 @@ export function AboutAndDetails() {
                 </motion.div>
               )}
 
+              {/* Tab 2: Experience */}
               {activeTab === "experience" && (
                 <motion.div
                   initial={{ opacity: 0, y: 10 }}
@@ -249,7 +244,7 @@ export function AboutAndDetails() {
                     </h3>
                     <span className="inline-flex items-center gap-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/30 px-3 py-1 text-xs font-bold text-emerald-700">
                       <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse" />
-                      <span>Presently Working</span>
+                      <span>Presently working</span>
                     </span>
                   </div>
 
@@ -259,43 +254,69 @@ export function AboutAndDetails() {
                         <span className="text-xs font-bold text-[#FFA834]">4 Years Experience • Presently Working</span>
                       </div>
                       <h4 className="text-lg sm:text-xl font-bold text-[#111111] font-display mt-0.5">
-                        Shopify &amp; AI Developer (4 Years)
+                        Shopify AI Developer &amp; AI Agentic Developer
                       </h4>
                       <p className="text-sm text-zinc-600 mt-2 leading-relaxed">
-                        Presently working on building custom Shopify e-commerce stores, AI-powered automation workflows, Next.js full-stack web apps, and interactive operations dashboards. Specialized in Liquid theme customization, AI chat/agent integration, payment gateways (Razorpay, Stripe, UPI), and speed optimization with 35+ live production shipments.
+                        Presently working on building custom Shopify e-commerce storefronts, autonomous AI Agentic Developer workflows, full-stack interactive operations dashboards, and custom WordPress portals. Specialized in Liquid themes, AI agent automation, Razorpay/Stripe payment integration, and speed optimization with 35+ live deployments.
                       </p>
                       <ul className="mt-3 space-y-1.5 text-xs sm:text-sm text-zinc-700">
-                        <li>• Custom Shopify storefronts, D2C checkout funnels, and product feed optimization.</li>
-                        <li>• AI-integrated Next.js web applications, ticket support desks, and real-time analytics panels.</li>
-                        <li>• WordPress portals, Cloudflare edge deployments, and technical SEO architecture.</li>
+                        <li>• Custom Shopify stores, D2C checkout funnels, and product feed optimization.</li>
+                        <li>• AI Agentic web applications, automated ticket support desks, and live analytics panels.</li>
+                        <li>• WordPress &amp; WooCommerce portals, Cloudflare edge deployments, and technical SEO.</li>
                       </ul>
                     </div>
                   </div>
                 </motion.div>
               )}
 
+              {/* Tab 3: Education (Exact Polytechnic & RTMNU details requested) */}
               {activeTab === "education" && (
                 <motion.div
                   initial={{ opacity: 0, y: 10 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.3 }}
-                  className="bg-white rounded-2xl p-6 sm:p-8 shadow-sm"
+                  className="bg-white rounded-2xl p-6 sm:p-8 shadow-sm space-y-6"
                 >
-                  <h3 className="text-2xl font-bold text-[#111111] font-display mb-4">
-                    Education &amp; Engineering Background
+                  <h3 className="text-2xl font-bold text-[#111111] font-display">
+                    Education
                   </h3>
-                  <div className="border-l-2 border-[#FFA834] pl-4 space-y-1">
-                    <span className="text-xs font-bold text-[#FFA834]">Computer Science &amp; Web Systems</span>
-                    <h4 className="text-lg font-bold text-[#111111] font-display">
-                      Full-Stack Shopify &amp; AI Web Engineering
-                    </h4>
-                    <p className="text-sm text-zinc-600 mt-1">
-                      Focused expertise in Shopify store engineering, AI application workflows, React &amp; Next.js server rendering, REST API architecture, and technical SEO.
-                    </p>
+
+                  <div className="space-y-6">
+                    <div className="border-l-2 border-[#FFA834] pl-4">
+                      <span className="inline-flex items-center gap-1.5 text-xs font-bold text-emerald-600 mb-1">
+                        <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse" />
+                        <span>Pursuing</span>
+                      </span>
+                      <h4 className="text-lg font-bold text-[#111111] font-display">
+                        B.Tech (Pursuing)
+                      </h4>
+                      <p className="text-sm font-medium text-zinc-700 mt-0.5">
+                        From RTMNU University, Nagpur
+                      </p>
+                      <p className="text-xs sm:text-sm text-zinc-500 mt-1">
+                        Rashtrasant Tukadoji Maharaj Nagpur University — advancing engineering foundations in software systems, AI technologies, and scalable web architectures.
+                      </p>
+                    </div>
+
+                    <div className="border-l-2 border-[#111111] pl-4">
+                      <span className="text-xs font-bold text-[#FFA834]">
+                        Completed Diploma
+                      </span>
+                      <h4 className="text-lg font-bold text-[#111111] font-display mt-0.5">
+                        Diploma in Computer Science &amp; Computer Technology
+                      </h4>
+                      <p className="text-sm font-medium text-zinc-700 mt-0.5">
+                        Government Polytechnic Nagpur
+                      </p>
+                      <p className="text-xs sm:text-sm text-zinc-500 mt-1">
+                        Built core programming, web engineering, database management, and computer science fundamentals.
+                      </p>
+                    </div>
                   </div>
                 </motion.div>
               )}
 
+              {/* Tab 4: Skills (WordPress, Shopify, AI + core tools) */}
               {activeTab === "skills" && (
                 <motion.div
                   initial={{ opacity: 0, y: 10 }}
@@ -304,13 +325,32 @@ export function AboutAndDetails() {
                   className="bg-white rounded-2xl p-6 sm:p-8 shadow-sm"
                 >
                   <h3 className="text-2xl font-bold text-[#111111] font-display mb-4">
-                    Technical Stack &amp; Capabilities
+                    Skills &amp; Core Capabilities
                   </h3>
-                  <div className="flex flex-wrap gap-2 mb-5">
-                    {["Shopify Liquid", "AI Web Workflows", "Next.js 14", "React 18", "TypeScript", "Tailwind CSS", "WordPress", "WooCommerce", "Node.js", "REST APIs", "Google Apps Script", "Vercel Edge", "Technical SEO & GEO"].map((skill, idx) => (
+                  <div className="flex flex-wrap gap-2.5 mb-5">
+                    {[
+                      "WordPress",
+                      "Shopify",
+                      "AI",
+                      "AI Agentic Developer",
+                      "Shopify Liquid",
+                      "WooCommerce",
+                      "AI Web Workflows",
+                      "React",
+                      "TypeScript",
+                      "Tailwind CSS",
+                      "Node.js",
+                      "REST APIs",
+                      "Google Apps Script",
+                      "Technical SEO & GEO"
+                    ].map((skill, idx) => (
                       <span
                         key={idx}
-                        className="px-3.5 py-2 rounded-lg bg-[#F5F5F5] text-xs font-bold text-[#111111]"
+                        className={`px-4 py-2 rounded-lg text-xs font-bold ${
+                          idx < 4
+                            ? "bg-[#111111] text-white"
+                            : "bg-[#F5F5F5] text-[#111111]"
+                        }`}
                       >
                         {skill}
                       </span>
@@ -322,6 +362,7 @@ export function AboutAndDetails() {
                 </motion.div>
               )}
 
+              {/* Tab 5: Services & NAP */}
               {activeTab === "services" && (
                 <motion.div
                   initial={{ opacity: 0, y: 10 }}
@@ -333,7 +374,10 @@ export function AboutAndDetails() {
                     Nagpur Office &amp; NAP Credentials
                   </h3>
                   <p className="text-zinc-600">
-                    <strong className="text-[#111111]">Developer:</strong> Sachin Bandebuche — Shopify &amp; AI Developer (4 Years • Presently Working)
+                    <strong className="text-[#111111]">Developer:</strong> Sachin Bandebuche — Shopify &amp; AI • AI Agentic Developer
+                  </p>
+                  <p className="text-zinc-600">
+                    <strong className="text-[#111111]">Status:</strong> Presently working, open for projects
                   </p>
                   <p className="text-zinc-600">
                     <strong className="text-[#111111]">Service Area:</strong> Nagpur, Maharashtra, India (440001) &amp; Global Remote

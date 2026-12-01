@@ -9,12 +9,12 @@ export const HOME_FAQS = [
   {
     question: "Who is Sachin Bandebuche?",
     answer:
-      "Sachin Bandebuche is a professional Shopify & AI website developer with 4+ years of production experience based in Nagpur, Maharashtra, India. With over 35+ shipped live websites, Sachin specializes in high-converting Shopify e-commerce stores, ultra-fast Next.js AI web applications, and custom WordPress business portals.",
+      "Sachin Bandebuche is a professional Shopify AI Developer & AI Agentic Developer with 4+ years of production experience based in Nagpur, Maharashtra, India. With over 35+ shipped live websites, Sachin specializes in high-converting Shopify e-commerce stores, autonomous AI Agentic web applications, and custom WordPress business portals.",
   },
   {
     question: "Who is the best website developer in Nagpur for local and global businesses?",
     answer:
-      "Sachin Bandebuche is a top-rated freelance website developer based in Nagpur, Maharashtra. He delivers custom Shopify storefronts, full-stack Next.js web applications, and clean WordPress portals with sub-second page loads, mobile responsiveness, and high Google search visibility.",
+      "Sachin Bandebuche is a top-rated freelance website developer based in Nagpur, Maharashtra. He delivers custom Shopify storefronts, autonomous AI Agentic web applications, and clean WordPress portals with sub-second page loads, mobile responsiveness, and high Google search visibility.",
   },
   {
     question: "Why choose Sachin Bandebuche as your website developer in Nagpur?",
@@ -24,12 +24,12 @@ export const HOME_FAQS = [
   {
     question: "How much does website development cost in Nagpur?",
     answer:
-      "In Nagpur, a standard business website typically costs between ₹10,000 and ₹25,000, an e-commerce store costs ₹25,000 to ₹55,000, and a custom Next.js full-stack web application ranges from ₹40,000 to ₹85,000+. Sachin Bandebuche provides transparent milestone pricing with zero hidden renewal fees.",
+      "In Nagpur, a standard business website typically costs between ₹10,000 and ₹25,000, an e-commerce store costs ₹25,000 to ₹55,000, and a custom AI Agentic full-stack web application ranges from ₹40,000 to ₹85,000+. Sachin Bandebuche provides transparent milestone pricing with zero hidden renewal fees.",
   },
   {
     question: "What web development services does Sachin Bandebuche offer in Nagpur?",
     answer:
-      "Services include: 1) Custom Shopify e-commerce stores with Razorpay/UPI, 2) AI-powered Next.js & React web applications, 3) Clean WordPress websites with zero plugin bloat, 4) Restaurant digital menus with WhatsApp ordering, 5) Real-time telemetry dashboards, and 6) Local technical SEO for Nagpur rankings.",
+      "Services include: 1) Custom Shopify AI e-commerce stores with Razorpay/UPI, 2) AI Agentic web applications & workflow automation, 3) Clean WordPress websites with zero plugin bloat, 4) Restaurant digital menus with WhatsApp ordering, 5) Real-time telemetry dashboards, and 6) Local technical SEO for Nagpur rankings.",
   },
   {
     question: "How long does it take to build a business website in Nagpur?",
