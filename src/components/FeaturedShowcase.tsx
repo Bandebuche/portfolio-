@@ -111,7 +111,7 @@ export function FeaturedShowcase({ projects }: FeaturedShowcaseProps) {
 
                 {/* Title & Right Launch Arrow matching PDF Page 2 */}
                 <div className="flex items-center justify-between gap-4">
-                  <h3 className="text-2xl sm:text-3xl font-bold tracking-tight text-[#111111] font-display group-hover:text-[#FFA834] transition-colors">
+                  <h3 className="text-xl sm:text-2xl lg:text-3xl font-bold tracking-tight text-[#111111] font-display group-hover:text-[#FFA834] transition-colors">
                     {project.title}
                   </h3>
 

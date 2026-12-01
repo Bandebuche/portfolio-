@@ -58,7 +58,7 @@ export function FloatingDock({ socials }: FloatingDockProps) {
       id: "resume",
       label: "Resume",
       href: socials.resume,
-      icon: <ResumeIcon className="w-4 h-4 text-aleph-gold" />,
+      icon: <ResumeIcon className="w-4 h-4 text-[#FFA834]" />,
       external: true,
     },
   ];

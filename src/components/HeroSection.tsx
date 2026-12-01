@@ -12,21 +12,21 @@ interface HeroSectionProps {
 
 export function HeroSection({ profile }: HeroSectionProps) {
   return (
-    <section className="relative flex flex-col justify-center items-center pt-28 pb-16 md:pt-36 md:pb-24 overflow-hidden bg-[#FDF3EA] text-[#111111]">
+    <section className="relative flex flex-col justify-center items-center pt-24 pb-16 sm:pt-28 md:pt-36 md:pb-24 overflow-hidden bg-[#FDF3EA] text-[#111111]">
       <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 w-full">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-8 items-center">
           
           {/* Left Column: Heading, Bio, CTAs, Social Proof (Col 7) */}
           <div className="lg:col-span-7 flex flex-col items-start text-left">
             
-            {/* Greeting with horizontal accent line (PDF Page 1) */}
+            {/* Greeting with horizontal accent line */}
             <motion.div
               initial={{ opacity: 0, y: 15 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.4 }}
               className="flex items-center gap-3 mb-4"
             >
-              <span className="w-11 h-[2px] bg-[#111111]" />
+              <span className="w-9 sm:w-11 h-[2px] bg-[#111111]" />
               <span className="text-base sm:text-xl font-bold text-[#111111] font-display">
                 Hello, I&apos;m <span className="inline-block">✌️</span>
               </span>
@@ -37,51 +37,51 @@ export function HeroSection({ profile }: HeroSectionProps) {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: 0.1 }}
-              className="text-5xl sm:text-7xl lg:text-[5.5rem] font-bold tracking-tight text-[#111111] leading-[1.02] mb-6 font-display"
+              className="text-[2.65rem] sm:text-6xl md:text-7xl lg:text-[5.25rem] font-bold tracking-tight text-[#111111] leading-[1.04] mb-5 sm:mb-6 font-display break-words w-full"
             >
               <span className="relative inline-block">
-                <span className="absolute bottom-1 sm:bottom-2 -left-2 w-12 h-12 sm:w-20 sm:h-20 rounded-full bg-[#FFA834] z-0" />
+                <span className="absolute bottom-1 sm:bottom-2 -left-1.5 sm:-left-2 w-10 h-10 sm:w-16 sm:h-16 lg:w-20 lg:h-20 rounded-full bg-[#FFA834] z-0" />
                 <span className="relative z-10">S</span>
               </span>achin
               <br />
               Bandebuche
             </motion.h1>
 
-            {/* Subtitle in clean DM Sans Medium/Bold */}
+            {/* Subtitle in clean DM Sans */}
             <motion.div
               initial={{ opacity: 0, y: 15 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.45, delay: 0.18 }}
               className="mb-4 font-sans"
             >
-              <h2 className="text-lg sm:text-xl font-bold text-[#111111]/90 font-sans tracking-normal">
-                Website Developer <span className="text-zinc-400 font-normal mx-1.5">|</span> Based in Nagpur, India
+              <h2 className="text-base sm:text-xl font-bold text-[#111111]/90 font-sans tracking-normal">
+                Shopify &amp; AI Website Developer <span className="text-zinc-400 font-normal mx-1.5">|</span> Based in Nagpur, India
               </h2>
             </motion.div>
 
-            {/* Concise intro paragraph (SEO + GEO clear factual sentence) */}
+            {/* Concise intro paragraph */}
             <motion.p
               initial={{ opacity: 0, y: 15 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: 0.22 }}
-              className="text-sm sm:text-base text-zinc-600 max-w-xl leading-relaxed mb-8 font-sans font-normal"
+              className="text-sm sm:text-base text-zinc-600 max-w-xl leading-relaxed mb-7 sm:mb-8 font-sans font-normal"
             >
-              Independent freelance website developer in Nagpur building fast <strong className="text-[#111111] font-semibold">Next.js web applications</strong>, custom <strong className="text-[#111111] font-semibold">WordPress portals</strong>, and high-converting <strong className="text-[#111111] font-semibold">Shopify stores</strong> for businesses worldwide.
+              Shopify &amp; AI website developer with 4+ years of experience building high-converting <strong className="text-[#111111] font-semibold">Shopify stores</strong>, <strong className="text-[#111111] font-semibold">AI-powered Next.js web apps</strong>, and custom <strong className="text-[#111111] font-semibold">WordPress portals</strong> for businesses worldwide.
             </motion.p>
 
-            {/* Action Buttons: "Let's Talk ↗" and "My Work ↗" */}
+            {/* Action Buttons */}
             <motion.div
               initial={{ opacity: 0, y: 15 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: 0.26 }}
-              className="flex flex-wrap items-center gap-4 mb-12 w-full font-sans"
+              className="flex flex-wrap items-center gap-3 sm:gap-4 mb-10 sm:mb-12 w-full font-sans"
             >
               <a
                 href={profile.socials.whatsapp}
                 target="_blank"
                 rel="noopener noreferrer"
                 title="Chat on WhatsApp: +91 9168727315"
-                className="inline-flex items-center gap-2 rounded-lg bg-[#111111] hover:bg-[#FFA834] text-white hover:text-[#111111] px-7 py-3.5 text-sm font-semibold transition-all duration-300 shadow-sm active:scale-95"
+                className="inline-flex items-center justify-center gap-2 rounded-lg bg-[#111111] hover:bg-[#FFA834] text-white hover:text-[#111111] px-6 sm:px-7 py-3 sm:py-3.5 text-sm font-semibold transition-all duration-300 shadow-sm active:scale-95"
               >
                 <span>Let&apos;s Talk</span>
                 <ArrowUpRight className="w-4 h-4" />
@@ -89,22 +89,22 @@ export function HeroSection({ profile }: HeroSectionProps) {
 
               <a
                 href="#portfolio"
-                className="inline-flex items-center gap-2 rounded-lg border border-black/25 hover:border-black bg-transparent hover:bg-black hover:text-white text-[#111111] px-7 py-3.5 text-sm font-semibold transition-all duration-300 active:scale-95"
+                className="inline-flex items-center justify-center gap-2 rounded-lg border border-black/25 hover:border-black bg-transparent hover:bg-black hover:text-white text-[#111111] px-6 sm:px-7 py-3 sm:py-3.5 text-sm font-semibold transition-all duration-300 active:scale-95"
               >
                 <span>My Work</span>
                 <ArrowUpRight className="w-4 h-4" />
               </a>
             </motion.div>
 
-            {/* Metric & Quick Social Handles Bar (matching PDF Page 1 bottom) */}
+            {/* Metric & Quick Social Handles Bar */}
             <motion.div
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               transition={{ duration: 0.5, delay: 0.3 }}
-              className="flex flex-wrap items-center gap-4 sm:gap-6 text-sm text-[#111111] font-sans"
+              className="flex flex-wrap items-center gap-3 sm:gap-6 text-sm text-[#111111] font-sans"
             >
               <div className="flex items-baseline gap-2">
-                <span className="text-3xl sm:text-4xl font-bold text-[#111111] font-display">
+                <span className="text-2xl sm:text-4xl font-bold text-[#111111] font-display">
                   35+
                 </span>
                 <span className="text-xs sm:text-sm font-medium text-zinc-700">
@@ -112,9 +112,9 @@ export function HeroSection({ profile }: HeroSectionProps) {
                 </span>
               </div>
 
-              <span className="text-zinc-400">|</span>
+              <span className="hidden sm:inline text-zinc-400">|</span>
 
-              <div className="flex items-center gap-4 font-bold text-[#111111] text-sm">
+              <div className="flex flex-wrap items-center gap-3 sm:gap-4 font-bold text-[#111111] text-xs sm:text-sm">
                 <a
                   href={profile.socials.github}
                   target="_blank"
@@ -152,27 +152,22 @@ export function HeroSection({ profile }: HeroSectionProps) {
 
           </div>
 
-          {/* Right Column: Signature Angled Orange Card + Transparent Studio Cutout + Cursive Watermark + Rotating Badge */}
-          <div className="lg:col-span-5 relative flex justify-center items-center">
+          {/* Right Column: Clean Angled Orange Graphic Card (NO background name!) + Transparent Studio Cutout + Rotating Badge */}
+          <div className="lg:col-span-5 relative flex justify-center items-center px-3 sm:px-0">
             <motion.div
               initial={{ opacity: 0, scale: 0.95 }}
               animate={{ opacity: 1, scale: 1 }}
               transition={{ duration: 0.6, delay: 0.2 }}
-              className="relative w-full max-w-[430px] sm:max-w-[460px] aspect-square flex items-end justify-center"
+              className="relative w-full max-w-[330px] sm:max-w-[420px] lg:max-w-[460px] aspect-square flex items-end justify-center"
             >
-              {/* Angled Golden-Orange Blob/Card matching PDF Page 1 */}
+              {/* Clean Angled Golden-Orange Shape (Background name removed as requested) */}
               <div
                 aria-hidden="true"
-                className="absolute inset-x-3 sm:inset-x-4 top-6 bottom-0 rounded-[3rem] sm:rounded-[4rem] bg-gradient-to-tr from-[#FF981A] via-[#FFA834] to-[#FFB950] shadow-xl overflow-hidden -rotate-6"
-              >
-                {/* Flowing white cursive signature across orange card behind portrait */}
-                <div className="absolute inset-0 flex items-center justify-center font-signature text-white/60 text-5xl sm:text-6xl select-none pointer-events-none -rotate-12 -translate-y-4">
-                  Sachin Bandebuche
-                </div>
-              </div>
+                className="absolute inset-x-3 sm:inset-x-4 top-6 bottom-0 rounded-[2.5rem] sm:rounded-[4rem] bg-gradient-to-tr from-[#FF981A] via-[#FFA834] to-[#FFB950] shadow-xl overflow-hidden -rotate-6"
+              />
 
-              {/* Transparent Studio Cutout Portrait framed pixel-flush inside bottom of angled card */}
-              <div className="absolute inset-x-3 sm:inset-x-4 top-0 bottom-0 z-10 overflow-hidden rounded-b-[3rem] sm:rounded-b-[4rem] -rotate-6 flex items-end justify-center pointer-events-none">
+              {/* Transparent Studio Cutout Portrait framed flush inside bottom of angled card */}
+              <div className="absolute inset-x-3 sm:inset-x-4 top-0 bottom-0 z-10 overflow-hidden rounded-b-[2.5rem] sm:rounded-b-[4rem] -rotate-6 flex items-end justify-center pointer-events-none">
                 <div className="rotate-6 w-[104%] h-[92%] translate-y-2 flex items-end justify-center">
                   <Image
                     src="/sachin-hero-cutout.png"
@@ -189,7 +184,7 @@ export function HeroSection({ profile }: HeroSectionProps) {
               <a
                 href="#specialties"
                 aria-label="Scroll down to specialties"
-                className="absolute -bottom-4 right-2 sm:-right-3 z-20 w-24 h-24 sm:w-28 sm:h-28 rounded-full bg-[#111111] hover:bg-[#FFA834] text-white hover:text-black transition-all duration-300 shadow-2xl flex items-center justify-center group active:scale-95"
+                className="absolute -bottom-3 right-0 sm:-bottom-4 sm:-right-3 z-20 w-20 h-20 sm:w-28 sm:h-28 rounded-full bg-[#111111] hover:bg-[#FFA834] text-white hover:text-black transition-all duration-300 shadow-2xl flex items-center justify-center group active:scale-95"
               >
                 <svg
                   className="absolute inset-0 w-full h-full animate-[spin_12s_linear_infinite]"
@@ -207,8 +202,8 @@ export function HeroSection({ profile }: HeroSectionProps) {
                   </text>
                 </svg>
 
-                <div className="relative z-10 flex items-center justify-center w-8 h-8 rounded-full bg-white text-black group-hover:bg-black group-hover:text-white transition-colors">
-                  <ArrowDown className="w-4 h-4 transition-transform group-hover:translate-y-0.5" />
+                <div className="relative z-10 flex items-center justify-center w-7 h-7 sm:w-8 sm:h-8 rounded-full bg-white text-black group-hover:bg-black group-hover:text-white transition-colors">
+                  <ArrowDown className="w-3.5 h-3.5 sm:w-4 sm:h-4 transition-transform group-hover:translate-y-0.5" />
                 </div>
               </a>
 

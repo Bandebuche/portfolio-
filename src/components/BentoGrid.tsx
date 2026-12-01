@@ -5,6 +5,7 @@ import { BentoCard } from "./BentoCard";
 import { CategoryFilter } from "./CategoryFilter";
 import { Project } from "@/types/portfolio";
 import { AnimatePresence, motion } from "framer-motion";
+import { ArrowDown, ArrowUp } from "lucide-react";
 
 interface BentoGridProps {
   initialProjects: Project[];
@@ -13,6 +14,9 @@ interface BentoGridProps {
 export function BentoGrid({ initialProjects }: BentoGridProps) {
   const [selectedCategory, setSelectedCategory] = useState("All");
   const [searchQuery, setSearchQuery] = useState("");
+  const [showAll, setShowAll] = useState(false);
+
+  const INITIAL_VISIBLE = 6;
 
   const categories = useMemo(() => {
     const preferredOrder = ["All", "AI Web Apps", "Dashboards", "E-Commerce / SaaS", "WordPress"];
@@ -47,6 +51,17 @@ export function BentoGrid({ initialProjects }: BentoGridProps) {
     });
   }, [initialProjects, selectedCategory, searchQuery]);
 
+  // If user searches or clicked "More", show all matching; otherwise show first 6 cleanly
+  const isSearching = searchQuery.trim().length > 0;
+  const displayedProjects =
+    showAll || isSearching ? filteredProjects : filteredProjects.slice(0, INITIAL_VISIBLE);
+  const remainingCount = Math.max(0, filteredProjects.length - INITIAL_VISIBLE);
+
+  const handleCategoryChange = (cat: string) => {
+    setSelectedCategory(cat);
+    setShowAll(false);
+  };
+
   return (
     <section id="all-projects" className="w-full bg-[#F5F5F5] text-[#111111] py-20 lg:py-28">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
@@ -66,7 +81,7 @@ export function BentoGrid({ initialProjects }: BentoGridProps) {
               </p>
             </div>
             <div className="text-xs text-zinc-500 font-bold font-sans">
-              Showing {filteredProjects.length} of {initialProjects.length}
+              Showing {displayedProjects.length} of {filteredProjects.length}
             </div>
           </div>
         </div>
@@ -75,20 +90,43 @@ export function BentoGrid({ initialProjects }: BentoGridProps) {
         <CategoryFilter
           categories={categories}
           selectedCategory={selectedCategory}
-          onSelectCategory={setSelectedCategory}
+          onSelectCategory={handleCategoryChange}
           searchQuery={searchQuery}
           onSearchChange={setSearchQuery}
           totalCount={initialProjects.length}
         />
 
-        {/* Grid of Projects */}
-        <motion.div layout className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
+        {/* Grid of Projects (6 visible initially, expandable with More) */}
+        <motion.div layout className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
           <AnimatePresence mode="popLayout">
-            {filteredProjects.map((project, index) => (
+            {displayedProjects.map((project, index) => (
               <BentoCard key={project.id} project={project} index={index} />
             ))}
           </AnimatePresence>
         </motion.div>
+
+        {/* Show More / Show Less Toggle Button when > 6 matching items */}
+        {!isSearching && remainingCount > 0 && (
+          <div className="mt-10 flex justify-center">
+            <button
+              type="button"
+              onClick={() => setShowAll((prev) => !prev)}
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-xl bg-[#111111] hover:bg-[#FFA834] text-white hover:text-[#111111] px-8 py-4 text-sm font-bold tracking-wide shadow-md transition-all duration-300 cursor-pointer active:scale-95 font-sans"
+            >
+              {showAll ? (
+                <>
+                  <span>Show Less</span>
+                  <ArrowUp className="w-4 h-4" />
+                </>
+              ) : (
+                <>
+                  <span>More ({remainingCount} More Websites)</span>
+                  <ArrowDown className="w-4 h-4" />
+                </>
+              )}
+            </button>
+          </div>
+        )}
 
         {/* Empty State */}
         {filteredProjects.length === 0 && (
@@ -101,6 +139,7 @@ export function BentoGrid({ initialProjects }: BentoGridProps) {
               onClick={() => {
                 setSelectedCategory("All");
                 setSearchQuery("");
+                setShowAll(false);
               }}
               className="text-xs font-bold text-[#FFA834] hover:underline font-sans"
             >

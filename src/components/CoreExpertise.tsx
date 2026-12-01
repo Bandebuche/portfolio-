@@ -78,7 +78,7 @@ export function CoreExpertise() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
           
           {/* Left 8 Columns: 6 Specialty Tiles */}
-          <div className="lg:col-span-8 grid grid-cols-1 sm:grid-cols-3 gap-5">
+          <div className="lg:col-span-8 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-5">
             {specialties.map((item, idx) => (
               <motion.div
                 key={item.id}

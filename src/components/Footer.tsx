@@ -18,11 +18,11 @@ export function Footer({ profile }: FooterProps) {
   };
 
   return (
-    <footer className="w-full bg-[#111111] text-white pt-16 pb-10 px-4 sm:px-6 lg:px-8 font-sans">
+    <footer className="w-full bg-[#111111] text-white pt-16 pb-24 px-4 sm:px-6 lg:px-8 font-sans overflow-hidden">
       <div className="mx-auto max-w-7xl">
         
         {/* Top & Middle Grid matching PDF Page 4 */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-10 mb-14">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-10 mb-12 sm:mb-14">
           
           {/* Left Column: "Let's work together" */}
           <div className="lg:col-span-4 flex flex-col justify-between">
@@ -39,7 +39,7 @@ export function Footer({ profile }: FooterProps) {
               <div className="flex flex-wrap items-center gap-3 text-xs sm:text-sm text-zinc-300 font-sans">
                 <span>Based in Nagpur, India</span>
                 <span className="text-zinc-600">|</span>
-                <div className="flex items-center gap-3 font-medium">
+                <div className="flex flex-wrap items-center gap-3 font-medium">
                   <a
                     href={profile.socials.github}
                     target="_blank"
@@ -77,18 +77,18 @@ export function Footer({ profile }: FooterProps) {
             </div>
           </div>
 
-          {/* Right 2 Cards Side-by-Side (matching PDF Page 4 exact 2-box grid) */}
+          {/* Right 2 Cards Side-by-Side */}
           <div className="lg:col-span-8 grid grid-cols-1 sm:grid-cols-2 gap-5">
             {/* Card 1: Email */}
             <a
               href="mailto:sachinbandebuche@gmail.com"
-              className="group p-7 rounded-2xl bg-transparent hover:bg-white/[0.04] border border-white/15 hover:border-[#FFA834] transition-all duration-300 flex flex-col justify-between min-h-[155px]"
+              className="group p-6 sm:p-7 rounded-2xl bg-transparent hover:bg-white/[0.04] border border-white/15 hover:border-[#FFA834] transition-all duration-300 flex flex-col justify-between min-h-[140px] sm:min-h-[155px]"
             >
               <span className="text-sm font-bold text-white font-display leading-snug">
                 Looking for a website developer?
               </span>
-              <div className="flex items-center justify-between gap-3 mt-8">
-                <span className="text-sm sm:text-base font-bold font-display text-[#FFA834] break-all">
+              <div className="flex items-center justify-between gap-3 mt-6 sm:mt-8">
+                <span className="text-xs sm:text-base font-bold font-display text-[#FFA834] break-all">
                   sachinbandebuche@gmail.com
                 </span>
                 <ArrowUpRight className="w-5 h-5 text-white/70 group-hover:text-[#FFA834] shrink-0 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
@@ -100,12 +100,12 @@ export function Footer({ profile }: FooterProps) {
               href={profile.socials.whatsapp}
               target="_blank"
               rel="noopener noreferrer"
-              className="group p-7 rounded-2xl bg-transparent hover:bg-white/[0.04] border border-white/15 hover:border-[#FFA834] transition-all duration-300 flex flex-col justify-between min-h-[155px]"
+              className="group p-6 sm:p-7 rounded-2xl bg-transparent hover:bg-white/[0.04] border border-white/15 hover:border-[#FFA834] transition-all duration-300 flex flex-col justify-between min-h-[140px] sm:min-h-[155px]"
             >
               <span className="text-sm font-bold text-white font-display leading-snug">
                 Want a direct call or WhatsApp quote?
               </span>
-              <div className="flex items-center justify-between gap-3 mt-8">
+              <div className="flex items-center justify-between gap-3 mt-6 sm:mt-8">
                 <span className="text-base sm:text-lg font-bold font-display text-[#FFA834]">
                   +91 9168727315
                 </span>
@@ -116,20 +116,20 @@ export function Footer({ profile }: FooterProps) {
 
         </div>
 
-        {/* Giant Warm Peach Extended Display Wordmark matching PDF Page 4 ("MARK HENRY") */}
-        <div className="relative py-6 sm:py-8 select-none pointer-events-none text-center overflow-hidden">
-          <span className="text-[2.1rem] sm:text-[4.6rem] md:text-[6.2rem] lg:text-[7.2rem] font-extrabold uppercase tracking-tight text-[#F6DFC9] whitespace-nowrap block font-display leading-none">
-            SACHIN BANDEBUCHE
+        {/* Full Unclipped Giant Display Name "SACHIN" scaling responsively across all screens */}
+        <div className="relative py-4 sm:py-8 select-none pointer-events-none text-center w-full overflow-hidden">
+          <span className="text-[clamp(3.6rem,20vw,13.5rem)] font-extrabold uppercase tracking-[0.04em] text-[#F6DFC9] whitespace-nowrap block font-display leading-none mx-auto">
+            SACHIN
           </span>
         </div>
 
         {/* Bottom Bar: Copyright on left, Back to Top on right */}
-        <div className="pt-8 border-t border-white/15 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-sans text-zinc-400">
+        <div className="pt-8 border-t border-white/15 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-sans text-zinc-400 text-center sm:text-left">
           <div>
             ©{new Date().getFullYear()} Sachin Bandebuche, All Rights Reserved
           </div>
 
-          <div className="flex items-center gap-6">
+          <div className="flex flex-wrap items-center justify-center gap-5 sm:gap-6">
             <Link href="/llms.txt" className="hover:text-white transition-colors">
               llms.txt
             </Link>

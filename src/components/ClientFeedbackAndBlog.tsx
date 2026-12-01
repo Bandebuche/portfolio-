@@ -155,7 +155,7 @@ export function ClientFeedbackAndBlog() {
         </div>
 
         {/* Subtle Brand / Stack Logo Strip matching PDF Page 3 */}
-        <div className="py-10 border-t border-b border-black/[0.08] flex flex-wrap items-center justify-between gap-6 sm:gap-10 mb-24 px-2">
+        <div className="py-10 border-t border-b border-black/[0.08] flex flex-wrap items-center justify-center sm:justify-between gap-6 sm:gap-10 mb-20 sm:mb-24 px-2">
           {techPartners.map((name, pIdx) => (
             <span
               key={pIdx}
