@@ -3,9 +3,9 @@ import { Profile } from "@/types/portfolio";
 export const DEFAULT_PROFILE: Profile = {
   name: "Sachin Bandebuche",
   handle: "@sachin_bandebuche",
-  role: "Shopify AI Developer & AI Agentic Developer",
-  tagline: "Website Developer in Nagpur | Shopify AI, AI Agentic & WordPress",
-  bio: "Sachin Bandebuche is a Shopify AI Developer & AI Agentic Developer based in Nagpur, Maharashtra building high-converting Shopify stores, AI agentic applications, and WordPress portals.",
+  role: "WordPress Developer & AI Agentic Developer",
+  tagline: "Website Developer in Nagpur | WordPress, AI Agentic & Shopify",
+  bio: "Sachin Bandebuche is a WordPress Developer & AI Agentic Developer based in Nagpur, Maharashtra building custom WordPress portals, intelligent AI agentic workflows, and Shopify e-commerce stores.",
   avatar: "/sachin-profile.jpg",
   resumeUrl: "https://sbresume.lovable.app/",
   email: "sachinbandebuche@gmail.com",

@@ -87,7 +87,7 @@ export function CoreExpertise() {
           </div>
 
           <p className="text-sm sm:text-base text-zinc-600 max-w-md leading-relaxed font-sans font-normal">
-            Crafting high-converting Shopify AI stores, autonomous AI Agentic Developer web apps, and clean WordPress portals for Nagpur &amp; global brands.
+            Crafting custom WordPress portals, autonomous AI Agentic Developer web apps, and high-converting Shopify e-commerce stores for Nagpur &amp; global brands.
           </p>
         </div>
 

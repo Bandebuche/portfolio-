@@ -71,14 +71,14 @@ export function AboutAndDetails() {
                   <span className="relative z-10">S</span>
                 </span>achin Bandebuche,
                 <br />
-                Shopify &amp; AI Agentic Developer
+                WordPress &amp; AI Agentic Developer
                 <span className="text-xl sm:text-3xl font-bold block mt-2">
                   Based in Nagpur
                 </span>
               </h2>
 
               <p className="text-sm sm:text-base text-zinc-600 leading-relaxed font-sans font-normal mb-8 max-w-xl">
-                I am a Shopify AI Developer &amp; AI Agentic Developer with 4+ years of production experience, presently working on high-converting Shopify e-commerce stores, intelligent AI agentic workflows, and WordPress business portals for clients worldwide.
+                I am a WordPress Developer &amp; AI Agentic Developer with 4+ years of production experience, presently working on custom WordPress business portals, intelligent AI agentic workflows, and high-converting Shopify e-commerce stores for clients worldwide.
               </p>
 
               <div className="grid grid-cols-3 gap-4 sm:gap-10 mb-8 w-full max-w-md font-sans">
@@ -180,10 +180,10 @@ export function AboutAndDetails() {
                   transition={{ duration: 0.3 }}
                 >
                   <h3 className="text-2xl sm:text-3xl font-bold text-[#111111] font-display mb-4">
-                    Shopify &amp; AI • AI Agentic Developer
+                    WordPress Developer &amp; AI Agentic Developer
                   </h3>
                   <p className="text-sm sm:text-base text-zinc-600 leading-relaxed mb-8 font-normal">
-                    Sachin Bandebuche is a Shopify AI Developer &amp; AI Agentic Developer with 4 years of hands-on experience in Nagpur, India — presently working on custom Shopify e-commerce platforms, autonomous AI agentic applications, and WordPress portals.
+                    Sachin Bandebuche is a WordPress Developer &amp; AI Agentic Developer with 4 years of hands-on experience in Nagpur, India — presently working on custom WordPress business portals, autonomous AI agentic applications, and Shopify e-commerce platforms.
                   </p>
 
                   <div className="space-y-3 sm:space-y-4 text-sm sm:text-base border-t border-black/10 pt-6">
@@ -193,7 +193,7 @@ export function AboutAndDetails() {
                     </div>
                     <div className="grid grid-cols-1 sm:grid-cols-3 gap-1 sm:gap-4 py-1">
                       <span className="text-zinc-500 font-medium text-xs sm:text-sm">Role</span>
-                      <span className="sm:col-span-2 font-bold text-[#111111]">Shopify &amp; AI • AI Agentic Developer</span>
+                      <span className="sm:col-span-2 font-bold text-[#111111]">WordPress Developer &amp; AI Agentic Developer</span>
                     </div>
                     <div className="grid grid-cols-1 sm:grid-cols-3 gap-1 sm:gap-4 py-1">
                       <span className="text-zinc-500 font-medium text-xs sm:text-sm">Status</span>
@@ -254,15 +254,15 @@ export function AboutAndDetails() {
                         <span className="text-xs font-bold text-[#FFA834]">4 Years Experience • Presently Working</span>
                       </div>
                       <h4 className="text-lg sm:text-xl font-bold text-[#111111] font-display mt-0.5">
-                        Shopify AI Developer &amp; AI Agentic Developer
+                        WordPress Developer &amp; AI Agentic Developer
                       </h4>
                       <p className="text-sm text-zinc-600 mt-2 leading-relaxed">
-                        Presently working on building custom Shopify e-commerce storefronts, autonomous AI Agentic Developer workflows, full-stack interactive operations dashboards, and custom WordPress portals. Specialized in Liquid themes, AI agent automation, Razorpay/Stripe payment integration, and speed optimization with 35+ live deployments.
+                        Presently working on custom WordPress business &amp; WooCommerce portals, autonomous AI Agentic Developer workflows, full-stack interactive operations dashboards, and custom Shopify stores. Specialized in custom WordPress architecture, AI agent automation, Razorpay/Stripe payment integration, and speed optimization with 35+ live deployments.
                       </p>
                       <ul className="mt-3 space-y-1.5 text-xs sm:text-sm text-zinc-700">
-                        <li>• Custom Shopify stores, D2C checkout funnels, and product feed optimization.</li>
+                        <li>• WordPress &amp; WooCommerce portals, custom themes, Cloudflare edge deployments, and technical SEO.</li>
                         <li>• AI Agentic web applications, automated ticket support desks, and live analytics panels.</li>
-                        <li>• WordPress &amp; WooCommerce portals, Cloudflare edge deployments, and technical SEO.</li>
+                        <li>• Custom Shopify stores, D2C checkout funnels, and product feed optimization.</li>
                       </ul>
                     </div>
                   </div>
