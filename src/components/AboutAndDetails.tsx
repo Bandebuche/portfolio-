@@ -71,14 +71,14 @@ export function AboutAndDetails() {
                   <span className="relative z-10">S</span>
                 </span>achin Bandebuche,
                 <br />
-                WordPress &amp; AI Agentic Developer
+                WordPress, Shopify &amp; AI Agentic Developer
                 <span className="text-xl sm:text-3xl font-bold block mt-2">
                   Based in Nagpur
                 </span>
               </h2>
 
               <p className="text-sm sm:text-base text-zinc-600 leading-relaxed font-sans font-normal mb-8 max-w-xl">
-                I am a WordPress Developer &amp; AI Agentic Developer with 4+ years of production experience, presently working on custom WordPress business portals, intelligent AI agentic workflows, and high-converting Shopify e-commerce stores for clients worldwide.
+                I am a WordPress Developer, Shopify AI Developer &amp; AI Agentic Developer with 4+ years of production experience, presently working on custom WordPress business portals, high-converting Shopify e-commerce stores, and intelligent AI agentic workflows for clients worldwide.
               </p>
 
               <div className="grid grid-cols-3 gap-4 sm:gap-10 mb-8 w-full max-w-md font-sans">
@@ -180,10 +180,10 @@ export function AboutAndDetails() {
                   transition={{ duration: 0.3 }}
                 >
                   <h3 className="text-2xl sm:text-3xl font-bold text-[#111111] font-display mb-4">
-                    WordPress Developer &amp; AI Agentic Developer
+                    WordPress, Shopify AI &amp; AI Agentic Developer
                   </h3>
                   <p className="text-sm sm:text-base text-zinc-600 leading-relaxed mb-8 font-normal">
-                    Sachin Bandebuche is a WordPress Developer &amp; AI Agentic Developer with 4 years of hands-on experience in Nagpur, India — presently working on custom WordPress business portals, autonomous AI agentic applications, and Shopify e-commerce platforms.
+                    Sachin Bandebuche is a WordPress Developer, Shopify AI Developer &amp; AI Agentic Developer with 4 years of hands-on experience in Nagpur, India — presently working on custom WordPress business portals, high-converting Shopify stores, and autonomous AI agentic applications.
                   </p>
 
                   <div className="space-y-3 sm:space-y-4 text-sm sm:text-base border-t border-black/10 pt-6">
@@ -193,7 +193,7 @@ export function AboutAndDetails() {
                     </div>
                     <div className="grid grid-cols-1 sm:grid-cols-3 gap-1 sm:gap-4 py-1">
                       <span className="text-zinc-500 font-medium text-xs sm:text-sm">Role</span>
-                      <span className="sm:col-span-2 font-bold text-[#111111]">WordPress Developer &amp; AI Agentic Developer</span>
+                      <span className="sm:col-span-2 font-bold text-[#111111]">WordPress Developer, Shopify AI &amp; AI Agentic Developer</span>
                     </div>
                     <div className="grid grid-cols-1 sm:grid-cols-3 gap-1 sm:gap-4 py-1">
                       <span className="text-zinc-500 font-medium text-xs sm:text-sm">Status</span>
@@ -254,7 +254,7 @@ export function AboutAndDetails() {
                         <span className="text-xs font-bold text-[#FFA834]">4 Years Experience • Presently Working</span>
                       </div>
                       <h4 className="text-lg sm:text-xl font-bold text-[#111111] font-display mt-0.5">
-                        WordPress Developer &amp; AI Agentic Developer
+                        WordPress Developer, Shopify AI Developer &amp; AI Agentic Developer
                       </h4>
                       <p className="text-sm text-zinc-600 mt-2 leading-relaxed">
                         Presently working on custom WordPress business &amp; WooCommerce portals, autonomous AI Agentic Developer workflows, full-stack interactive operations dashboards, and custom Shopify stores. Specialized in custom WordPress architecture, AI agent automation, Razorpay/Stripe payment integration, and speed optimization with 35+ live deployments.
@@ -306,7 +306,7 @@ export function AboutAndDetails() {
                         Diploma in Computer Science &amp; Computer Technology
                       </h4>
                       <p className="text-sm font-medium text-zinc-700 mt-0.5">
-                        Government Polytechnic Nagpur
+                        Government Polytechnic Sakoli
                       </p>
                       <p className="text-xs sm:text-sm text-zinc-500 mt-1">
                         Built core programming, web engineering, database management, and computer science fundamentals.

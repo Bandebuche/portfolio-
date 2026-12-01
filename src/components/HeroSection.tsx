@@ -55,7 +55,7 @@ export function HeroSection({ profile }: HeroSectionProps) {
               className="mb-4 font-sans"
             >
               <h2 className="text-base sm:text-xl font-bold text-[#111111]/90 font-sans tracking-normal">
-                WordPress Developer &amp; AI Agentic Developer <span className="text-zinc-400 font-normal mx-1.5">|</span> Based in Nagpur, India
+                WordPress Developer, Shopify &amp; AI Agentic Developer <span className="text-zinc-400 font-normal mx-1.5">|</span> Based in Nagpur, India
               </h2>
             </motion.div>
 
@@ -66,7 +66,7 @@ export function HeroSection({ profile }: HeroSectionProps) {
               transition={{ duration: 0.5, delay: 0.22 }}
               className="text-sm sm:text-base text-zinc-600 max-w-xl leading-relaxed mb-7 sm:mb-8 font-sans font-normal"
             >
-              I am a <strong className="text-[#111111] font-semibold">WordPress Developer</strong> &amp; <strong className="text-[#111111] font-semibold">AI Agentic Developer</strong> with 4+ years of production experience, presently working on custom <strong className="text-[#111111] font-semibold">WordPress business portals</strong>, intelligent <strong className="text-[#111111] font-semibold">AI agentic workflows</strong>, and high-converting <strong className="text-[#111111] font-semibold">Shopify e-commerce stores</strong> for clients worldwide.
+              <strong className="text-[#111111] font-semibold">WordPress Developer</strong>, <strong className="text-[#111111] font-semibold">Shopify AI Developer</strong> &amp; <strong className="text-[#111111] font-semibold">AI Agentic Developer</strong> with 4+ years of production experience building custom <strong className="text-[#111111] font-semibold">WordPress portals</strong>, high-converting <strong className="text-[#111111] font-semibold">Shopify stores</strong>, and autonomous <strong className="text-[#111111] font-semibold">AI Agentic web apps</strong> for businesses worldwide.
             </motion.p>
 
             {/* Action Buttons */}
