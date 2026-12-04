@@ -1,27 +1,12 @@
 "use client";
 
-import React, { useState } from "react";
+import React from "react";
 import Link from "next/link";
 import { motion } from "framer-motion";
-import { ArrowUpRight, Smartphone, Layers, Globe, Code2, Palette, ShoppingBag, Send, CheckCircle2 } from "lucide-react";
+import { ArrowUpRight, Smartphone, Layers, Globe, Code2, Palette, ShoppingBag } from "lucide-react";
+import { StartProjectCard } from "./StartProjectCard";
 
 export function CoreExpertise() {
-  const [formData, setFormData] = useState({ name: "", contact: "", message: "" });
-  const [submitted, setSubmitted] = useState(false);
-
-  const handleInquirySubmit = (e: React.FormEvent) => {
-    e.preventDefault();
-    if (!formData.name.trim() || !formData.contact.trim()) return;
-
-    const text = `Hi Sachin, I am ${formData.name.trim()} (${formData.contact.trim()}). Project Inquiry: ${
-      formData.message.trim() || "Looking for Shopify AI / AI Agentic web development."
-    }`;
-    const whatsappUrl = `https://wa.me/919168727315?text=${encodeURIComponent(text)}`;
-    window.open(whatsappUrl, "_blank", "noopener,noreferrer");
-    setSubmitted(true);
-    setFormData({ name: "", contact: "", message: "" });
-    setTimeout(() => setSubmitted(false), 5000);
-  };
 
   const specialties = [
     {
@@ -129,7 +114,7 @@ export function CoreExpertise() {
             ))}
           </div>
 
-          {/* Right 4 Columns: Dark Black Card with Quick Project Inquiry Form + Direct Contact */}
+          {/* Right 4 Columns: Reusable Active Project Inquiry Card -> Cloudflare D1 Leads Inbox */}
           <motion.div
             initial={{ opacity: 0, y: 12 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -137,98 +122,7 @@ export function CoreExpertise() {
             transition={{ duration: 0.4, delay: 0.25 }}
             className="md:col-span-5 lg:col-span-4"
           >
-            <div className="flex flex-col justify-between h-full p-6 sm:p-7 rounded-2xl bg-[#111111] text-white shadow-xl border border-white/10">
-              
-              {/* Top Header */}
-              <div className="flex items-start justify-between gap-2 mb-5">
-                <div>
-                  <span className="text-[11px] font-bold tracking-wider text-[#FFA834] uppercase font-sans block mb-1">
-                    SAY HELLO!
-                  </span>
-                  <h3 className="text-xl font-bold font-display text-white">
-                    Start a Project
-                  </h3>
-                </div>
-                <a
-                  href="mailto:sachinbandebuche@gmail.com"
-                  aria-label="Send direct email"
-                  className="w-10 h-10 rounded-full bg-white/10 hover:bg-[#FFA834] text-[#FFA834] hover:text-[#111111] flex items-center justify-center transition-colors shrink-0"
-                >
-                  <ArrowUpRight className="w-5 h-5" />
-                </a>
-              </div>
-
-              {/* Quick Inquiry Form */}
-              <form onSubmit={handleInquirySubmit} className="space-y-3 font-sans mb-6">
-                <div>
-                  <input
-                    type="text"
-                    required
-                    value={formData.name}
-                    onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-                    placeholder="Your Name *"
-                    aria-label="Your Name"
-                    className="w-full rounded-xl bg-white/[0.06] border border-white/15 px-3.5 py-2.5 text-xs sm:text-sm text-white placeholder-zinc-400 focus:border-[#FFA834] focus:bg-white/[0.1] focus:outline-none transition-all"
-                  />
-                </div>
-                <div>
-                  <input
-                    type="text"
-                    required
-                    value={formData.contact}
-                    onChange={(e) => setFormData({ ...formData, contact: e.target.value })}
-                    placeholder="WhatsApp / Email *"
-                    aria-label="WhatsApp or Email"
-                    className="w-full rounded-xl bg-white/[0.06] border border-white/15 px-3.5 py-2.5 text-xs sm:text-sm text-white placeholder-zinc-400 focus:border-[#FFA834] focus:bg-white/[0.1] focus:outline-none transition-all"
-                  />
-                </div>
-                <div>
-                  <textarea
-                    rows={2}
-                    value={formData.message}
-                    onChange={(e) => setFormData({ ...formData, message: e.target.value })}
-                    placeholder="Project idea (Shopify, AI Agentic, WordPress)..."
-                    aria-label="Project Details"
-                    className="w-full rounded-xl bg-white/[0.06] border border-white/15 px-3.5 py-2.5 text-xs sm:text-sm text-white placeholder-zinc-400 focus:border-[#FFA834] focus:bg-white/[0.1] focus:outline-none transition-all resize-none"
-                  />
-                </div>
-
-                <button
-                  type="submit"
-                  className="w-full inline-flex items-center justify-center gap-2 rounded-xl bg-[#FFA834] hover:bg-white text-[#111111] px-4 py-3 text-xs sm:text-sm font-bold transition-all active:scale-[0.98] cursor-pointer"
-                >
-                  {submitted ? (
-                    <>
-                      <CheckCircle2 className="w-4 h-4 text-emerald-700" />
-                      <span>Opening WhatsApp...</span>
-                    </>
-                  ) : (
-                    <>
-                      <span>Send Inquiry</span>
-                      <Send className="w-3.5 h-3.5" />
-                    </>
-                  )}
-                </button>
-              </form>
-
-              {/* Direct Email & Phone Footer cleanly formatted (zero awkward wrapping) */}
-              <div className="pt-4 border-t border-white/10">
-                <a
-                  href="mailto:sachinbandebuche@gmail.com"
-                  className="text-xs sm:text-sm font-bold text-white hover:text-[#FFA834] transition-colors font-display block truncate"
-                  title="sachinbandebuche@gmail.com"
-                >
-                  sachinbandebuche@gmail.com
-                </a>
-                <a
-                  href="tel:+919168727315"
-                  className="text-xs text-zinc-400 hover:text-white mt-1 font-sans block"
-                >
-                  +91 9168727315 • WhatsApp &amp; Direct Line
-                </a>
-              </div>
-
-            </div>
+            <StartProjectCard sourcePage="Home - Start a Project" />
           </motion.div>
 
         </div>

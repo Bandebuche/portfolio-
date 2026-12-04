@@ -123,6 +123,9 @@ export function Footer({ profile }: FooterProps) {
           </div>
 
           <div className="flex items-center gap-5">
+            <Link href="/admin" className="hover:text-white transition-colors">
+              Leads Inbox
+            </Link>
             <Link href="/sitemap.xml" className="hover:text-white transition-colors">
               sitemap.xml
             </Link>

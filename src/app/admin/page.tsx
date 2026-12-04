@@ -13,6 +13,12 @@ import {
   isAdminAuthenticated,
   setAdminAuthenticated,
 } from "@/lib/storage";
+import {
+  loginAdminRemote,
+  getAdminToken,
+  clearAdminToken,
+  updateRemoteAdminPassword,
+} from "@/lib/leads";
 import { Project } from "@/types/portfolio";
 import { Lock, Eye, EyeOff, ShieldCheck, ArrowLeft } from "lucide-react";
 
@@ -30,33 +36,41 @@ export default function AdminPage() {
 
   useEffect(() => {
     setMounted(true);
-    setIsAuthenticated(isAdminAuthenticated());
+    setIsAuthenticated(isAdminAuthenticated() && Boolean(getAdminToken()));
     setProjects(getStoredProjects());
   }, []);
 
-  const handleLogin = (e: React.FormEvent) => {
+  const handleLogin = async (e: React.FormEvent) => {
     e.preventDefault();
     setErrorMsg("");
     setLoading(true);
 
-    const validUser = "sachin";
-    const currentPass = getAdminPassword();
+    const result = await loginAdminRemote(username.trim(), password);
+    if (result.ok && result.token) {
+      setAdminAuthenticated(true);
+      setIsAuthenticated(true);
+      setLoading(false);
+      return;
+    }
 
-    setTimeout(() => {
-      if (
-        username.trim().toLowerCase() === validUser &&
-        password === currentPass
-      ) {
+    // Fallback only on network failure so local offline mode still works seamlessly
+    if (result.error === "Network error") {
+      const validUser = "sachin";
+      const currentPass = getAdminPassword();
+      if (username.trim().toLowerCase() === validUser && password === currentPass) {
         setAdminAuthenticated(true);
         setIsAuthenticated(true);
-      } else {
-        setErrorMsg("Invalid username or password. Please try again.");
+        setLoading(false);
+        return;
       }
-      setLoading(false);
-    }, 400);
+    }
+
+    setErrorMsg(result.error || "Invalid username or password. Please try again.");
+    setLoading(false);
   };
 
   const handleLogout = () => {
+    clearAdminToken();
     setAdminAuthenticated(false);
     setIsAuthenticated(false);
   };
@@ -71,8 +85,9 @@ export default function AdminPage() {
     setProjects(defaults);
   };
 
-  const handleChangePassword = (newPass: string) => {
+  const handleChangePassword = async (newPass: string) => {
     setAdminPassword(newPass);
+    await updateRemoteAdminPassword(newPass);
   };
 
   if (!mounted) {

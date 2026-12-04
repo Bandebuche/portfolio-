@@ -5,6 +5,7 @@ import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { DEFAULT_PROFILE } from "@/data/profile";
 import { Breadcrumbs } from "@/components/Breadcrumb";
+import { StartProjectCard } from "@/components/StartProjectCard";
 import { MapPin, Mail, Phone, MessageSquare, Clock, Sparkles, ArrowRight } from "lucide-react";
 
 export const metadata: Metadata = {
@@ -74,6 +75,11 @@ export default function ContactPage() {
             Have an upcoming project, WordPress rebuild, Shopify store, or AI Agentic app? Get in touch directly via WhatsApp, phone, or email. Responses within 2 to 4 hours.
           </p>
         </header>
+
+        {/* Active Direct Inquiry Form Card */}
+        <section className="mb-12">
+          <StartProjectCard sourcePage="Contact Page (/contact)" />
+        </section>
 
         {/* NAP & Quick Contact Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-12">

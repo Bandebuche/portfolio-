@@ -1,10 +1,18 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState, useEffect, useCallback } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { Project } from "@/types/portfolio";
 import { AdminProjectModal } from "./AdminProjectModal";
+import { AdminLeadsPanel } from "./AdminLeadsPanel";
+import {
+  Lead,
+  LeadStatus,
+  fetchRemoteLeads,
+  updateRemoteLeadStatus,
+  deleteRemoteLead,
+} from "@/lib/leads";
 import {
   Globe,
   Plus,
@@ -14,12 +22,13 @@ import {
   ArrowDown,
   Sparkles,
   ExternalLink,
-  Shield,
   LogOut,
   RefreshCw,
   Search,
   CheckCircle2,
   Lock,
+  Inbox,
+  LayoutGrid,
 } from "lucide-react";
 import { formatNumber } from "@/lib/utils";
 
@@ -38,6 +47,11 @@ export function AdminDashboard({
   onChangePassword,
   onResetDefaults,
 }: AdminDashboardProps) {
+  const [activeTab, setActiveTab] = useState<"leads" | "projects">("leads");
+  const [leads, setLeads] = useState<Lead[]>([]);
+  const [leadsLoading, setLeadsLoading] = useState(true);
+  const [leadsError, setLeadsError] = useState<string | null>(null);
+
   const [modalOpen, setModalOpen] = useState(false);
   const [projectToEdit, setProjectToEdit] = useState<Project | null>(null);
   const [searchQuery, setSearchQuery] = useState("");
@@ -45,6 +59,43 @@ export function AdminDashboard({
   const [pwdModalOpen, setPwdModalOpen] = useState(false);
   const [newPassword, setNewPassword] = useState("");
   const [pwdSuccess, setPwdSuccess] = useState(false);
+
+  const loadLeads = useCallback(async () => {
+    setLeadsLoading(true);
+    setLeadsError(null);
+    try {
+      const data = await fetchRemoteLeads();
+      setLeads(data);
+    } catch (err) {
+      setLeadsError(err instanceof Error ? err.message : "Failed to load leads.");
+    } finally {
+      setLeadsLoading(false);
+    }
+  }, []);
+
+  useEffect(() => {
+    loadLeads();
+  }, [loadLeads]);
+
+  const handleUpdateLeadStatus = async (id: string, status: LeadStatus) => {
+    setLeads((prev) => prev.map((l) => (l.id === id ? { ...l, status } : l)));
+    try {
+      await updateRemoteLeadStatus(id, status);
+    } catch {
+      loadLeads();
+    }
+  };
+
+  const handleDeleteLead = async (id: string) => {
+    setLeads((prev) => prev.filter((l) => l.id !== id));
+    try {
+      await deleteRemoteLead(id);
+    } catch {
+      loadLeads();
+    }
+  };
+
+  const newLeadsCount = leads.filter((l) => l.status === "New").length;
 
   // Stats calculation
   const totalCount = projects.length;
@@ -175,8 +226,66 @@ export function AdminDashboard({
           </div>
         </header>
 
-        {/* Metric Cards Row */}
-        <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
+        {/* Section Tabs: Leads Inbox (Default) vs Portfolio Projects */}
+        <div className="flex flex-wrap items-center gap-2 border-b border-zinc-800 pb-4">
+          <button
+            type="button"
+            onClick={() => setActiveTab("leads")}
+            className={`inline-flex items-center gap-2 rounded-xl px-4 py-2.5 text-xs sm:text-sm font-bold transition-all cursor-pointer ${
+              activeTab === "leads"
+                ? "bg-amber-400 text-zinc-950 shadow-md"
+                : "border border-zinc-800 bg-zinc-900/60 text-zinc-300 hover:bg-zinc-800 hover:text-white"
+            }`}
+          >
+            <Inbox className="h-4 w-4" />
+            <span>Inquiries &amp; Leads</span>
+            <span
+              className={`rounded-full px-2 py-0.5 text-[10px] font-bold ${
+                activeTab === "leads"
+                  ? "bg-zinc-950 text-amber-400"
+                  : newLeadsCount > 0
+                  ? "bg-amber-400 text-zinc-950"
+                  : "bg-zinc-800 text-zinc-400"
+              }`}
+            >
+              {leads.length}
+            </span>
+          </button>
+
+          <button
+            type="button"
+            onClick={() => setActiveTab("projects")}
+            className={`inline-flex items-center gap-2 rounded-xl px-4 py-2.5 text-xs sm:text-sm font-bold transition-all cursor-pointer ${
+              activeTab === "projects"
+                ? "bg-emerald-500 text-zinc-950 shadow-md"
+                : "border border-zinc-800 bg-zinc-900/60 text-zinc-300 hover:bg-zinc-800 hover:text-white"
+            }`}
+          >
+            <LayoutGrid className="h-4 w-4" />
+            <span>Portfolio Projects</span>
+            <span
+              className={`rounded-full px-2 py-0.5 text-[10px] font-bold ${
+                activeTab === "projects" ? "bg-zinc-950 text-emerald-400" : "bg-zinc-800 text-zinc-400"
+              }`}
+            >
+              {totalCount}
+            </span>
+          </button>
+        </div>
+
+        {activeTab === "leads" ? (
+          <AdminLeadsPanel
+            leads={leads}
+            loading={leadsLoading}
+            error={leadsError}
+            onRefresh={loadLeads}
+            onUpdateStatus={handleUpdateLeadStatus}
+            onDelete={handleDeleteLead}
+          />
+        ) : (
+          <>
+            {/* Metric Cards Row */}
+            <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
           <div className="rounded-2xl border border-zinc-800/80 bg-zinc-900/40 p-4 backdrop-blur-md">
             <span className="text-xs text-zinc-400">Total Systems</span>
             <div className="text-2xl font-bold text-white mt-1">{totalCount}</div>
@@ -396,6 +505,8 @@ export function AdminDashboard({
             </table>
           </div>
         </div>
+          </>
+        )}
       </div>
 
       {/* Add / Edit Project Modal */}
