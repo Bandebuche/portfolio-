@@ -4,6 +4,7 @@ import React, { useState } from "react";
 import Image from "next/image";
 import { motion } from "framer-motion";
 import { ArrowUpRight, User, Briefcase, GraduationCap, Code2, Award } from "lucide-react";
+import { WORK_EXPERIENCE } from "@/data/experience";
 
 export function AboutAndDetails() {
   const [activeTab, setActiveTab] = useState<"about" | "experience" | "education" | "skills" | "services">("about");
@@ -238,33 +239,62 @@ export function AboutAndDetails() {
                   transition={{ duration: 0.3 }}
                   className="bg-white rounded-2xl p-6 sm:p-8 shadow-sm space-y-6"
                 >
-                  <div className="flex flex-wrap items-center justify-between gap-2">
-                    <h3 className="text-2xl font-bold text-[#111111] font-display">
-                      Professional Experience
-                    </h3>
-                    <span className="inline-flex items-center gap-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/30 px-3 py-1 text-xs font-bold text-emerald-700">
+                  <div className="flex flex-wrap items-start justify-between gap-3 border-b border-black/10 pb-4">
+                    <div>
+                      <h3 className="text-2xl font-bold text-[#111111] font-display">
+                        Work Experience
+                      </h3>
+                      <p className="text-xs font-bold text-[#FFA834] mt-1 font-sans">
+                        4 Years Experience • Presently Working
+                      </p>
+                    </div>
+                    <span className="inline-flex items-center gap-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/30 px-3 py-1 text-xs font-bold text-emerald-700 shrink-0">
                       <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse" />
                       <span>Presently working</span>
                     </span>
                   </div>
 
                   <div className="space-y-6">
-                    <div className="border-l-2 border-[#FFA834] pl-4">
-                      <div className="flex flex-wrap items-center gap-2 mb-1">
-                        <span className="text-xs font-bold text-[#FFA834]">4 Years Experience • Presently Working</span>
+                    {WORK_EXPERIENCE.map((item) => (
+                      <div
+                        key={item.id}
+                        className={`border-l-2 pl-4 sm:pl-5 ${
+                          item.current ? "border-[#FFA834]" : "border-black/15"
+                        }`}
+                      >
+                        <div className="flex flex-wrap items-center justify-between gap-2 mb-1">
+                          <span
+                            className={`inline-flex items-center gap-1.5 text-xs font-bold ${
+                              item.current ? "text-emerald-700" : "text-[#D97706]"
+                            }`}
+                          >
+                            {item.current && (
+                              <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse" />
+                            )}
+                            <span>{item.period}</span>
+                          </span>
+                        </div>
+
+                        <h4 className="text-base sm:text-lg font-bold text-[#111111] font-display leading-snug">
+                          {item.role}
+                        </h4>
+                        <p className="text-xs sm:text-sm font-semibold text-zinc-700 mt-0.5">
+                          {item.company}
+                        </p>
+
+                        <ul className="mt-2.5 space-y-1.5 text-xs sm:text-sm text-zinc-600 leading-relaxed">
+                          {item.highlights.map((point, idx) => (
+                            <li key={idx} className="flex items-start gap-2">
+                              <span
+                                aria-hidden="true"
+                                className="mt-1.5 h-1.5 w-1.5 rounded-full bg-[#FFA834] shrink-0"
+                              />
+                              <span>{point}</span>
+                            </li>
+                          ))}
+                        </ul>
                       </div>
-                      <h4 className="text-lg sm:text-xl font-bold text-[#111111] font-display mt-0.5">
-                        WordPress Developer, Shopify AI Developer &amp; AI Agentic Developer
-                      </h4>
-                      <p className="text-sm text-zinc-600 mt-2 leading-relaxed">
-                        Presently working on custom WordPress business &amp; WooCommerce portals, autonomous AI Agentic Developer workflows, full-stack interactive operations dashboards, and custom Shopify stores. Specialized in custom WordPress architecture, AI agent automation, Razorpay/Stripe payment integration, and speed optimization with 35+ live deployments.
-                      </p>
-                      <ul className="mt-3 space-y-1.5 text-xs sm:text-sm text-zinc-700">
-                        <li>• WordPress &amp; WooCommerce portals, custom themes, Cloudflare edge deployments, and technical SEO.</li>
-                        <li>• AI Agentic web applications, automated ticket support desks, and live analytics panels.</li>
-                        <li>• Custom Shopify stores, D2C checkout funnels, and product feed optimization.</li>
-                      </ul>
-                    </div>
+                    ))}
                   </div>
                 </motion.div>
               )}

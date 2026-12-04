@@ -5,6 +5,7 @@ import Link from "next/link";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { DEFAULT_PROFILE } from "@/data/profile";
+import { WORK_EXPERIENCE } from "@/data/experience";
 import { Breadcrumbs } from "@/components/Breadcrumb";
 import { MapPin, Mail, Phone, MessageSquare, CheckCircle2, ArrowRight, Code2, Sparkles, Award } from "lucide-react";
 
@@ -152,6 +153,34 @@ export default function AboutPage() {
                 </span>
               </li>
             </ul>
+          </section>
+
+          <section className="rounded-2xl border border-white/[0.08] bg-surface-card p-6 sm:p-8">
+            <h2 className="text-xl sm:text-2xl font-bold text-white mb-5">
+              Work Experience
+            </h2>
+            <div className="space-y-6">
+              {WORK_EXPERIENCE.map((item) => (
+                <div
+                  key={item.id}
+                  className={`border-l-2 pl-4 ${
+                    item.current ? "border-emerald-400" : "border-white/20"
+                  }`}
+                >
+                  <div className="text-xs font-mono text-emerald-400 mb-1">
+                    {item.period}
+                  </div>
+                  <h3 className="text-base sm:text-lg font-bold text-white">
+                    {item.role} — {item.company}
+                  </h3>
+                  <ul className="mt-2 space-y-1.5 text-xs sm:text-sm text-zinc-300">
+                    {item.highlights.map((point, idx) => (
+                      <li key={idx}>• {point}</li>
+                    ))}
+                  </ul>
+                </div>
+              ))}
+            </div>
           </section>
 
           <section className="rounded-2xl border border-white/[0.08] bg-surface-card p-6 sm:p-8">
