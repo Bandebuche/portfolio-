@@ -92,10 +92,10 @@ export function CoreExpertise() {
         </div>
 
         {/* Asymmetric Bento Layout: 6 Specialty Tiles (Col 8) + Quick Inquiry Black Form Card (Col 4) */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <div className="grid grid-cols-1 md:grid-cols-12 gap-6">
           
           {/* Left 8 Columns: 6 Specialty Tiles */}
-          <div className="lg:col-span-8 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-5">
+          <div className="md:col-span-7 lg:col-span-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
             {specialties.map((item, idx) => (
               <motion.div
                 key={item.id}
@@ -135,7 +135,7 @@ export function CoreExpertise() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.4, delay: 0.25 }}
-            className="lg:col-span-4"
+            className="md:col-span-5 lg:col-span-4"
           >
             <div className="flex flex-col justify-between h-full p-6 sm:p-7 rounded-2xl bg-[#111111] text-white shadow-xl border border-white/10">
               

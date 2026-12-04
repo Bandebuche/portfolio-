@@ -22,10 +22,10 @@ export function AboutAndDetails() {
       {/* Band 1: White About Me Teaser */}
       <section id="about" className="w-full bg-white text-[#111111] pb-20 lg:pb-28 pt-6 overflow-hidden">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-center">
+          <div className="grid grid-cols-1 md:grid-cols-12 gap-10 md:gap-12 lg:gap-16 items-center">
             
             {/* Left Side: Dark Organic Arch + Unobstructed Studio Cutout + Clean Bottom Badge */}
-            <div className="lg:col-span-5 relative flex flex-col items-center">
+            <div className="md:col-span-5 relative flex flex-col items-center">
               <div className="relative w-full max-w-[300px] sm:max-w-[370px] aspect-square flex items-end justify-center">
                 <div
                   aria-hidden="true"
@@ -61,7 +61,7 @@ export function AboutAndDetails() {
             </div>
 
             {/* Right Side */}
-            <div className="lg:col-span-7 flex flex-col items-start text-left">
+            <div className="md:col-span-7 flex flex-col items-start text-left">
               <span className="text-sm sm:text-base font-bold text-[#FFA834] block mb-2 font-display">
                 Hello I&apos;m
               </span>
@@ -127,24 +127,24 @@ export function AboutAndDetails() {
       {/* Band 2: Cool Light Grey Resume Details Section (#F5F5F5) */}
       <section id="details" className="w-full bg-[#F5F5F5] text-[#111111] py-20 lg:py-28 overflow-hidden">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
-            
-            {/* Left Column: Heading + Vertical Tab Buttons (Col 5) */}
-            <div className="lg:col-span-5">
-              <span className="text-sm sm:text-base font-bold text-[#FFA834] block mb-2 font-display">
-                Resume
-              </span>
-              <h2 className="text-3xl sm:text-5xl font-bold tracking-tight text-[#111111] font-display mb-8 leading-tight">
-                <span className="relative inline-block">
-                  <span className="absolute bottom-0.5 -left-1 w-8 h-8 sm:w-11 sm:h-11 rounded-full bg-[#FFA834] z-0" />
-                  <span className="relative z-10">A</span>
-                </span>ll over my
-                <br />
-                details find
-                <br />
-                here...
-              </h2>
 
+          {/* Section Title Row above interactive tabs so Left Tabs & Right Panel align flush on the same line */}
+          <div className="mb-8 sm:mb-10">
+            <span className="text-sm sm:text-base font-bold text-[#FFA834] block mb-2 font-display">
+              Resume
+            </span>
+            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-[#111111] font-display leading-tight">
+              <span className="relative inline-block">
+                <span className="absolute bottom-0.5 -left-1 w-8 h-8 sm:w-11 sm:h-11 rounded-full bg-[#FFA834] z-0" />
+                <span className="relative z-10">A</span>
+              </span>ll over my details find here...
+            </h2>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-12 gap-6 md:gap-8 lg:gap-12 items-start">
+            
+            {/* Left Column: Vertical Tab Buttons (Side-by-side at md+ including 980px Desktop Mode) */}
+            <div className="md:col-span-5 lg:col-span-4">
               <div className="flex flex-col space-y-3 font-sans">
                 {tabs.map((tab) => {
                   const isActive = activeTab === tab.id;
@@ -170,8 +170,8 @@ export function AboutAndDetails() {
               </div>
             </div>
 
-            {/* Right Column: Dynamic Detail Content (Col 7) */}
-            <div className="lg:col-span-7 pt-2 sm:pt-4 font-sans">
+            {/* Right Column: Dynamic Detail Content aligned horizontally beside the tabs */}
+            <div className="md:col-span-7 lg:col-span-8 font-sans">
               
               {/* Tab 1: About Me */}
               {activeTab === "about" && (
@@ -179,72 +179,73 @@ export function AboutAndDetails() {
                   initial={{ opacity: 0, y: 10 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.3 }}
+                  className="bg-white rounded-2xl p-6 sm:p-8 shadow-sm"
                 >
-                  <h3 className="text-2xl sm:text-3xl font-bold text-[#111111] font-display mb-4">
+                  <h3 className="text-xl sm:text-2xl lg:text-3xl font-bold text-[#111111] font-display mb-3">
                     WordPress, Shopify AI &amp; AI Agentic Developer
                   </h3>
-                  <p className="text-sm sm:text-base text-zinc-600 leading-relaxed mb-8 font-normal">
+                  <p className="text-sm sm:text-base text-zinc-600 leading-relaxed mb-6 font-normal">
                     Sachin Bandebuche is a WordPress Developer, Shopify AI Developer &amp; AI Agentic Developer with 4 years of hands-on experience in Nagpur, India — presently working on custom WordPress business portals, high-converting Shopify stores, and autonomous AI agentic applications.
                   </p>
 
-                  <div className="space-y-3 sm:space-y-4 text-sm sm:text-base border-t border-black/10 pt-6">
-                    <div className="grid grid-cols-1 sm:grid-cols-3 gap-1 sm:gap-4 py-1">
+                  <div className="divide-y divide-black/[0.06] text-xs sm:text-sm md:text-base border-t border-black/10 pt-2">
+                    <div className="grid grid-cols-[90px_1fr] sm:grid-cols-[120px_1fr] gap-3 sm:gap-5 items-baseline py-2.5">
                       <span className="text-zinc-500 font-medium text-xs sm:text-sm">Name</span>
-                      <span className="sm:col-span-2 font-bold text-[#111111]">Sachin Bandebuche</span>
+                      <span className="font-bold text-[#111111]">Sachin Bandebuche</span>
                     </div>
-                    <div className="grid grid-cols-1 sm:grid-cols-3 gap-1 sm:gap-4 py-1">
+                    <div className="grid grid-cols-[90px_1fr] sm:grid-cols-[120px_1fr] gap-3 sm:gap-5 items-baseline py-2.5">
                       <span className="text-zinc-500 font-medium text-xs sm:text-sm">Role</span>
-                      <span className="sm:col-span-2 font-bold text-[#111111]">WordPress Developer, Shopify AI &amp; AI Agentic Developer</span>
+                      <span className="font-bold text-[#111111]">WordPress Developer, Shopify AI &amp; AI Agentic Developer</span>
                     </div>
-                    <div className="grid grid-cols-1 sm:grid-cols-3 gap-1 sm:gap-4 py-1">
+                    <div className="grid grid-cols-[90px_1fr] sm:grid-cols-[120px_1fr] gap-3 sm:gap-5 items-baseline py-2.5">
                       <span className="text-zinc-500 font-medium text-xs sm:text-sm">Status</span>
-                      <span className="sm:col-span-2 inline-flex items-center gap-2 font-bold text-emerald-600">
-                        <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
+                      <span className="inline-flex items-center gap-2 font-bold text-emerald-600">
+                        <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse shrink-0" />
                         <span>Presently working, open for projects</span>
                       </span>
                     </div>
-                    <div className="grid grid-cols-1 sm:grid-cols-3 gap-1 sm:gap-4 py-1">
+                    <div className="grid grid-cols-[90px_1fr] sm:grid-cols-[120px_1fr] gap-3 sm:gap-5 items-baseline py-2.5">
                       <span className="text-zinc-500 font-medium text-xs sm:text-sm">Experience</span>
-                      <span className="sm:col-span-2 font-bold text-[#111111]">4+ years</span>
+                      <span className="font-bold text-[#111111]">4+ years</span>
                     </div>
-                    <div className="grid grid-cols-1 sm:grid-cols-3 gap-1 sm:gap-4 py-1">
+                    <div className="grid grid-cols-[90px_1fr] sm:grid-cols-[120px_1fr] gap-3 sm:gap-5 items-baseline py-2.5">
                       <span className="text-zinc-500 font-medium text-xs sm:text-sm">City</span>
-                      <span className="sm:col-span-2 font-bold text-[#111111]">Nagpur, Maharashtra, India</span>
+                      <span className="font-bold text-[#111111]">Nagpur, Maharashtra, India</span>
                     </div>
-                    <div className="grid grid-cols-1 sm:grid-cols-3 gap-1 sm:gap-4 py-1">
+                    <div className="grid grid-cols-[90px_1fr] sm:grid-cols-[120px_1fr] gap-3 sm:gap-5 items-baseline py-2.5">
                       <span className="text-zinc-500 font-medium text-xs sm:text-sm">Phone</span>
-                      <a href="tel:+919168727315" className="sm:col-span-2 font-bold text-[#111111] hover:text-[#FFA834]">
+                      <a href="tel:+919168727315" className="font-bold text-[#111111] hover:text-[#FFA834]">
                         +91 9168727315
                       </a>
                     </div>
-                    <div className="grid grid-cols-1 sm:grid-cols-3 gap-1 sm:gap-4 py-1">
+                    <div className="grid grid-cols-[90px_1fr] sm:grid-cols-[120px_1fr] gap-3 sm:gap-5 items-baseline py-2.5">
                       <span className="text-zinc-500 font-medium text-xs sm:text-sm">Email</span>
-                      <a href="mailto:sachinbandebuche@gmail.com" className="sm:col-span-2 font-bold text-[#111111] hover:text-[#FFA834] break-all">
+                      <a href="mailto:sachinbandebuche@gmail.com" className="font-bold text-[#111111] hover:text-[#FFA834] break-all">
                         sachinbandebuche@gmail.com
                       </a>
                     </div>
-                    <div className="grid grid-cols-1 sm:grid-cols-3 gap-1 sm:gap-4 py-1">
+                    <div className="grid grid-cols-[90px_1fr] sm:grid-cols-[120px_1fr] gap-3 sm:gap-5 items-baseline py-2.5">
                       <span className="text-zinc-500 font-medium text-xs sm:text-sm">Languages</span>
-                      <span className="sm:col-span-2 font-bold text-[#111111]">English, Hindi, Marathi</span>
+                      <span className="font-bold text-[#111111]">English, Hindi, Marathi</span>
                     </div>
                   </div>
                 </motion.div>
               )}
 
-              {/* Tab 2: Experience */}
+              {/* Tab 2: Experience (Concise: Role, Company Name & Tenure only) */}
               {activeTab === "experience" && (
                 <motion.div
                   initial={{ opacity: 0, y: 10 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.3 }}
-                  className="bg-white rounded-2xl p-6 sm:p-8 shadow-sm space-y-6"
+                  className="bg-white rounded-2xl p-6 sm:p-8 shadow-sm space-y-5"
                 >
-                  <div className="flex flex-wrap items-start justify-between gap-3 border-b border-black/10 pb-4">
+                  <div className="flex flex-wrap items-center justify-between gap-3 border-b border-black/10 pb-4">
                     <div>
                       <h3 className="text-2xl font-bold text-[#111111] font-display">
                         Work Experience
                       </h3>
-                      <p className="text-xs font-bold text-[#FFA834] mt-1 font-sans">
+                      <p className="text-xs font-bold text-[#FFA834] mt-0.5 font-sans">
                         4 Years Experience • Presently Working
                       </p>
                     </div>
@@ -254,45 +255,35 @@ export function AboutAndDetails() {
                     </span>
                   </div>
 
-                  <div className="space-y-6">
+                  <div className="space-y-3">
                     {WORK_EXPERIENCE.map((item) => (
                       <div
                         key={item.id}
-                        className={`border-l-2 pl-4 sm:pl-5 ${
-                          item.current ? "border-[#FFA834]" : "border-black/15"
+                        className={`flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 sm:gap-4 rounded-xl border border-black/[0.07] bg-[#FAFAFA] px-4 py-3.5 border-l-4 ${
+                          item.current ? "border-l-[#FFA834]" : "border-l-[#111111]/25"
                         }`}
                       >
-                        <div className="flex flex-wrap items-center justify-between gap-2 mb-1">
-                          <span
-                            className={`inline-flex items-center gap-1.5 text-xs font-bold ${
-                              item.current ? "text-emerald-700" : "text-[#D97706]"
-                            }`}
-                          >
-                            {item.current && (
-                              <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse" />
-                            )}
-                            <span>{item.period}</span>
-                          </span>
+                        <div className="min-w-0">
+                          <h4 className="text-sm sm:text-base font-bold text-[#111111] font-display leading-snug">
+                            {item.role}
+                          </h4>
+                          <p className="text-xs sm:text-sm font-medium text-zinc-600 mt-0.5 truncate">
+                            {item.company}
+                          </p>
                         </div>
 
-                        <h4 className="text-base sm:text-lg font-bold text-[#111111] font-display leading-snug">
-                          {item.role}
-                        </h4>
-                        <p className="text-xs sm:text-sm font-semibold text-zinc-700 mt-0.5">
-                          {item.company}
-                        </p>
-
-                        <ul className="mt-2.5 space-y-1.5 text-xs sm:text-sm text-zinc-600 leading-relaxed">
-                          {item.highlights.map((point, idx) => (
-                            <li key={idx} className="flex items-start gap-2">
-                              <span
-                                aria-hidden="true"
-                                className="mt-1.5 h-1.5 w-1.5 rounded-full bg-[#FFA834] shrink-0"
-                              />
-                              <span>{point}</span>
-                            </li>
-                          ))}
-                        </ul>
+                        <span
+                          className={`inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-[11px] sm:text-xs font-bold shrink-0 self-start sm:self-center whitespace-nowrap ${
+                            item.current
+                              ? "bg-emerald-500/10 text-emerald-700 border border-emerald-500/25"
+                              : "bg-[#FDF3EA] text-[#B45309] border border-[#FFA834]/30"
+                          }`}
+                        >
+                          {item.current && (
+                            <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse" />
+                          )}
+                          <span>{item.period}</span>
+                        </span>
                       </div>
                     ))}
                   </div>

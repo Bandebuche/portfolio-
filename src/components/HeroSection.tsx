@@ -14,10 +14,10 @@ export function HeroSection({ profile }: HeroSectionProps) {
   return (
     <section className="relative flex flex-col justify-center items-center pt-24 pb-16 sm:pt-28 md:pt-36 md:pb-24 overflow-hidden bg-[#FDF3EA] text-[#111111]">
       <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 w-full">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-8 items-center">
+        <div className="grid grid-cols-1 md:grid-cols-12 gap-8 lg:gap-8 items-center">
           
           {/* Left Column: Heading, Bio, CTAs, Social Proof (Col 7) */}
-          <div className="lg:col-span-7 flex flex-col items-start text-left">
+          <div className="md:col-span-7 flex flex-col items-start text-left">
             
             {/* Greeting with horizontal accent line */}
             <motion.div
@@ -37,7 +37,7 @@ export function HeroSection({ profile }: HeroSectionProps) {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: 0.1 }}
-              className="text-[2.65rem] sm:text-6xl md:text-7xl lg:text-[5.25rem] font-bold tracking-tight text-[#111111] leading-[1.04] mb-5 sm:mb-6 font-display break-words w-full"
+              className="text-[2.65rem] sm:text-5xl md:text-6xl lg:text-[5.25rem] font-bold tracking-tight text-[#111111] leading-[1.04] mb-5 sm:mb-6 font-display break-words w-full"
             >
               <span className="relative inline-block">
                 <span className="absolute bottom-1 sm:bottom-2 -left-1.5 sm:-left-2 w-10 h-10 sm:w-16 sm:h-16 lg:w-20 lg:h-20 rounded-full bg-[#FFA834] z-0" />
@@ -153,7 +153,7 @@ export function HeroSection({ profile }: HeroSectionProps) {
           </div>
 
           {/* Right Column: Clean Angled Orange Graphic Card (NO background name!) + Transparent Studio Cutout + Rotating Badge */}
-          <div className="lg:col-span-5 relative flex justify-center items-center px-3 sm:px-0">
+          <div className="md:col-span-5 relative flex justify-center items-center px-3 sm:px-0">
             <motion.div
               initial={{ opacity: 0, scale: 0.95 }}
               animate={{ opacity: 1, scale: 1 }}

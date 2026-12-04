@@ -156,28 +156,28 @@ export default function AboutPage() {
           </section>
 
           <section className="rounded-2xl border border-white/[0.08] bg-surface-card p-6 sm:p-8">
-            <h2 className="text-xl sm:text-2xl font-bold text-white mb-5">
+            <h2 className="text-xl sm:text-2xl font-bold text-white mb-4">
               Work Experience
             </h2>
-            <div className="space-y-6">
+            <div className="space-y-3">
               {WORK_EXPERIENCE.map((item) => (
                 <div
                   key={item.id}
-                  className={`border-l-2 pl-4 ${
-                    item.current ? "border-emerald-400" : "border-white/20"
+                  className={`flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1.5 rounded-xl border border-white/10 bg-black/30 px-4 py-3 border-l-2 ${
+                    item.current ? "border-l-emerald-400" : "border-l-white/25"
                   }`}
                 >
-                  <div className="text-xs font-mono text-emerald-400 mb-1">
-                    {item.period}
+                  <div>
+                    <h3 className="text-sm sm:text-base font-bold text-white">
+                      {item.role}
+                    </h3>
+                    <p className="text-xs sm:text-sm text-zinc-400">
+                      {item.company}
+                    </p>
                   </div>
-                  <h3 className="text-base sm:text-lg font-bold text-white">
-                    {item.role} — {item.company}
-                  </h3>
-                  <ul className="mt-2 space-y-1.5 text-xs sm:text-sm text-zinc-300">
-                    {item.highlights.map((point, idx) => (
-                      <li key={idx}>• {point}</li>
-                    ))}
-                  </ul>
+                  <span className="text-xs font-mono text-emerald-400 shrink-0">
+                    {item.period}
+                  </span>
                 </div>
               ))}
             </div>
