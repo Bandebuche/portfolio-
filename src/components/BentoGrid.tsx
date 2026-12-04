@@ -11,15 +11,43 @@ interface BentoGridProps {
   initialProjects: Project[];
 }
 
+const SECTION_META: Record<string, { title: string; subtitle: string; badge: string }> = {
+  WordPress: {
+    title: "WordPress Websites",
+    subtitle: "Digital Azadi LMS, corporate WordPress websites, WooCommerce & SEO portals.",
+    badge: "WordPress • Priority",
+  },
+  Chakravyuh: {
+    title: "Chakravyuh Platform",
+    subtitle: "AI-powered enterprise business automation & CRM workflows.",
+    badge: "Chakravyuh",
+  },
+  Shopify: {
+    title: "Shopify & E-Commerce Stores",
+    subtitle: "High-converting Shopify storefronts, subscription D2C brands & ordering systems.",
+    badge: "Shopify & D2C",
+  },
+  "SaaS Dashboards": {
+    title: "SaaS Dashboards & Support Desks",
+    subtitle: "Custom SaaS dashboards, live SLA analytics decks, Kanban triage & ticket trackers.",
+    badge: "SaaS Dashboards",
+  },
+  "AI Web Apps": {
+    title: "AI Web Apps & Digital Platforms",
+    subtitle: "Autonomous AI Agentic web apps, webinar conversion funnels & executive portals.",
+    badge: "AI Web Apps",
+  },
+};
+
+const CATEGORY_ORDER = ["WordPress", "Chakravyuh", "Shopify", "SaaS Dashboards", "AI Web Apps"];
+
 export function BentoGrid({ initialProjects }: BentoGridProps) {
   const [selectedCategory, setSelectedCategory] = useState("All");
   const [searchQuery, setSearchQuery] = useState("");
   const [showAll, setShowAll] = useState(false);
 
-  const INITIAL_VISIBLE = 6;
-
   const categories = useMemo(() => {
-    const preferredOrder = ["All", "AI Web Apps", "Dashboards", "E-Commerce / SaaS", "WordPress"];
+    const preferredOrder = ["All", ...CATEGORY_ORDER];
     const found = new Set<string>();
     initialProjects.forEach((p) => {
       if (p.category) found.add(p.category);
@@ -45,21 +73,61 @@ export function BentoGrid({ initialProjects }: BentoGridProps) {
         project.title.toLowerCase().includes(q) ||
         project.description.toLowerCase().includes(q) ||
         project.tags.some((t) => t.toLowerCase().includes(q)) ||
-        project.category.toLowerCase().includes(q);
+        project.category.toLowerCase().includes(q) ||
+        project.url.toLowerCase().includes(q);
 
       return matchesCategory && matchesSearch;
     });
   }, [initialProjects, selectedCategory, searchQuery]);
 
-  // If user searches or clicked "More", show all matching; otherwise show first 6 cleanly
   const isSearching = searchQuery.trim().length > 0;
-  const displayedProjects =
-    showAll || isSearching ? filteredProjects : filteredProjects.slice(0, INITIAL_VISIBLE);
-  const remainingCount = Math.max(0, filteredProjects.length - INITIAL_VISIBLE);
+
+  // Grouped sections in strict priority order: WordPress -> Chakravyuh -> Shopify -> SaaS Dashboards -> AI Web Apps
+  const groupedSections = useMemo(() => {
+    const groups: { category: string; items: Project[] }[] = [];
+    const seen = new Set<string>();
+
+    const order = [...CATEGORY_ORDER];
+    filteredProjects.forEach((p) => {
+      if (p.category && !order.includes(p.category)) order.push(p.category);
+    });
+
+    for (const cat of order) {
+      if (seen.has(cat)) continue;
+      seen.add(cat);
+      const items = filteredProjects.filter((p) => p.category === cat);
+      if (items.length > 0) {
+        groups.push({ category: cat, items });
+      }
+    }
+    return groups;
+  }, [filteredProjects]);
+
+  // Initially when viewing "All" without search/expansion: show WordPress + Chakravyuh + Shopify (~9 top priority sites),
+  // and reveal SaaS Dashboards + AI Web Apps cleanly when user clicks "More" or picks a category pill!
+  const visibleSections = useMemo(() => {
+    if (selectedCategory !== "All" || isSearching || showAll) {
+      return groupedSections;
+    }
+    return groupedSections.filter((g) =>
+      ["WordPress", "Chakravyuh", "Shopify"].includes(g.category)
+    );
+  }, [groupedSections, selectedCategory, isSearching, showAll]);
+
+  const hiddenCount = useMemo(() => {
+    if (selectedCategory !== "All" || isSearching || showAll) return 0;
+    return groupedSections
+      .filter((g) => !["WordPress", "Chakravyuh", "Shopify"].includes(g.category))
+      .reduce((acc, g) => acc + g.items.length, 0);
+  }, [groupedSections, selectedCategory, isSearching, showAll]);
+
+  const visibleTotalCount = visibleSections.reduce((acc, g) => acc + g.items.length, 0);
 
   const handleCategoryChange = (cat: string) => {
     setSelectedCategory(cat);
-    setShowAll(false);
+    if (cat === "All") {
+      setShowAll(false);
+    }
   };
 
   return (
@@ -77,16 +145,16 @@ export function BentoGrid({ initialProjects }: BentoGridProps) {
                 All Production Systems ({initialProjects.length})
               </h2>
               <p className="text-sm text-zinc-600 mt-1 font-sans">
-                Browse through deployed AI apps, real-time analytics hubs, and high-conversion client platforms.
+                Organized by priority: WordPress Websites first, then Chakravyuh, Shopify, SaaS Dashboards, and AI Web Apps.
               </p>
             </div>
             <div className="text-xs text-zinc-500 font-bold font-sans">
-              Showing {displayedProjects.length} of {filteredProjects.length}
+              Showing {visibleTotalCount} of {filteredProjects.length}
             </div>
           </div>
         </div>
 
-        {/* Filter and Search Bar */}
+        {/* Category Filter Tabs & Search */}
         <CategoryFilter
           categories={categories}
           selectedCategory={selectedCategory}
@@ -96,18 +164,50 @@ export function BentoGrid({ initialProjects }: BentoGridProps) {
           totalCount={initialProjects.length}
         />
 
-        {/* Grid of Projects (6 visible initially, expandable with More) */}
-        <motion.div layout className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
-          <AnimatePresence mode="popLayout">
-            {displayedProjects.map((project, index) => (
-              <BentoCard key={project.id} project={project} index={index} />
-            ))}
-          </AnimatePresence>
-        </motion.div>
+        {/* Grouped Category Sections */}
+        <div className="space-y-14">
+          {visibleSections.map((group) => {
+            const meta = SECTION_META[group.category] || {
+              title: group.category,
+              subtitle: `Live deployments in ${group.category}`,
+              badge: group.category,
+            };
 
-        {/* Show More / Show Less Toggle Button when > 6 matching items */}
-        {!isSearching && remainingCount > 0 && (
-          <div className="mt-10 flex justify-center">
+            return (
+              <div key={group.category} className="space-y-6">
+                {/* Category Section Sub-Header */}
+                <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-l-4 border-[#FFA834] pl-4 py-1">
+                  <div>
+                    <div className="flex items-center gap-2.5">
+                      <h3 className="text-xl sm:text-2xl font-bold text-[#111111] font-display">
+                        {meta.title}
+                      </h3>
+                      <span className="rounded-full bg-[#111111] text-white px-2.5 py-0.5 text-xs font-bold font-sans">
+                        {group.items.length}
+                      </span>
+                    </div>
+                    <p className="text-xs sm:text-sm text-zinc-600 font-sans mt-0.5">
+                      {meta.subtitle}
+                    </p>
+                  </div>
+                </div>
+
+                {/* Cards Grid for this Section */}
+                <motion.div layout className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
+                  <AnimatePresence mode="popLayout">
+                    {group.items.map((project, index) => (
+                      <BentoCard key={project.id} project={project} index={index} />
+                    ))}
+                  </AnimatePresence>
+                </motion.div>
+              </div>
+            );
+          })}
+        </div>
+
+        {/* Show More / Show Less Toggle Button for SaaS Dashboards & AI Web Apps */}
+        {selectedCategory === "All" && !isSearching && (hiddenCount > 0 || showAll) && (
+          <div className="mt-12 flex justify-center">
             <button
               type="button"
               onClick={() => setShowAll((prev) => !prev)}
@@ -120,7 +220,7 @@ export function BentoGrid({ initialProjects }: BentoGridProps) {
                 </>
               ) : (
                 <>
-                  <span>More ({remainingCount} More Websites)</span>
+                  <span>More — SaaS Dashboards &amp; AI Web Apps ({hiddenCount} Websites)</span>
                   <ArrowDown className="w-4 h-4" />
                 </>
               )}

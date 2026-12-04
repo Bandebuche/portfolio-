@@ -5,14 +5,15 @@ import Image from "next/image";
 import Link from "next/link";
 import { motion } from "framer-motion";
 import { Project } from "@/types/portfolio";
-import { ArrowUpRight, Globe, FileText } from "lucide-react";
+import { ArrowUpRight, FileText, Lock } from "lucide-react";
 
 interface FeaturedShowcaseProps {
   projects: Project[];
 }
 
 export function FeaturedShowcase({ projects }: FeaturedShowcaseProps) {
-  const featured = projects.slice(0, 6);
+  // Showcase top 8 projects ordered cleanly: WordPress first -> Chakravyuh -> Shopify -> SaaS Dashboards
+  const featured = projects.slice(0, 8);
   const [imgError, setImgError] = useState<{ [id: string]: boolean }>({});
 
   const caseStudyMap: { [id: string]: string } = {
@@ -26,12 +27,23 @@ export function FeaturedShowcase({ projects }: FeaturedShowcaseProps) {
 
   const cardBgs = [
     "bg-[#161618]",
-    "bg-[#A855F7]",
-    "bg-[#1E40AF]",
+    "bg-[#1D4ED8]",
+    "bg-[#0F766E]",
+    "bg-[#7C3AED]",
+    "bg-[#EA580C]",
+    "bg-[#1E293B]",
     "bg-[#047857]",
-    "bg-[#C2410C]",
-    "bg-[#1F2937]",
+    "bg-[#111827]",
   ];
+
+  const getCleanDomain = (url: string) => {
+    try {
+      const parsed = new URL(url);
+      return parsed.hostname.replace(/^www\./, "") + (parsed.pathname !== "/" ? parsed.pathname : "");
+    } catch {
+      return url.replace(/^https?:\/\//, "");
+    }
+  };
 
   return (
     <section id="portfolio" className="w-full bg-[#FDF3EA] text-[#111111] py-20 lg:py-28">
@@ -45,14 +57,18 @@ export function FeaturedShowcase({ projects }: FeaturedShowcaseProps) {
           <h2 className="text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-[#111111] font-display">
             My recent w<span className="relative inline-block"><span className="absolute bottom-0.5 sm:bottom-1 left-1/2 -translate-x-1/2 w-8 h-8 sm:w-12 sm:h-12 rounded-full bg-[#FFA834] z-0" /><span className="relative z-10">o</span></span>rk
           </h2>
+          <p className="text-xs sm:text-sm text-zinc-600 mt-3 max-w-xl font-sans">
+            Featured WordPress websites first, followed by Chakravyuh, Shopify stores, and SaaS systems.
+          </p>
         </div>
 
-        {/* 2-Column Showcase Cards matching PDF Page 2 bottom */}
+        {/* 2-Column Showcase Cards */}
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-10 mb-14">
           {featured.map((project, idx) => {
             const hasError = imgError[project.id];
             const caseStudyUrl = caseStudyMap[project.id];
             const bg = cardBgs[idx % cardBgs.length];
+            const domain = getCleanDomain(project.url);
 
             return (
               <motion.div
@@ -60,10 +76,10 @@ export function FeaturedShowcase({ projects }: FeaturedShowcaseProps) {
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
-                transition={{ duration: 0.45, delay: idx * 0.08 }}
+                transition={{ duration: 0.45, delay: Math.min(idx * 0.06, 0.35) }}
                 className="group relative flex flex-col justify-between cursor-pointer"
               >
-                {/* Full-Box Clickable Overlay — opens live website in a new tab while portfolio stays open */}
+                {/* Full-Box Clickable Overlay */}
                 <a
                   href={project.url}
                   target="_blank"
@@ -73,8 +89,8 @@ export function FeaturedShowcase({ projects }: FeaturedShowcaseProps) {
                   className="absolute inset-0 z-10 cursor-pointer"
                 />
 
-                {/* Visual Mockup Container matching PDF Page 2 colored frame */}
-                <div className={`relative mb-5 h-64 sm:h-80 w-full overflow-hidden rounded-3xl ${bg} flex items-center justify-center p-5 sm:p-7 shadow-md transition-transform duration-300 group-hover:scale-[1.01]`}>
+                {/* Visual Mockup Container */}
+                <div className={`relative mb-5 h-60 sm:h-72 w-full overflow-hidden rounded-3xl ${bg} flex items-center justify-center p-5 sm:p-7 shadow-md transition-transform duration-300 group-hover:scale-[1.01]`}>
                   {project.customThumb && !hasError ? (
                     <div className="relative w-full h-full overflow-hidden rounded-2xl shadow-2xl">
                       <Image
@@ -87,16 +103,42 @@ export function FeaturedShowcase({ projects }: FeaturedShowcaseProps) {
                       />
                     </div>
                   ) : (
-                    <div className="flex flex-col items-center justify-center text-white/75">
-                      <Globe className="h-12 w-12 mb-2" />
-                      <span className="text-sm font-sans font-medium">{project.name}</span>
+                    /* Clean Editorial Mini-Browser Mockup Card when no static screenshot exists */
+                    <div className="w-full h-full rounded-2xl bg-white/95 text-[#111111] shadow-2xl flex flex-col justify-between overflow-hidden border border-white/20">
+                      <div className="flex items-center justify-between px-4 py-2.5 bg-[#F5F5F5] border-b border-black/5">
+                        <div className="flex items-center gap-1.5">
+                          <span className="w-2.5 h-2.5 rounded-full bg-[#FF5F56]" />
+                          <span className="w-2.5 h-2.5 rounded-full bg-[#FFBD2E]" />
+                          <span className="w-2.5 h-2.5 rounded-full bg-[#27C93F]" />
+                        </div>
+                        <div className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-md bg-white border border-black/10 text-[10px] font-sans font-medium text-zinc-600 truncate max-w-[190px]">
+                          <Lock className="w-2.5 h-2.5 text-emerald-500 shrink-0" />
+                          <span className="truncate">{domain}</span>
+                        </div>
+                        <span className="inline-flex items-center gap-1 text-[10px] font-bold text-emerald-600 uppercase">
+                          <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse" />
+                          Live
+                        </span>
+                      </div>
+
+                      <div className="p-5 sm:p-6 flex flex-col items-start justify-center flex-1 text-left">
+                        <span className="inline-block rounded-full bg-[#FFA834]/15 text-[#D97706] px-3 py-0.5 text-[10px] font-bold uppercase tracking-wider mb-2">
+                          {project.category}
+                        </span>
+                        <div className="text-xl sm:text-2xl font-bold font-display text-[#111111] leading-snug line-clamp-1">
+                          {project.title}
+                        </div>
+                        <p className="text-xs text-zinc-500 mt-1.5 line-clamp-2 font-sans">
+                          {project.description}
+                        </p>
+                      </div>
                     </div>
                   )}
                 </div>
 
-                {/* Pill Tags Row (PDF style outlined pills) */}
+                {/* Pill Tags Row */}
                 <div className="flex flex-wrap items-center gap-2 mb-3 font-sans">
-                  <span className="rounded-md border border-black/15 px-3 py-1 text-[11px] font-bold uppercase tracking-wide text-zinc-700">
+                  <span className="rounded-md border border-black/15 bg-white/60 px-3 py-1 text-[11px] font-bold uppercase tracking-wide text-[#111111]">
                     {project.category}
                   </span>
                   {project.tags.slice(0, 2).map((tag, tIdx) => (
@@ -109,7 +151,7 @@ export function FeaturedShowcase({ projects }: FeaturedShowcaseProps) {
                   ))}
                 </div>
 
-                {/* Title & Right Launch Arrow matching PDF Page 2 */}
+                {/* Title & Right Launch Arrow */}
                 <div className="flex items-center justify-between gap-4">
                   <h3 className="text-xl sm:text-2xl lg:text-3xl font-bold tracking-tight text-[#111111] font-display group-hover:text-[#FFA834] transition-colors">
                     {project.title}
@@ -124,7 +166,7 @@ export function FeaturedShowcase({ projects }: FeaturedShowcaseProps) {
                   {project.description}
                 </p>
 
-                {/* Optional Case Study Deep-Dive Link */}
+                {/* Optional Case Study Link */}
                 {caseStudyUrl && (
                   <div className="mt-3 relative z-20">
                     <Link
@@ -143,12 +185,12 @@ export function FeaturedShowcase({ projects }: FeaturedShowcaseProps) {
           })}
         </div>
 
-        {/* Full-Width Dark CTA Button matching PDF Page 3 top ("View All Project ↗") */}
+        {/* Full-Width Dark CTA Button */}
         <a
           href="#all-projects"
           className="w-full inline-flex items-center justify-center gap-2 rounded-xl bg-[#111111] hover:bg-[#FFA834] text-white hover:text-[#111111] px-8 py-4 text-sm font-bold tracking-wide shadow-sm transition-all duration-300 font-sans"
         >
-          <span>View All {projects.length} Projects</span>
+          <span>View All {projects.length} Production Systems</span>
           <ArrowUpRight className="w-4 h-4" />
         </a>
 
