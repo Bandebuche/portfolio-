@@ -148,19 +148,6 @@ export const DEFAULT_PROJECTS: Project[] = [
     clicks: 1120
   },
   {
-    id: "site-justfarm",
-    name: "Just Farm Dairy Hingoli",
-    title: "Just Farm Dairy Hingoli",
-    url: "https://justfarm.cc.cd/",
-    description: "Direct-to-consumer farm fresh A2 dairy & Desi Ghee subscription commerce platform straight from rural Hingoli farm to doorstep.",
-    category: "Shopify",
-    status: "Live",
-    featured: true,
-    tags: ["Shopify & D2C", "Dairy Farm", "Subscription", "Delivery SaaS"],
-    customThumb: "https://justfarm.cc.cd/assets/buffalo-milk-farm.jpg",
-    clicks: 1910
-  },
-  {
     id: "site-fruffles",
     name: "Fruffles Thickshakes & Desserts",
     title: "Fruffles Thickshakes & Desserts",
@@ -295,6 +282,19 @@ export const DEFAULT_PROJECTS: Project[] = [
   // ==========================================================
   // 5. AI WEB APPS & AGENT SYSTEMS (Bottom Section)
   // ==========================================================
+  {
+    id: "site-justfarm",
+    name: "Just Farm Dairy Hingoli",
+    title: "Just Farm Dairy Hingoli",
+    url: "https://justfarm.cc.cd/",
+    description: "Direct-to-consumer farm fresh A2 dairy & Desi Ghee subscription commerce platform straight from rural Hingoli farm to doorstep.",
+    category: "AI Web Apps",
+    status: "Live",
+    featured: true,
+    tags: ["AI Web Apps", "D2C Dairy App", "Subscription", "Delivery SaaS"],
+    customThumb: "https://justfarm.cc.cd/assets/buffalo-milk-farm.jpg",
+    clicks: 1910
+  },
   {
     id: "site-piush-bhandari",
     name: "Piush Bhandari Executive Showcase",
