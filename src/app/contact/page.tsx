@@ -101,6 +101,7 @@ export default function ContactPage() {
                       href="https://wa.me/919168727315?text=Hi%20Sachin,%20I%20want%20to%20discuss%20a%20website%20project%20in%20Nagpur"
                       target="_blank"
                       rel="noopener noreferrer"
+                      data-allow-copy="true"
                       className="text-base font-bold text-emerald-700 hover:underline"
                     >
                       +91 9168727315

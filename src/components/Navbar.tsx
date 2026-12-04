@@ -143,8 +143,8 @@ export function Navbar({ profile }: NavbarProps) {
               <div className="flex flex-wrap items-center justify-between gap-4 rounded-2xl bg-[#111111] text-white p-5">
                 <div>
                   <div className="text-xs text-[#FFA834] font-bold uppercase">Direct Contact</div>
-                  <div className="text-sm font-bold font-display mt-0.5">+91 9168727315</div>
-                  <div className="text-xs text-zinc-400 break-all">sachinbandebuche@gmail.com</div>
+                  <div data-allow-copy="true" className="text-sm font-bold font-display mt-0.5">+91 9168727315</div>
+                  <div data-allow-copy="true" className="text-xs text-zinc-400 break-all">sachinbandebuche@gmail.com</div>
                 </div>
                 <a
                   href={profile.socials.whatsapp}

@@ -81,7 +81,7 @@ export function Footer({ profile }: FooterProps) {
                 Looking for a website developer?
               </span>
               <div className="flex items-center justify-between gap-3 mt-6 sm:mt-8">
-                <span className="text-xs sm:text-sm font-bold font-display text-[#FFA834] truncate">
+                <span data-allow-copy="true" className="text-xs sm:text-sm font-bold font-display text-[#FFA834] truncate">
                   sachinbandebuche@gmail.com
                 </span>
                 <ArrowUpRight className="w-5 h-5 text-white/70 group-hover:text-[#FFA834] shrink-0 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
@@ -99,7 +99,7 @@ export function Footer({ profile }: FooterProps) {
                 Want a direct call or WhatsApp quote?
               </span>
               <div className="flex items-center justify-between gap-3 mt-6 sm:mt-8">
-                <span className="text-base sm:text-lg font-bold font-display text-[#FFA834]">
+                <span data-allow-copy="true" className="text-base sm:text-lg font-bold font-display text-[#FFA834]">
                   +91 9168727315
                 </span>
                 <ArrowUpRight className="w-5 h-5 text-white/70 group-hover:text-[#FFA834] shrink-0 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />

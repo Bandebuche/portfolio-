@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import localFont from "next/font/local";
 import { ThemeProvider } from "@/context/ThemeContext";
 import { ScrollToTop } from "@/components/ScrollToTop";
+import { ContentProtectionGuard } from "@/components/ContentProtectionGuard";
 import "./globals.css";
 
 const syne = localFont({
@@ -311,7 +312,9 @@ export default function RootLayout({
       </head>
       <body className="bg-white text-[#111111] font-sans antialiased selection:bg-[#FFA834]/30 selection:text-black transition-colors duration-200">
         <ThemeProvider>
-          {children}
+          <ContentProtectionGuard>
+            {children}
+          </ContentProtectionGuard>
           <ScrollToTop />
         </ThemeProvider>
       </body>

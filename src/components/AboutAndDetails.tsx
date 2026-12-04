@@ -404,10 +404,12 @@ export function AboutAndDetails() {
                     <strong className="text-[#111111]">Service Area:</strong> Nagpur, Maharashtra, India (440001) &amp; Global Remote
                   </p>
                   <p className="text-zinc-600">
-                    <strong className="text-[#111111]">Phone / WhatsApp:</strong> +91 9168727315
+                    <strong className="text-[#111111]">Phone / WhatsApp:</strong>{" "}
+                    <span data-allow-copy="true">+91 9168727315</span>
                   </p>
                   <p className="text-zinc-600">
-                    <strong className="text-[#111111]">Email:</strong> sachinbandebuche@gmail.com
+                    <strong className="text-[#111111]">Email:</strong>{" "}
+                    <span data-allow-copy="true">sachinbandebuche@gmail.com</span>
                   </p>
                 </motion.div>
               )}

@@ -152,6 +152,7 @@ export function StartProjectCard({ sourcePage = "/" }: StartProjectCardProps) {
       <div className="pt-4 border-t border-white/10">
         <a
           href="mailto:sachinbandebuche@gmail.com"
+          data-allow-copy="true"
           className="text-xs sm:text-sm font-bold text-white hover:text-[#FFA834] transition-colors font-display block truncate"
           title="sachinbandebuche@gmail.com"
         >
@@ -161,7 +162,7 @@ export function StartProjectCard({ sourcePage = "/" }: StartProjectCardProps) {
           href="tel:+919168727315"
           className="text-xs text-zinc-400 hover:text-white mt-1 font-sans block"
         >
-          +91 9168727315 • WhatsApp &amp; Direct Line
+          <span data-allow-copy="true">+91 9168727315</span> • WhatsApp &amp; Direct Line
         </a>
       </div>
     </div>
