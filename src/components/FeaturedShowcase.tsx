@@ -58,7 +58,7 @@ export function FeaturedShowcase({ projects }: FeaturedShowcaseProps) {
             My recent w<span className="relative inline-block"><span className="absolute bottom-0.5 sm:bottom-1 left-1/2 -translate-x-1/2 w-8 h-8 sm:w-12 sm:h-12 rounded-full bg-[#FFA834] z-0" /><span className="relative z-10">o</span></span>rk
           </h2>
           <p className="text-xs sm:text-sm text-zinc-600 mt-3 max-w-xl font-sans">
-            Featured WordPress websites first, followed by Chakravyuh, Shopify stores, and SaaS systems.
+            Featured WordPress websites prioritized at the top — explore all {projects.length} WordPress, Chakravyuh, Shopify &amp; AI deployments below.
           </p>
         </div>
 

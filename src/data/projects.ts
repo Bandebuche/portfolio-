@@ -54,6 +54,66 @@ export const DEFAULT_PROJECTS: Project[] = [
     clicks: 1490
   },
   {
+    id: "site-18",
+    name: "Minimum Code Culture",
+    title: "Minimum Code Culture",
+    url: "https://minimumcodeculture.com/",
+    description: "Digital engineering agency website delivering custom WordPress architectures, scalable web platforms, and brand systems.",
+    category: "WordPress",
+    status: "Live",
+    featured: true,
+    tags: ["WordPress", "Digital Agency", "Custom Theme", "SEO"],
+    clicks: 1270
+  },
+  {
+    id: "site-23",
+    name: "Digitilize Construction",
+    title: "Digitilize Infrastructure SaaS",
+    url: "https://digitilizeconstruction.com/",
+    description: "Digital engineering solutions, infrastructure management & enterprise construction WordPress portal.",
+    category: "WordPress",
+    status: "Live",
+    featured: true,
+    tags: ["WordPress", "Enterprise Portal", "Construction", "SEO"],
+    clicks: 1220
+  },
+  {
+    id: "site-24",
+    name: "Dan Marold Brand",
+    title: "Dan Marold Leadership Platform",
+    url: "https://danielrmarold.com/",
+    description: "Executive leadership, brand consulting, and wellness entrepreneurship WordPress platform.",
+    category: "WordPress",
+    status: "Live",
+    featured: true,
+    tags: ["WordPress", "Executive Brand", "Consulting"],
+    clicks: 1580
+  },
+  {
+    id: "site-kyotologic",
+    name: "Kyoto Logic",
+    title: "Kyoto Logic — Software Studio",
+    url: "https://kyotologic.com/",
+    description: "Software development studio building custom websites, web apps, business software, and AI-driven digital products with clear timelines.",
+    category: "WordPress",
+    status: "Live",
+    featured: true,
+    tags: ["WordPress", "Software Studio", "Custom Web", "SEO"],
+    clicks: 1510
+  },
+  {
+    id: "site-udaaous",
+    name: "Udaanous",
+    title: "Udaanous Social Welfare Portal",
+    url: "https://udaaous.vercel.app/",
+    description: "Charitable social welfare & NGO initiative website supporting senior citizens, expecting mothers, children with disabilities, and vulnerable communities.",
+    category: "WordPress",
+    status: "Live",
+    featured: true,
+    tags: ["WordPress", "Social Welfare", "NGO Portal", "CSR"],
+    clicks: 1460
+  },
+  {
     id: "site-11",
     name: "Shorthand Class LMS",
     title: "Shorthand Class LMS",
@@ -314,18 +374,6 @@ export const DEFAULT_PROJECTS: Project[] = [
     clicks: 1680
   },
   {
-    id: "site-18",
-    name: "Minimum Code Culture",
-    title: "Minimum Code Culture",
-    url: "https://minimumcodeculture.com/",
-    description: "Digital engineering agency platform delivering scalable serverless architectures and micro-services.",
-    category: "AI Web Apps",
-    status: "Live",
-    featured: true,
-    tags: ["AI Agentic Developer", "Serverless", "SaaS Engineering"],
-    clicks: 1270
-  },
-  {
     id: "site-14",
     name: "Saoji Khaoji",
     title: "Saoji Khaoji Food-Tech App",
@@ -361,30 +409,6 @@ export const DEFAULT_PROJECTS: Project[] = [
     featured: false,
     tags: ["Web App", "Automated Scheduling", "AI Agentic Developer"],
     clicks: 1180
-  },
-  {
-    id: "site-23",
-    name: "Digitilize Construction",
-    title: "Digitilize Infrastructure SaaS",
-    url: "https://digitilizeconstruction.com/",
-    description: "Digital engineering solutions, infrastructure management & enterprise construction portal.",
-    category: "AI Web Apps",
-    status: "Live",
-    featured: false,
-    tags: ["Enterprise SaaS", "Engineering Portal"],
-    clicks: 1220
-  },
-  {
-    id: "site-24",
-    name: "Dan Marold Brand",
-    title: "Dan Marold Leadership Platform",
-    url: "https://danielrmarold.com/",
-    description: "Executive leadership, brand consulting, and wellness entrepreneurship interactive portal.",
-    category: "AI Web Apps",
-    status: "Live",
-    featured: false,
-    tags: ["Web App", "Consulting", "AI Agentic Developer"],
-    clicks: 1580
   },
   {
     id: "site-4",
