@@ -2,7 +2,8 @@
 
 import React, { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { GitHubIcon, LinkedInIcon, WhatsAppIcon, MailIcon, ResumeIcon } from "./Icons";
+import { GitHubIcon, LinkedInIcon, WhatsAppIcon, MailIcon } from "./Icons";
+import { Briefcase } from "lucide-react";
 
 interface FloatingDockProps {
   socials: {
@@ -10,7 +11,7 @@ interface FloatingDockProps {
     linkedin: string;
     whatsapp: string;
     email: string;
-    resume: string;
+    resume?: string;
   };
 }
 
@@ -55,10 +56,10 @@ export function FloatingDock({ socials }: FloatingDockProps) {
       external: false,
     },
     {
-      id: "resume",
-      label: "Resume",
-      href: socials.resume,
-      icon: <ResumeIcon className="w-4 h-4 text-[#FFA834]" />,
+      id: "portfolio",
+      label: "Portfolio",
+      href: "https://websitelink.cc.cd/",
+      icon: <Briefcase className="w-4 h-4 text-[#FFA834]" />,
       external: true,
     },
   ];
