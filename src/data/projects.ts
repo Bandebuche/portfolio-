@@ -113,19 +113,6 @@ export const DEFAULT_PROJECTS: Project[] = [
     tags: ["WordPress", "Social Welfare", "NGO Portal", "CSR"],
     clicks: 1460
   },
-  {
-    id: "site-11",
-    name: "Shorthand Class LMS",
-    title: "Shorthand Class LMS",
-    url: "https://sbportfoliosite.lovable.app",
-    description: "Steno education academy with timed interactive exam simulation, WordPress LMS, and audio dictation engines.",
-    category: "WordPress",
-    status: "Live",
-    featured: true,
-    tags: ["WordPress", "WooCommerce", "LMS", "PHP"],
-    customThumb: "https://ugc.production.linktr.ee/e876e9a4-1404-4926-ae20-1adbcc5e40d5_id-preview-b54e8e98--084c56d6-8062-434b-9f22-dbe755def61b.lovable.app-1788520865723.png?io=true&size=thumbnail-stack_v1_0",
-    clicks: 940
-  },
 
   // ==========================================================
   // 2. CHAKRAVYUH ECOSYSTEM (Priority #2)
@@ -409,6 +396,19 @@ export const DEFAULT_PROJECTS: Project[] = [
     featured: false,
     tags: ["Web App", "Automated Scheduling", "AI Agentic Developer"],
     clicks: 1180
+  },
+  {
+    id: "site-11",
+    name: "Shorthand Class LMS",
+    title: "Shorthand Class LMS",
+    url: "https://sbportfoliosite.lovable.app",
+    description: "Steno education academy with timed interactive exam simulation, interactive LMS, and audio dictation engines.",
+    category: "AI Web Apps",
+    status: "Live",
+    featured: false,
+    tags: ["AI Web Apps", "EdTech LMS", "Interactive Exams"],
+    customThumb: "https://ugc.production.linktr.ee/e876e9a4-1404-4926-ae20-1adbcc5e40d5_id-preview-b54e8e98--084c56d6-8062-434b-9f22-dbe755def61b.lovable.app-1788520865723.png?io=true&size=thumbnail-stack_v1_0",
+    clicks: 940
   },
   {
     id: "site-4",
