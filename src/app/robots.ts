@@ -23,7 +23,7 @@ export default function robots(): MetadataRoute.Robots {
         disallow: ["/admin/"],
       },
     ],
-    sitemap: "https://websitelink.cc.cd/sitemap.xml",
-    host: "https://websitelink.cc.cd",
+    sitemap: "https://sachinbandebuche.cc.cd/sitemap.xml",
+    host: "https://sachinbandebuche.cc.cd",
   };
 }

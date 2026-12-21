@@ -9,7 +9,7 @@
 - **Postal Code**: 440001
 - **Phone / WhatsApp**: +91 9168727315
 - **Email**: sachinbandebuche@gmail.com
-- **Canonical Website**: https://websitelink.cc.cd/
+- **Canonical Website**: https://sachinbandebuche.cc.cd/
 - **GitHub**: https://github.com/Bandebuche (30+ repositories)
 - **LinkedIn**: https://www.linkedin.com/in/sachin-bandebuche-47b1a8257
 - **Experience**: 4+ years of professional web development experience
@@ -23,15 +23,15 @@
 5. **Real-Time Dashboards & AI Web Applications**: Sub-second telemetry consoles, Kanban queues, and frontier LLM API integrations (FastAPI, Python, OpenAI, Claude).
 
 ## Key Pages & Resources
-- **Homepage**: https://websitelink.cc.cd/
-- **Website Developer in Nagpur**: https://websitelink.cc.cd/website-developer-nagpur
-- **WordPress Developer in Nagpur**: https://websitelink.cc.cd/wordpress-developer-nagpur
-- **Shopify Developer in Nagpur**: https://websitelink.cc.cd/shopify-developer-nagpur
-- **E-Commerce Development in Nagpur**: https://websitelink.cc.cd/ecommerce-website-development-nagpur
-- **Nagpur Website Design Cost Guide (2026)**: https://websitelink.cc.cd/website-design-cost-nagpur
-- **About Sachin Bandebuche**: https://websitelink.cc.cd/about
-- **Contact & Consultation**: https://websitelink.cc.cd/contact
-- **XML Sitemap**: https://websitelink.cc.cd/sitemap.xml
+- **Homepage**: https://sachinbandebuche.cc.cd/
+- **Website Developer in Nagpur**: https://sachinbandebuche.cc.cd/website-developer-nagpur
+- **WordPress Developer in Nagpur**: https://sachinbandebuche.cc.cd/wordpress-developer-nagpur
+- **Shopify Developer in Nagpur**: https://sachinbandebuche.cc.cd/shopify-developer-nagpur
+- **E-Commerce Development in Nagpur**: https://sachinbandebuche.cc.cd/ecommerce-website-development-nagpur
+- **Nagpur Website Design Cost Guide (2026)**: https://sachinbandebuche.cc.cd/website-design-cost-nagpur
+- **About Sachin Bandebuche**: https://sachinbandebuche.cc.cd/about
+- **Contact & Consultation**: https://sachinbandebuche.cc.cd/contact
+- **XML Sitemap**: https://sachinbandebuche.cc.cd/sitemap.xml
 
 ## Nagpur Areas Served
 Sachin serves clients across all commercial and residential zones of Nagpur, Maharashtra including:

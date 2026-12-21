@@ -35,14 +35,14 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://websitelink.cc.cd"),
+  metadataBase: new URL("https://sachinbandebuche.cc.cd"),
   title: {
     default: "Sachin Bandebuche — Website Developer in Nagpur | WordPress & AI Agentic Developer",
     template: "%s | Sachin Bandebuche — Website Developer in Nagpur",
   },
   description:
     "Official portfolio of Sachin Bandebuche, WordPress Developer & AI Agentic Developer in Nagpur. Custom WordPress portals, AI agentic web apps & Shopify stores.",
-  authors: [{ name: "Sachin Bandebuche", url: "https://websitelink.cc.cd" }],
+  authors: [{ name: "Sachin Bandebuche", url: "https://sachinbandebuche.cc.cd" }],
   creator: "Sachin Bandebuche",
   publisher: "Sachin Bandebuche",
   formatDetection: {
@@ -51,13 +51,13 @@ export const metadata: Metadata = {
     telephone: true,
   },
   alternates: {
-    canonical: "https://websitelink.cc.cd",
+    canonical: "https://sachinbandebuche.cc.cd",
   },
     openGraph: {
     title: "Sachin Bandebuche — WordPress & AI Agentic Developer in Nagpur",
     description:
       "Official website of Sachin Bandebuche, WordPress Developer & AI Agentic Developer in Nagpur. Specializing in WordPress portals, AI Agentic web apps, and Shopify e-commerce.",
-    url: "https://websitelink.cc.cd",
+    url: "https://sachinbandebuche.cc.cd",
     siteName: "Sachin Bandebuche — Website Developer Nagpur",
     locale: "en_IN",
     type: "website",
@@ -114,7 +114,7 @@ export default function RootLayout({
     "@graph": [
       {
         "@type": "Person",
-        "@id": "https://websitelink.cc.cd/#person",
+        "@id": "https://sachinbandebuche.cc.cd/#person",
         name: "Sachin Bandebuche",
         givenName: "Sachin",
         familyName: "Bandebuche",
@@ -122,8 +122,8 @@ export default function RootLayout({
         jobTitle: "WordPress Developer & AI Agentic Developer",
         description:
           "Sachin Bandebuche is a WordPress Developer & AI Agentic Developer based in Nagpur, Maharashtra, India. Specialized in custom WordPress business portals, AI Agentic web applications, and Shopify e-commerce platforms.",
-        url: "https://websitelink.cc.cd",
-        image: "https://websitelink.cc.cd/logo.png",
+        url: "https://sachinbandebuche.cc.cd",
+        image: "https://sachinbandebuche.cc.cd/logo.png",
         telephone: "+91 9168727315",
         email: "sachinbandebuche@gmail.com",
         sameAs: [
@@ -162,11 +162,11 @@ export default function RootLayout({
             name: "Nagpur",
           },
         },
-        mainEntityOfPage: "https://websitelink.cc.cd",
+        mainEntityOfPage: "https://sachinbandebuche.cc.cd",
       },
       {
         "@type": ["ProfessionalService", "LocalBusiness"],
-        "@id": "https://websitelink.cc.cd/#business",
+        "@id": "https://sachinbandebuche.cc.cd/#business",
         name: "Sachin Bandebuche — Website Developer in Nagpur",
         alternateName: [
           "WebTree Solutions Nagpur",
@@ -174,9 +174,9 @@ export default function RootLayout({
           "Best Website Developer Nagpur",
         ],
         legalName: "Sachin Bandebuche",
-        url: "https://websitelink.cc.cd",
-        logo: "https://websitelink.cc.cd/logo.png",
-        image: "https://websitelink.cc.cd/og-image.png",
+        url: "https://sachinbandebuche.cc.cd",
+        logo: "https://sachinbandebuche.cc.cd/logo.png",
+        image: "https://sachinbandebuche.cc.cd/og-image.png",
         description:
           "Sachin Bandebuche provides Shopify AI & AI Agentic website development services in Nagpur, Maharashtra, India. Custom AI web applications, responsive WordPress portals, and Shopify online stores.",
         telephone: "+91 9168727315",
@@ -185,10 +185,10 @@ export default function RootLayout({
         currenciesAccepted: "INR, USD, EUR",
         paymentAccepted: "UPI, Bank Transfer, Card, PayPal",
         founder: {
-          "@id": "https://websitelink.cc.cd/#person",
+          "@id": "https://sachinbandebuche.cc.cd/#person",
         },
         employee: {
-          "@id": "https://websitelink.cc.cd/#person",
+          "@id": "https://sachinbandebuche.cc.cd/#person",
         },
         address: {
           "@type": "PostalAddress",
@@ -280,22 +280,22 @@ export default function RootLayout({
       },
       {
         "@type": "WebSite",
-        "@id": "https://websitelink.cc.cd/#website",
-        url: "https://websitelink.cc.cd",
+        "@id": "https://sachinbandebuche.cc.cd/#website",
+        url: "https://sachinbandebuche.cc.cd",
         name: "Sachin Bandebuche — Website Developer in Nagpur",
         alternateName: "Sachin Bandebuche Portfolio & Web Development Services",
         description: "Official portfolio and web development services by Sachin Bandebuche in Nagpur, India.",
         publisher: {
-          "@id": "https://websitelink.cc.cd/#business",
+          "@id": "https://sachinbandebuche.cc.cd/#business",
         },
         author: {
-          "@id": "https://websitelink.cc.cd/#person",
+          "@id": "https://sachinbandebuche.cc.cd/#person",
         },
         creator: {
-          "@id": "https://websitelink.cc.cd/#person",
+          "@id": "https://sachinbandebuche.cc.cd/#person",
         },
         about: {
-          "@id": "https://websitelink.cc.cd/#person",
+          "@id": "https://sachinbandebuche.cc.cd/#person",
         },
         inLanguage: "en-IN",
       },

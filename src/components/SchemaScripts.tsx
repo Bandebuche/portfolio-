@@ -77,7 +77,7 @@ export function ServiceSchema({
     provider: {
       "@type": "LocalBusiness",
       name: providerName,
-      url: "https://websitelink.cc.cd",
+      url: "https://sachinbandebuche.cc.cd",
       address: {
         "@type": "PostalAddress",
         addressLocality: "Nagpur",

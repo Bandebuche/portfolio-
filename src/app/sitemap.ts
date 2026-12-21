@@ -2,7 +2,7 @@ import { MetadataRoute } from "next";
 import { CASE_STUDIES } from "@/data/caseStudies";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = "https://websitelink.cc.cd";
+  const baseUrl = "https://sachinbandebuche.cc.cd";
   const now = new Date().toISOString();
 
   const staticRoutes: MetadataRoute.Sitemap = [
