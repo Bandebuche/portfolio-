@@ -317,6 +317,12 @@ export default function RootLayout({
           </ContentProtectionGuard>
           <ScrollToTop />
         </ThemeProvider>
+        <script
+          src="https://api.ghostchat.dev/widget.js"
+          data-site="clc2b15a01e4b2466d8ca78dc5"
+          data-no-optimize="1"
+          defer
+        />
       </body>
     </html>
   );
