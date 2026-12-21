@@ -100,6 +100,9 @@ export const metadata: Metadata = {
     statusBarStyle: "black-translucent",
     title: "Sachin Bandebuche",
   },
+  verification: {
+    google: "cyUQ597FiBEeXARoszsARbMQssRCTI2jHKWF5AfS6gY",
+  },
 };
 
 export default function RootLayout({
