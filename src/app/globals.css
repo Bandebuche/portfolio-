@@ -9,13 +9,20 @@
   --orange: #ffa834;
 }
 
+html {
+  scroll-behavior: smooth;
+  overflow-x: clip;
+  -webkit-text-size-adjust: 100%;
+}
+
 body {
   color: var(--foreground);
   background-color: var(--background);
   font-family: var(--font-sans), "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-  overflow-x: hidden;
+  overflow-x: clip;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  -webkit-tap-highlight-color: transparent;
 }
 
 h1, h2, h3, h4, .font-display {
@@ -125,6 +132,43 @@ h1, h2, h3, h4, .font-display {
   border: 2px solid #FFA834 !important;
   box-shadow: 0 10px 28px rgba(17, 17, 17, 0.28) !important;
   transition: transform 0.2s ease, background 0.2s ease, box-shadow 0.2s ease !important;
+  bottom: 24px !important;
+  right: 24px !important;
+  width: 48px !important;
+  height: 48px !important;
+}
+
+#ghostchat-bubble-icon svg {
+  width: 22px !important;
+  height: 22px !important;
+}
+
+#ghostchat-tooltip {
+  background: #111111 !important;
+  color: #FFFFFF !important;
+  border: 1px solid rgba(255, 168, 52, 0.35) !important;
+  font-family: var(--font-sans), "DM Sans", sans-serif !important;
+  box-shadow: 0 10px 28px rgba(17, 17, 17, 0.25) !important;
+  bottom: 30px !important;
+  right: 84px !important;
+}
+
+#ghostchat-tooltip button {
+  color: #FFFFFF !important;
+}
+
+#ghostchat-window {
+  background: #FFFFFF !important;
+  border: 1px solid rgba(17, 17, 17, 0.1) !important;
+  border-radius: 20px !important;
+  box-shadow: 0 24px 60px rgba(17, 17, 17, 0.2), 0 0 0 1px rgba(17, 17, 17, 0.04) !important;
+  font-family: var(--font-sans), "DM Sans", sans-serif !important;
+  color: #111111 !important;
+  overflow: hidden !important;
+  width: 370px !important;
+  right: 24px !important;
+  bottom: 84px !important;
+  max-height: calc(100dvh - 110px) !important;
 }
 
 #ghostchat-bubble:hover {
@@ -151,30 +195,6 @@ h1, h2, h3, h4, .font-display {
 
 #ghostchat-unread {
   border-color: #111111 !important;
-}
-
-#ghostchat-tooltip {
-  background: #111111 !important;
-  color: #FFFFFF !important;
-  border: 1px solid rgba(255, 168, 52, 0.35) !important;
-  font-family: var(--font-sans), "DM Sans", sans-serif !important;
-  box-shadow: 0 10px 28px rgba(17, 17, 17, 0.25) !important;
-}
-
-#ghostchat-tooltip button {
-  color: #FFFFFF !important;
-}
-
-#ghostchat-window {
-  background: #FFFFFF !important;
-  border: 1px solid rgba(17, 17, 17, 0.1) !important;
-  border-radius: 20px !important;
-  box-shadow: 0 24px 60px rgba(17, 17, 17, 0.2), 0 0 0 1px rgba(17, 17, 17, 0.04) !important;
-  font-family: var(--font-sans), "DM Sans", sans-serif !important;
-  color: #111111 !important;
-  overflow: hidden !important;
-  width: 370px !important;
-  max-height: calc(100dvh - 110px) !important;
 }
 
 /* Header: signature ink black + Syne title + orange icon badge */
@@ -410,17 +430,24 @@ h1, h2, h3, h4, .font-display {
   color: #111111 !important;
 }
 
-/* Mobile spacing: clear FloatingDock pill and Navbar header */
+/* Mobile single-line bottom alignment: ScrollToTop (left) | FloatingDock (center) | GhostChat (right) */
 @media (max-width: 639px) {
   #ghostchat-bubble {
-    bottom: calc(5.25rem + env(safe-area-inset-bottom, 0px)) !important;
-    right: 16px !important;
+    bottom: calc(1rem + env(safe-area-inset-bottom, 0px)) !important;
+    right: 12px !important;
+    width: 44px !important;
+    height: 44px !important;
+  }
+
+  #ghostchat-bubble-icon svg {
+    width: 20px !important;
+    height: 20px !important;
   }
 
   #ghostchat-tooltip {
-    bottom: calc(5.55rem + env(safe-area-inset-bottom, 0px)) !important;
-    right: 76px !important;
-    max-width: calc(100vw - 96px) !important;
+    bottom: calc(4.75rem + env(safe-area-inset-bottom, 0px)) !important;
+    right: 12px !important;
+    max-width: calc(100vw - 24px) !important;
   }
 
   #ghostchat-window {
@@ -428,8 +455,8 @@ h1, h2, h3, h4, .font-display {
     right: 12px !important;
     width: auto !important;
     max-width: none !important;
-    bottom: calc(9rem + env(safe-area-inset-bottom, 0px)) !important;
-    height: 500px !important;
-    max-height: calc(100dvh - 220px) !important;
+    bottom: calc(4.75rem + env(safe-area-inset-bottom, 0px)) !important;
+    height: 480px !important;
+    max-height: calc(100dvh - 160px) !important;
   }
 }

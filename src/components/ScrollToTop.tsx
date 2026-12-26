@@ -39,15 +39,10 @@ export function ScrollToTop() {
           exit={{ opacity: 0, scale: 0.75, y: 20 }}
           transition={{ duration: 0.25, ease: "easeOut" }}
           aria-label="Scroll directly to top of page"
-          className="fixed bottom-[calc(9.25rem+env(safe-area-inset-bottom,0px))] right-4 sm:bottom-24 sm:right-5 z-40 group flex items-center gap-2 rounded-full border border-black/10 bg-[#111111] px-3.5 py-2.5 sm:px-4 sm:py-3 text-xs font-display font-bold text-white shadow-xl hover:bg-[#FFA834] hover:text-black transition-all duration-300 active:scale-95 cursor-pointer"
-          title="Go to top / सीधे ऊपर ले जाएँ"
+          className="fixed bottom-[calc(1rem+env(safe-area-inset-bottom,0px))] left-3 sm:bottom-6 sm:left-6 z-40 group flex h-11 w-11 sm:h-12 sm:w-12 items-center justify-center rounded-full border-2 border-[#FFA834] bg-[#111111]/95 text-[#FFA834] shadow-[0_10px_28px_rgba(17,17,17,0.28)] backdrop-blur-xl hover:bg-[#FFA834] hover:text-[#111111] hover:-translate-y-0.5 transition-all duration-200 active:scale-95 cursor-pointer"
+          title="Back to top"
         >
-          <div className="flex items-center justify-center w-5 h-5 rounded-full bg-white/10 group-hover:bg-black/10 transition-colors">
-            <ArrowUp className="w-3.5 h-3.5 text-[#FFA834] group-hover:text-black transition-transform group-hover:-translate-y-0.5" />
-          </div>
-          <span className="text-xs tracking-wider uppercase font-bold">
-            Top
-          </span>
+          <ArrowUp className="w-5 h-5 transition-transform duration-200 group-hover:-translate-y-0.5" />
         </motion.button>
       )}
     </AnimatePresence>

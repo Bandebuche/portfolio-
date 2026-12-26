@@ -90,15 +90,16 @@ export function FeaturedShowcase({ projects }: FeaturedShowcaseProps) {
                 />
 
                 {/* Visual Mockup Container */}
-                <div className={`relative mb-5 h-60 sm:h-72 w-full overflow-hidden rounded-3xl ${bg} flex items-center justify-center p-5 sm:p-7 shadow-md transition-transform duration-300 group-hover:scale-[1.01]`}>
+                <div className={`relative mb-5 aspect-[16/10] w-full overflow-hidden rounded-3xl ${project.customThumb && !hasError ? "bg-[#0E0C18] p-0" : `${bg} p-4 sm:p-6`} flex items-center justify-center border border-black/[0.06] shadow-md transition-all duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:-translate-y-1 group-hover:shadow-2xl`}>
                   {project.customThumb && !hasError ? (
-                    <div className="relative w-full h-full overflow-hidden rounded-2xl shadow-2xl">
+                    <div className="relative w-full h-full overflow-hidden rounded-3xl">
                       <Image
                         src={project.customThumb}
                         alt={`${project.title} - Website Development by Sachin Bandebuche Nagpur`}
                         fill
                         sizes="(max-width: 768px) 100vw, 50vw"
-                        className="object-cover object-top transition-transform duration-700 group-hover:scale-105"
+                        quality={95}
+                        className="object-cover object-center transition-transform duration-700 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-[1.03]"
                         onError={() => setImgError((prev) => ({ ...prev, [project.id]: true }))}
                       />
                     </div>

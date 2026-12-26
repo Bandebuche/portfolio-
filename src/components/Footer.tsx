@@ -11,7 +11,7 @@ interface FooterProps {
 
 export function Footer({ profile }: FooterProps) {
   return (
-    <footer className="w-full bg-[#111111] text-white pt-16 pb-24 px-4 sm:px-6 lg:px-8 font-sans overflow-hidden">
+    <footer className="w-full bg-[#111111] text-white pt-16 pb-28 sm:pb-32 px-4 sm:px-6 lg:px-8 font-sans overflow-hidden">
       <div className="mx-auto max-w-7xl">
         
         {/* Top & Middle Grid matching PDF Page 4 */}

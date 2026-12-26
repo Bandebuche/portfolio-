@@ -14,7 +14,7 @@ export const DEFAULT_PROJECTS: Project[] = [
     status: "Live",
     featured: true,
     tags: ["WordPress", "Custom LMS", "PHP", "SEO"],
-    customThumb: "https://ugc.production.linktr.ee/910cb81c-594c-4f35-81e1-f81d79b9f4dc_linktree-cropped-4734D95C-CC91-4D62-BD30-76B17D28C4EB.jpeg?io=true&size=thumbnail-stack_v1_0",
+    customThumb: "/projects/digital-azadi-lms.png",
     clicks: 1420
   },
   {
@@ -127,7 +127,7 @@ export const DEFAULT_PROJECTS: Project[] = [
     status: "Live",
     featured: true,
     tags: ["Chakravyuh", "AI Agents", "FastAPI", "CRM Automation"],
-    customThumb: "https://ugc.production.linktr.ee/f1b79355-0097-4504-b87d-1215db04791d_linktree-cropped-64344C8C-F4A1-447E-B3CD-BD614AD2E51C.jpeg?io=true&size=thumbnail-stack_v1_0",
+    customThumb: "/projects/chakravyuh-saas.png",
     clicks: 1850
   },
 
@@ -144,7 +144,7 @@ export const DEFAULT_PROJECTS: Project[] = [
     status: "Live",
     featured: true,
     tags: ["Shopify", "Liquid", "Stripe", "Headless"],
-    customThumb: "https://ugc.production.linktr.ee/0abf8b8b-75a3-49e9-a60e-2cba1764095d_IMG-6281.jpeg?io=true&size=thumbnail-stack_v1_0",
+    customThumb: "/projects/hydra-audio.png",
     clicks: 1120
   },
   {
@@ -344,7 +344,7 @@ export const DEFAULT_PROJECTS: Project[] = [
     status: "Live",
     featured: true,
     tags: ["Webinar Funnel", "Landing Page", "Conversion Rate", "Vercel"],
-    customThumb: "https://test-landing-page-woad-one.vercel.app/assets/digital-azadi-logo.png",
+    customThumb: "/projects/digital-azadi-lms.png",
     clicks: 1540
   },
   {

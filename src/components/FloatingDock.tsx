@@ -65,13 +65,13 @@ export function FloatingDock({ socials }: FloatingDockProps) {
   ];
 
   return (
-    <aside aria-label="Quick social connections" className="fixed bottom-[calc(1.5rem+env(safe-area-inset-bottom,0px))] left-1/2 -translate-x-1/2 z-40">
+    <aside aria-label="Quick social connections" className="fixed bottom-[calc(1rem+env(safe-area-inset-bottom,0px))] sm:bottom-6 left-1/2 -translate-x-1/2 z-40">
       <motion.nav
         aria-label="Floating social dock"
         initial={{ y: 50, opacity: 0 }}
         animate={{ y: 0, opacity: 1 }}
-        transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
-        className="relative flex items-center gap-1.5 sm:gap-2 rounded-full border border-black/10 bg-[#111111]/90 px-3.5 py-2 backdrop-blur-xl shadow-2xl"
+        transition={{ duration: 0.55, ease: [0.16, 1, 0.3, 1] }}
+        className="relative flex h-11 sm:h-12 items-center gap-0.5 sm:gap-1.5 rounded-full border border-white/10 bg-[#111111]/95 px-2 sm:px-3 backdrop-blur-xl shadow-[0_10px_28px_rgba(17,17,17,0.28)]"
       >
         {items.map((item) => (
           <div
@@ -88,7 +88,7 @@ export function FloatingDock({ socials }: FloatingDockProps) {
                   animate={{ opacity: 1, y: -8, scale: 1 }}
                   exit={{ opacity: 0, y: 4, scale: 0.95 }}
                   transition={{ duration: 0.15 }}
-                  className="pointer-events-none absolute -top-8 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-md border border-white/15 bg-black/90 px-2.5 py-0.5 text-[10px] font-sans uppercase tracking-wider text-white shadow-xl backdrop-blur-md"
+                  className="pointer-events-none hidden sm:block absolute -top-8 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-md border border-white/15 bg-black/90 px-2.5 py-0.5 text-[10px] font-sans uppercase tracking-wider text-white shadow-xl backdrop-blur-md"
                 >
                   {item.label}
                   <div className="absolute -bottom-1 left-1/2 -translate-x-1/2 h-1.5 w-1.5 rotate-45 border-b border-r border-white/15 bg-black/90" />
@@ -101,9 +101,9 @@ export function FloatingDock({ socials }: FloatingDockProps) {
               target={item.external ? "_blank" : undefined}
               rel={item.external ? "noopener noreferrer" : undefined}
               aria-label={item.label}
-              whileHover={{ scale: 1.15, y: -2 }}
-              whileTap={{ scale: 0.95 }}
-              className="relative flex h-9 w-9 sm:h-10 sm:w-10 items-center justify-center rounded-full text-zinc-400 transition-colors hover:bg-white/[0.08] hover:text-white"
+              whileHover={{ scale: 1.12, y: -1 }}
+              whileTap={{ scale: 0.94 }}
+              className="relative flex h-8 w-8 sm:h-9 sm:w-9 items-center justify-center rounded-full text-zinc-300 transition-colors hover:bg-white/[0.1] hover:text-white"
             >
               {item.icon}
             </motion.a>
