@@ -24,24 +24,22 @@ export function AboutAndDetails() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 md:grid-cols-12 gap-10 md:gap-12 lg:gap-16 items-center">
             
-            {/* Left Side: Dark Organic Arch + Unobstructed Studio Cutout + Clean Bottom Badge */}
+            {/* Left Side: Dark Organic Arch + Editorial 3D AI Artwork + Clean Bottom Badge */}
             <div className="md:col-span-5 relative flex flex-col items-center">
               <div className="relative w-full max-w-[300px] sm:max-w-[370px] aspect-square flex items-end justify-center">
                 <div
                   aria-hidden="true"
-                  className="absolute inset-x-3 sm:inset-x-4 top-6 bottom-0 rounded-t-[9rem] rounded-b-[2.5rem] bg-[#111111] shadow-xl -rotate-3"
+                  className="absolute inset-x-3 sm:inset-x-4 top-6 bottom-0 rounded-t-[9rem] rounded-b-[2.5rem] bg-[#FFA834]/20 -rotate-6"
                 />
 
-                <div className="absolute inset-x-3 sm:inset-x-4 top-0 bottom-0 z-10 overflow-hidden rounded-b-[2.5rem] -rotate-3 flex items-end justify-center pointer-events-none">
-                  <div className="rotate-3 w-[104%] h-[92%] translate-y-1 flex items-end justify-center">
-                    <Image
-                      src="/sachin-hero-cutout.png"
-                      alt="Sachin Bandebuche — Shopify AI & AI Agentic Developer Nagpur"
-                      width={520}
-                      height={520}
-                      className="w-full h-full object-contain object-bottom"
-                    />
-                  </div>
+                <div className="absolute inset-x-3 sm:inset-x-4 top-4 bottom-0 z-10 overflow-hidden rounded-t-[9rem] rounded-b-[2.5rem] bg-[#111111] shadow-2xl border border-black/10 -rotate-3 pointer-events-none">
+                  <Image
+                    src="/ai-developer-about.jpg"
+                    alt="Sculptural 3D black and amber AI engineering artwork for Sachin Bandebuche portfolio"
+                    width={1080}
+                    height={1080}
+                    className="w-full h-full object-cover object-center scale-105"
+                  />
                 </div>
               </div>
 

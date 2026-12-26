@@ -6,7 +6,7 @@ export const DEFAULT_PROFILE: Profile = {
   role: "WordPress Developer & AI Agentic Developer",
   tagline: "Website Developer in Nagpur | WordPress, AI Agentic & Shopify",
   bio: "Sachin Bandebuche is a WordPress Developer & AI Agentic Developer based in Nagpur, Maharashtra building custom WordPress portals, intelligent AI agentic workflows, and Shopify e-commerce stores.",
-  avatar: "/sachin-profile.jpg",
+  avatar: "/ai-developer-hero.jpg",
   resumeUrl: "https://sbresume.lovable.app/",
   email: "sachinbandebuche@gmail.com",
   whatsapp: "https://wa.me/919168727315",

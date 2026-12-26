@@ -152,32 +152,34 @@ export function HeroSection({ profile }: HeroSectionProps) {
 
           </div>
 
-          {/* Right Column: Clean Angled Orange Graphic Card (NO background name!) + Transparent Studio Cutout + Rotating Badge */}
+          {/* Right Column: Clean Angled Orange Backplate + Editorial 3D AI Artwork + Rotating Badge */}
           <div className="md:col-span-5 relative flex justify-center items-center px-3 sm:px-0">
             <motion.div
               initial={{ opacity: 0, scale: 0.95 }}
               animate={{ opacity: 1, scale: 1 }}
               transition={{ duration: 0.6, delay: 0.2 }}
-              className="relative w-full max-w-[330px] sm:max-w-[420px] lg:max-w-[460px] aspect-square flex items-end justify-center"
+              className="relative w-full max-w-[330px] sm:max-w-[420px] lg:max-w-[460px] aspect-square flex items-center justify-center"
             >
-              {/* Clean Angled Golden-Orange Shape (Background name removed as requested) */}
+              {/* Clean Angled Golden-Orange Shape */}
               <div
                 aria-hidden="true"
                 className="absolute inset-x-3 sm:inset-x-4 top-6 bottom-0 rounded-[2.5rem] sm:rounded-[4rem] bg-gradient-to-tr from-[#FF981A] via-[#FFA834] to-[#FFB950] shadow-xl overflow-hidden -rotate-6"
               />
 
-              {/* Transparent Studio Cutout Portrait framed flush inside bottom of angled card */}
-              <div className="absolute inset-x-3 sm:inset-x-4 top-0 bottom-0 z-10 overflow-hidden rounded-b-[2.5rem] sm:rounded-b-[4rem] -rotate-6 flex items-end justify-center pointer-events-none">
-                <div className="rotate-6 w-[104%] h-[92%] translate-y-2 flex items-end justify-center">
-                  <Image
-                    src="/sachin-hero-cutout.png"
-                    alt="Sachin Bandebuche — Website Developer in Nagpur, Maharashtra"
-                    width={640}
-                    height={640}
-                    priority
-                    className="w-full h-full object-contain object-bottom drop-shadow-[0_14px_24px_rgba(0,0,0,0.18)]"
-                  />
-                </div>
+              {/* Editorial 3D AI Visual framed flush inside rounded charcoal card */}
+              <div className="relative z-10 w-[90%] h-[90%] rounded-[2.25rem] sm:rounded-[3.5rem] overflow-hidden bg-[#111111] border border-black/10 shadow-2xl rotate-2">
+                <Image
+                  src="/ai-developer-hero.jpg"
+                  alt="Abstract 3D AI engineering sphere and architectural ring representing WordPress, Shopify & AI Agentic development"
+                  width={1080}
+                  height={1080}
+                  priority
+                  className="w-full h-full object-cover object-center"
+                />
+                <div
+                  aria-hidden="true"
+                  className="absolute inset-0 bg-gradient-to-t from-black/25 via-transparent to-transparent pointer-events-none"
+                />
               </div>
 
               {/* Rotating "CONTACT ME" Circular Badge */}

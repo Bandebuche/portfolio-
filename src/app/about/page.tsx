@@ -33,7 +33,7 @@ export default function AboutPage() {
     description:
       "Sachin Bandebuche is a WordPress Developer, Shopify AI & AI Agentic Developer based in Nagpur, Maharashtra, India specializing in WordPress, Shopify, AI workflows, and e-commerce platforms.",
     url: "https://sachinbandebuche.cc.cd/about",
-    image: "https://sachinbandebuche.cc.cd/sachin-profile.jpg",
+    image: "https://sachinbandebuche.cc.cd/ai-developer-hero.jpg",
     email: "sachinbandebuche@gmail.com",
     telephone: "+91 9168727315",
     address: {
