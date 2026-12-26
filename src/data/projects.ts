@@ -27,6 +27,7 @@ export const DEFAULT_PROJECTS: Project[] = [
     status: "Live",
     featured: true,
     tags: ["WordPress", "Custom Theme", "Branding"],
+    customThumb: "/projects/abbydraw-studio.png",
     clicks: 1610
   },
   {
@@ -39,6 +40,7 @@ export const DEFAULT_PROJECTS: Project[] = [
     status: "Live",
     featured: true,
     tags: ["WordPress", "Digital PR", "SEO Architecture"],
+    customThumb: "/projects/examplad-media.png",
     clicks: 1390
   },
   {
@@ -51,6 +53,7 @@ export const DEFAULT_PROJECTS: Project[] = [
     status: "Live",
     featured: true,
     tags: ["WordPress", "WooCommerce", "Payment Gateway", "eCommerce"],
+    customThumb: "/projects/medilife-pharmacy.png",
     clicks: 1490
   },
   {
@@ -63,6 +66,7 @@ export const DEFAULT_PROJECTS: Project[] = [
     status: "Live",
     featured: true,
     tags: ["WordPress", "Digital Agency", "Custom Theme", "SEO"],
+    customThumb: "/projects/minimum-code-culture.png",
     clicks: 1270
   },
   {
@@ -75,6 +79,7 @@ export const DEFAULT_PROJECTS: Project[] = [
     status: "Live",
     featured: true,
     tags: ["WordPress", "Enterprise Portal", "Construction", "SEO"],
+    customThumb: "/projects/digitilize-construction.png",
     clicks: 1220
   },
   {
@@ -87,6 +92,7 @@ export const DEFAULT_PROJECTS: Project[] = [
     status: "Live",
     featured: true,
     tags: ["WordPress", "Executive Brand", "Consulting"],
+    customThumb: "/projects/dan-marold-brand.png",
     clicks: 1580
   },
   {
@@ -99,6 +105,7 @@ export const DEFAULT_PROJECTS: Project[] = [
     status: "Live",
     featured: true,
     tags: ["WordPress", "Software Studio", "Custom Web", "SEO"],
+    customThumb: "/projects/kyoto-logic.png",
     clicks: 1510
   },
   {
