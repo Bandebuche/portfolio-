@@ -104,9 +104,9 @@ export const metadata: Metadata = {
   },
   verification: {
     google: "cyUQ597FiBEeXARoszsARbMQssRCTI2jHKWF5AfS6gY",
-    ...(process.env.NEXT_PUBLIC_BING_VERIFICATION
-      ? { other: { "msvalidate.01": process.env.NEXT_PUBLIC_BING_VERIFICATION } }
-      : {}),
+    other: {
+      "msvalidate.01": "511FFCF4F9D3EE5C1DBD6DBC3FC55A12",
+    },
   },
 };
 
