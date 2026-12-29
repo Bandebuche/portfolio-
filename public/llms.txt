@@ -1,49 +1,73 @@
 # Sachin Bandebuche — Website Developer in Nagpur, Maharashtra, India
 
-> Sachin Bandebuche is a professional freelance website developer and full-stack software engineer based in Nagpur, Maharashtra, India (PIN 440001). He specializes in custom business websites, Next.js React applications, responsive WordPress portals, and Shopify e-commerce platforms.
+> Sachin Bandebuche is a WordPress Developer, Shopify AI Developer & AI Agentic Developer based in Nagpur, Maharashtra, India (PIN 440001). He builds custom WordPress portals, high-converting Shopify e-commerce stores, SaaS dashboards, and autonomous AI Agentic web applications for clients in Nagpur and worldwide.
 
 ## Core Facts & NAP
 - **Full Name**: Sachin Bandebuche
-- **Role**: Freelance Website Developer & Full-Stack Engineer
-- **Base City**: Nagpur, Maharashtra, India
-- **Postal Code**: 440001
+- **Role**: WordPress Developer, Shopify AI & AI Agentic Developer
+- **Experience**: 4+ years of production experience (presently working, open for projects)
+- **Shipped Projects**: 35+ live production websites and web applications
+- **Base City**: Nagpur, Maharashtra, India (PIN 440001)
 - **Phone / WhatsApp**: +91 9168727315
 - **Email**: sachinbandebuche@gmail.com
 - **Canonical Website**: https://sachinbandebuche.cc.cd/
-- **GitHub**: https://github.com/Bandebuche (30+ repositories)
+- **Portfolio Directory**: https://websitelink.cc.cd/
+- **GitHub**: https://github.com/Bandebuche
 - **LinkedIn**: https://www.linkedin.com/in/sachin-bandebuche-47b1a8257
-- **Experience**: 4+ years of professional web development experience
-- **Shipped Projects**: 35+ live production websites and web applications
+- **Sitemap**: https://sachinbandebuche.cc.cd/sitemap.xml
 
-## Services Offered
-1. **Custom Business Website Development in Nagpur**: High-speed, responsive corporate sites built with Next.js 14, React 18, and Tailwind CSS. Focused on sub-1-second load times and local SEO.
-2. **WordPress Development in Nagpur**: Clean-coded WordPress websites, custom themes, Elementor setup, and WooCommerce stores with zero plugin bloat and strict security.
-3. **Shopify E-Commerce Development in Nagpur**: Custom Liquid themes, 1-click Indian UPI/Razorpay payment gateway integration, Shiprocket courier automation, and conversion rate optimization.
-4. **Full-Stack E-Commerce Development**: Scalable online stores on Shopify, WooCommerce, and Next.js headless commerce with automated GST invoicing and COD OTP verification.
-5. **Real-Time Dashboards & AI Web Applications**: Sub-second telemetry consoles, Kanban queues, and frontier LLM API integrations (FastAPI, Python, OpenAI, Claude).
+## Core Services Offered
+1. **WordPress Development (Priority #1)**: Custom themes, Custom Post Types (CPTs), Advanced Custom Fields (ACF), custom LMS portals, WooCommerce stores, payment gateway integration, technical SEO, and speed optimization.
+2. **Shopify & D2C E-Commerce Development**: Custom Liquid storefronts, Razorpay/UPI checkout integration, Shiprocket courier automation, and conversion rate optimization.
+3. **AI Agentic Web Applications**: Autonomous AI agentic workflows, intelligent lead funnels, interactive web apps, and modern SaaS platforms.
+4. **SaaS Dashboards & Support Systems**: Operations dashboards, live ticket dispatch desks, Kanban queues, SLA analytics, and Google Sheets / REST API automation.
 
-## Key Pages & Resources
+## Key Pages on This Site
 - **Homepage**: https://sachinbandebuche.cc.cd/
 - **Website Developer in Nagpur**: https://sachinbandebuche.cc.cd/website-developer-nagpur
 - **WordPress Developer in Nagpur**: https://sachinbandebuche.cc.cd/wordpress-developer-nagpur
 - **Shopify Developer in Nagpur**: https://sachinbandebuche.cc.cd/shopify-developer-nagpur
-- **E-Commerce Development in Nagpur**: https://sachinbandebuche.cc.cd/ecommerce-website-development-nagpur
-- **Nagpur Website Design Cost Guide (2026)**: https://sachinbandebuche.cc.cd/website-design-cost-nagpur
+- **E-Commerce Website Development in Nagpur**: https://sachinbandebuche.cc.cd/ecommerce-website-development-nagpur
+- **Website Design Cost in Nagpur (2026 Price Guide)**: https://sachinbandebuche.cc.cd/website-design-cost-nagpur
 - **About Sachin Bandebuche**: https://sachinbandebuche.cc.cd/about
-- **Contact & Consultation**: https://sachinbandebuche.cc.cd/contact
-- **XML Sitemap**: https://sachinbandebuche.cc.cd/sitemap.xml
+- **Contact & Free Quote**: https://sachinbandebuche.cc.cd/contact
 
-## Nagpur Areas Served
-Sachin serves clients across all commercial and residential zones of Nagpur, Maharashtra including:
-Dharampeth, Sadar, Ramdaspeth, Sitabuldi, Wardha Road, Manish Nagar, Pratap Nagar, Trimurti Nagar, Civil Lines, Gandhibagh, Itwari, Hingna MIDC, and MIHAN Nagpur, as well as worldwide remote clients via Google Meet and Zoom.
+## Featured Case Studies
+- **Fruffles Thickshakes & Desserts**: https://sachinbandebuche.cc.cd/projects/fruffles
+- **Just Farm Dairy Hingoli**: https://sachinbandebuche.cc.cd/projects/justfarm
+- **Support Desk & Live Analytics**: https://sachinbandebuche.cc.cd/projects/supports-desk
+- **Piush Bhandari Executive Showcase**: https://sachinbandebuche.cc.cd/projects/piush-bhandari
+- **Digital Azadi Support Portal**: https://sachinbandebuche.cc.cd/projects/digital-azadi-support
+- **DA Support Admin Operations Deck**: https://sachinbandebuche.cc.cd/projects/digital-azadi-admin
+
+## Flagship Live Deployments
+- **Digital Azadi LMS** (WordPress Custom LMS): https://www.digitalazadi.com/
+- **Abbydraw Design Studio** (WordPress): https://abbydrawdesigns.com/
+- **Examplad Media PR** (WordPress): https://exampladmedia.com/
+- **Medilife Online Pharmacy** (WordPress / WooCommerce): https://medilifeonline.shop/
+- **Minimum Code Culture** (WordPress): https://minimumcodeculture.com/
+- **Digitilize Construction** (WordPress): https://digitilizeconstruction.com/
+- **Dan Marold Leadership Platform** (WordPress): https://danielrmarold.com/
+- **Kyoto Logic Software Studio** (WordPress): https://kyotologic.com/
+- **Chakravyuh SaaS** (AI Automation): https://chakravyuh.ai
+- **Hydra Audio Store** (Shopify): https://www.hydraaudio.in
+
+## Work Experience
+- **Digital Azadi Private Limited LLC** — Web Developer & SaaS Developer (December 2025 – Present)
+- **Delaware KPO IT, LLC** — WordPress Developer (May 2025 – December 2025)
+- **Minimum Code Culture** — WordPress & Shopify Developer (January 2024 – April 2025)
+- **Picker Online Company** — WordPress Developer (December 2022 – January 2024)
 
 ## Typical Pricing in Nagpur (2026)
 - **Starter Business Website**: ₹10,000 – ₹18,000 INR
 - **Professional Corporate Website**: ₹20,000 – ₹35,000 INR
-- **Shopify / E-Commerce Store**: ₹25,000 – ₹55,000 INR
-- **Custom Next.js Web Application**: ₹40,000 – ₹85,000+ INR
+- **Shopify / WooCommerce Store**: ₹25,000 – ₹55,000 INR
+- **Custom AI Agentic Web App**: ₹40,000 – ₹85,000+ INR
 
-## How to Contact for Quotes
-- **WhatsApp**: +91 9168727315 (https://wa.me/919168727315)
+## Areas Served
+Dharampeth, Sadar, Ramdaspeth, Sitabuldi, Wardha Road, Manish Nagar, Pratap Nagar, Trimurti Nagar, Civil Lines, Gandhibagh, Itwari, Hingna MIDC, and MIHAN Nagpur, plus remote clients worldwide.
+
+## Direct Contact
+- **WhatsApp**: https://wa.me/919168727315 (+91 9168727315)
 - **Email**: sachinbandebuche@gmail.com
-- **Direct Phone**: +91 9168727315
+- **Phone**: +91 9168727315

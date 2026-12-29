@@ -20,7 +20,25 @@ export const metadata: Metadata = {
     description:
       "WordPress Developer, Shopify AI & AI Agentic Developer based in Nagpur, India. Learn about Sachin's engineering approach, experience, and contact details.",
     url: "https://sachinbandebuche.cc.cd/about",
+    siteName: "Sachin Bandebuche — Website Developer Nagpur",
+    locale: "en_IN",
     type: "profile",
+    images: [
+      {
+        url: "https://sachinbandebuche.cc.cd/og-image.png",
+        width: 1200,
+        height: 630,
+        type: "image/png",
+        alt: "About Sachin Bandebuche — WordPress, Shopify & AI Agentic Developer in Nagpur",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "About Sachin Bandebuche — Website Developer in Nagpur",
+    description:
+      "WordPress Developer, Shopify AI & AI Agentic Developer based in Nagpur, India. 4+ years experience, 35+ live sites.",
+    images: ["https://sachinbandebuche.cc.cd/og-image.png"],
   },
 };
 

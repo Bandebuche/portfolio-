@@ -20,7 +20,25 @@ export const metadata: Metadata = {
     description:
       "Expert WordPress developer based in Nagpur, Maharashtra. Custom theme development, speed optimization, ACF, CPTs, and WooCommerce stores.",
     url: "https://sachinbandebuche.cc.cd/wordpress-developer-nagpur",
+    siteName: "Sachin Bandebuche — Website Developer Nagpur",
+    locale: "en_IN",
     type: "article",
+    images: [
+      {
+        url: "https://sachinbandebuche.cc.cd/og-image.png",
+        width: 1200,
+        height: 630,
+        type: "image/png",
+        alt: "WordPress Developer in Nagpur — Sachin Bandebuche",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "WordPress Developer in Nagpur | Sachin Bandebuche",
+    description:
+      "Custom WordPress themes, WooCommerce stores, ACF & CPTs in Nagpur, Maharashtra.",
+    images: ["https://sachinbandebuche.cc.cd/og-image.png"],
   },
 };
 

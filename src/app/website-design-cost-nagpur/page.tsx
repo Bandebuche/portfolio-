@@ -20,7 +20,25 @@ export const metadata: Metadata = {
     description:
       "Honest, transparent website development pricing in Nagpur. Compare costs for WordPress portals, Shopify stores, and AI Agentic web applications.",
     url: "https://sachinbandebuche.cc.cd/website-design-cost-nagpur",
+    siteName: "Sachin Bandebuche — Website Developer Nagpur",
+    locale: "en_IN",
     type: "article",
+    images: [
+      {
+        url: "https://sachinbandebuche.cc.cd/og-image.png",
+        width: 1200,
+        height: 630,
+        type: "image/png",
+        alt: "Website Design Cost in Nagpur (2026 Guide) — Sachin Bandebuche",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Website Design Cost in Nagpur (2026 Price Guide)",
+    description:
+      "Transparent Nagpur website pricing for WordPress, Shopify & AI Agentic web apps.",
+    images: ["https://sachinbandebuche.cc.cd/og-image.png"],
   },
 };
 

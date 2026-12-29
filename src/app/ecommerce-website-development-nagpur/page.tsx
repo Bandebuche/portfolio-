@@ -20,7 +20,25 @@ export const metadata: Metadata = {
     description:
       "Full-stack e-commerce store development in Nagpur, Maharashtra. Build scalable online stores with Indian payment gateways and courier integration.",
     url: "https://sachinbandebuche.cc.cd/ecommerce-website-development-nagpur",
+    siteName: "Sachin Bandebuche — Website Developer Nagpur",
+    locale: "en_IN",
     type: "article",
+    images: [
+      {
+        url: "https://sachinbandebuche.cc.cd/og-image.png",
+        width: 1200,
+        height: 630,
+        type: "image/png",
+        alt: "E-Commerce Website Development in Nagpur — Sachin Bandebuche",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "E-Commerce Website Development in Nagpur | Sachin Bandebuche",
+    description:
+      "Shopify, WooCommerce & AI Commerce stores with Razorpay, UPI & fast mobile checkout.",
+    images: ["https://sachinbandebuche.cc.cd/og-image.png"],
   },
 };
 

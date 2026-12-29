@@ -26,6 +26,10 @@ export function generateMetadata({ params }: Props): Metadata {
     return { title: "Case Study Not Found" };
   }
 
+  const ogImage = study.customThumb?.startsWith("http")
+    ? study.customThumb
+    : `https://sachinbandebuche.cc.cd${study.customThumb || "/og-image.png"}`;
+
   return {
     title: `${study.title} | Nagpur Web Developer Case Study`,
     description: `Case study: How Sachin Bandebuche built ${study.title}. Problem, full-stack solution, tech stack, and results.`,
@@ -36,8 +40,23 @@ export function generateMetadata({ params }: Props): Metadata {
       title: `${study.title} — Case Study`,
       description: study.subtitle,
       url: `https://sachinbandebuche.cc.cd/projects/${study.slug}`,
-      images: [study.customThumb],
+      siteName: "Sachin Bandebuche — Website Developer Nagpur",
+      locale: "en_IN",
+      images: [
+        {
+          url: ogImage,
+          width: 1200,
+          height: 630,
+          alt: `${study.title} — Case Study by Sachin Bandebuche`,
+        },
+      ],
       type: "article",
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: `${study.title} — Case Study`,
+      description: study.subtitle,
+      images: [ogImage],
     },
   };
 }

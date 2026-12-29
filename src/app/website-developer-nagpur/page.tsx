@@ -20,7 +20,25 @@ export const metadata: Metadata = {
     description:
       "Professional freelance website developer in Nagpur, Maharashtra. WordPress development, Shopify stores, AI Agentic web apps, and fast mobile-optimized business sites.",
     url: "https://sachinbandebuche.cc.cd/website-developer-nagpur",
+    siteName: "Sachin Bandebuche — Website Developer Nagpur",
+    locale: "en_IN",
     type: "article",
+    images: [
+      {
+        url: "https://sachinbandebuche.cc.cd/og-image.png",
+        width: 1200,
+        height: 630,
+        type: "image/png",
+        alt: "Website Developer in Nagpur — Sachin Bandebuche",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Website Developer in Nagpur | Sachin Bandebuche",
+    description:
+      "Custom WordPress, Shopify & AI Agentic websites built in Nagpur, Maharashtra.",
+    images: ["https://sachinbandebuche.cc.cd/og-image.png"],
   },
 };
 

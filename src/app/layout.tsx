@@ -53,7 +53,7 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "https://sachinbandebuche.cc.cd",
   },
-    openGraph: {
+  openGraph: {
     title: "Sachin Bandebuche — WordPress & AI Agentic Developer in Nagpur",
     description:
       "Official website of Sachin Bandebuche, WordPress Developer & AI Agentic Developer in Nagpur. Specializing in WordPress portals, AI Agentic web apps, and Shopify e-commerce.",
@@ -63,10 +63,12 @@ export const metadata: Metadata = {
     type: "website",
     images: [
       {
-        url: "/og-image.png",
+        url: "https://sachinbandebuche.cc.cd/og-image.png",
+        secureUrl: "https://sachinbandebuche.cc.cd/og-image.png",
         width: 1200,
         height: 630,
-        alt: "Sachin Bandebuche — Website Developer in Nagpur",
+        type: "image/png",
+        alt: "Sachin Bandebuche — WordPress, Shopify & AI Agentic Developer in Nagpur",
       },
     ],
   },
@@ -75,7 +77,7 @@ export const metadata: Metadata = {
     title: "Sachin Bandebuche — WordPress & AI Agentic Developer in Nagpur",
     description:
       "WordPress Developer & AI Agentic Developer in Nagpur crafting custom WordPress portals, autonomous AI web apps & Shopify stores.",
-    images: ["/og-image.png"],
+    images: ["https://sachinbandebuche.cc.cd/og-image.png"],
     creator: "@sachin_bandebuche",
   },
   robots: {
@@ -102,6 +104,9 @@ export const metadata: Metadata = {
   },
   verification: {
     google: "cyUQ597FiBEeXARoszsARbMQssRCTI2jHKWF5AfS6gY",
+    ...(process.env.NEXT_PUBLIC_BING_VERIFICATION
+      ? { other: { "msvalidate.01": process.env.NEXT_PUBLIC_BING_VERIFICATION } }
+      : {}),
   },
 };
 
@@ -308,6 +313,12 @@ export default function RootLayout({
   return (
     <html lang="en-IN" className={`${syne.variable} ${dmSans.variable} ${satisfy.variable} scroll-smooth`} suppressHydrationWarning>
       <head>
+        <link
+          rel="alternate"
+          type="text/plain"
+          href="https://sachinbandebuche.cc.cd/llms.txt"
+          title="LLM-readable site summary"
+        />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(entityKnowledgeGraph) }}

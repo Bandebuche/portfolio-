@@ -20,7 +20,25 @@ export const metadata: Metadata = {
     description:
       "Direct contact details, WhatsApp inquiry, and office location in Nagpur, Maharashtra. Request a free quote for website development.",
     url: "https://sachinbandebuche.cc.cd/contact",
+    siteName: "Sachin Bandebuche — Website Developer Nagpur",
+    locale: "en_IN",
     type: "website",
+    images: [
+      {
+        url: "https://sachinbandebuche.cc.cd/og-image.png",
+        width: 1200,
+        height: 630,
+        type: "image/png",
+        alt: "Contact Sachin Bandebuche — Website Developer in Nagpur",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Contact Website Developer Sachin Bandebuche — Nagpur",
+    description:
+      "WhatsApp +91 9168727315 or email sachinbandebuche@gmail.com for WordPress, Shopify & AI Agentic website quotes.",
+    images: ["https://sachinbandebuche.cc.cd/og-image.png"],
   },
 };
 

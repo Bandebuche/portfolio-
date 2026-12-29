@@ -20,7 +20,25 @@ export const metadata: Metadata = {
     description:
       "Custom Shopify store development in Nagpur, Maharashtra. High-converting e-commerce design, payment gateways, and logistics integration.",
     url: "https://sachinbandebuche.cc.cd/shopify-developer-nagpur",
+    siteName: "Sachin Bandebuche — Website Developer Nagpur",
+    locale: "en_IN",
     type: "article",
+    images: [
+      {
+        url: "https://sachinbandebuche.cc.cd/og-image.png",
+        width: 1200,
+        height: 630,
+        type: "image/png",
+        alt: "Shopify Developer in Nagpur — Sachin Bandebuche",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Shopify Developer in Nagpur | Sachin Bandebuche",
+    description:
+      "High-converting Shopify stores with Razorpay/UPI & Shiprocket integration in Nagpur.",
+    images: ["https://sachinbandebuche.cc.cd/og-image.png"],
   },
 };
 
